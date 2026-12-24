@@ -1,542 +1,999 @@
 [
  {
-  "topic": "History",
-  "text": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid, which was already about 2,500 years old when she was born.",
-  "source": "https://en.wikipedia.org/wiki/Cleopatra"
- },
- {
-  "topic": "History",
-  "text": "Teaching was under way at Oxford by 1096, more than two centuries before the Aztecs founded their capital, Tenochtitlan, in 1325.",
-  "source": "https://en.wikipedia.org/wiki/University_of_Oxford"
- },
- {
-  "topic": "History",
-  "text": "The shortest war on record, between Britain and Zanzibar in 1896, was over in less than 45 minutes.",
-  "source": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
- },
- {
-  "topic": "History",
-  "text": "The Rosetta Stone, the key to reading Egyptian hieroglyphs, carries a fairly dry priestly decree about King Ptolemy V. It mattered because the same text appears in three scripts.",
-  "source": "https://en.wikipedia.org/wiki/Rosetta_Stone"
- },
- {
-  "topic": "History",
-  "text": "The Terracotta Army was discovered in 1974 by farmers digging a well. It had guarded the tomb of China's first emperor for more than 2,000 years.",
-  "source": "https://en.wikipedia.org/wiki/Terracotta_Army"
- },
- {
-  "topic": "History",
-  "text": "When Mansa Musa of Mali passed through Cairo in 1324 on his way to Mecca, he gave away so much gold that its value there reportedly fell for years.",
-  "source": "https://en.wikipedia.org/wiki/Mansa_Musa"
- },
- {
-  "topic": "History",
-  "text": "The Chinese admiral Zheng He led enormous fleets as far as East Africa in the early 1400s, decades before Columbus crossed the Atlantic.",
-  "source": "https://en.wikipedia.org/wiki/Zheng_He"
- },
- {
-  "topic": "History",
-  "text": "A shipwreck found off a Greek island in 1901 held a bronze device with dozens of gears. The ancient Greeks used it to predict eclipses and the positions of the Sun and Moon.",
-  "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
- },
- {
-  "topic": "History",
-  "text": "One of the oldest known customer complaints is a clay tablet from about 1750 BC. A man named Nanni was furious about being sold poor-quality copper.",
-  "source": "https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-n%C4%81%E1%B9%A3ir"
- },
- {
-  "topic": "History",
-  "text": "The carved stone pillars of Göbekli Tepe in Turkey were raised about 11,000 years ago, thousands of years before Stonehenge or the invention of writing.",
-  "source": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
- },
- {
-  "topic": "History",
-  "text": "The Roman emperor Diocletian gave up power voluntarily and retired to his palace to tend his vegetable garden. Asked to return, he is said to have pointed to his cabbages.",
-  "source": "https://en.wikipedia.org/wiki/Diocletian"
- },
- {
-  "topic": "History",
-  "text": "In 1932 Australia sent soldiers with machine guns to cull emus that were damaging crops. The birds scattered so well that the operation was withdrawn.",
-  "source": "https://en.wikipedia.org/wiki/Emu_War"
- },
- {
-  "topic": "History",
-  "text": "Zheng Yi Sao, who is said to have worked in a floating brothel, came to lead one of history's largest pirate confederations. In 1810 she negotiated her surrender and lived on to about 68.",
-  "source": "https://en.wikipedia.org/wiki/Zheng_Yi_Sao"
- },
- {
-  "topic": "Space",
-  "text": "A day on Venus is longer than its year. It takes 243 Earth days to rotate once but only about 225 to orbit the Sun.",
-  "source": "https://en.wikipedia.org/wiki/Venus"
- },
- {
-  "topic": "Space",
-  "text": "Neutron stars are so dense that a matchbox-sized piece would weigh around 3 billion tonnes.",
-  "source": "https://en.wikipedia.org/wiki/Neutron_star"
- },
- {
-  "topic": "Space",
-  "text": "Both Voyager spacecraft carry a gold-plated record for anyone who finds them. It includes greetings in 55 languages, whale song, Bach and Chuck Berry.",
-  "source": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
- },
- {
-  "topic": "Space",
-  "text": "Olympus Mons on Mars is about two and a half times as tall as Mount Everest is above sea level.",
-  "source": "https://en.wikipedia.org/wiki/Olympus_Mons"
- },
- {
-  "topic": "Space",
-  "text": "Saturn is the only planet in the Solar System that is less dense than water.",
-  "source": "https://en.wikipedia.org/wiki/Saturn"
- },
- {
-  "topic": "Space",
-  "text": "When two radio astronomers picked up a constant hiss in the 1960s, they suspected pigeon droppings in their antenna. It was the afterglow of the Big Bang, and it won them a Nobel Prize.",
-  "source": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation"
- },
- {
-  "topic": "Space",
-  "text": "Helium was detected in sunlight in 1868, before it was found on Earth. It is named after the Greek word for the Sun.",
-  "source": "https://en.wikipedia.org/wiki/Helium"
- },
- {
-  "topic": "Space",
-  "text": "Tardigrades, animals about half a millimetre long, have survived being exposed to the vacuum of open space.",
-  "source": "https://en.wikipedia.org/wiki/Tardigrade"
- },
- {
-  "topic": "Science",
-  "text": "To a botanist, bananas, grapes and tomatoes are berries. Strawberries and raspberries are not.",
-  "source": "https://en.wikipedia.org/wiki/Berry_(botany)"
- },
- {
-  "topic": "Science",
-  "text": "Marie Curie is the only person to have won Nobel Prizes in two different sciences. Her papers are still so radioactive that they are kept in lead-lined boxes.",
-  "source": "https://en.wikipedia.org/wiki/Marie_Curie"
- },
- {
-  "topic": "Science",
-  "text": "In 1847 Ignaz Semmelweis cut deaths on a maternity ward sharply by making doctors wash their hands. Many colleagues rejected the idea in his lifetime.",
-  "source": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
- },
- {
-  "topic": "Science",
-  "text": "Dmitri Mendeleev left gaps in his periodic table for elements nobody had found yet, and predicted their properties. Gallium turned up a few years later and fitted closely.",
-  "source": "https://en.wikipedia.org/wiki/Mendeleev's_predicted_elements"
- },
- {
-  "topic": "Science",
-  "text": "Earth's early atmosphere had almost no oxygen. Microbes that released it as waste changed the planet, starting more than 2 billion years ago.",
-  "source": "https://en.wikipedia.org/wiki/Great_Oxidation_Event"
- },
- {
-  "topic": "Science",
-  "text": "Alexander Fleming noticed penicillin in 1928 after coming back from holiday to find mould on one of his culture plates, with the bacteria around it destroyed.",
-  "source": "https://en.wikipedia.org/wiki/Alexander_Fleming"
- },
- {
-  "topic": "Nature",
-  "text": "An octopus has three hearts and blue blood.",
-  "source": "https://en.wikipedia.org/wiki/Octopus"
- },
- {
-  "topic": "Nature",
-  "text": "Wombats produce cube-shaped droppings.",
-  "source": "https://en.wikipedia.org/wiki/Wombat"
- },
- {
-  "topic": "Nature",
-  "text": "Greenland sharks are the longest-lived vertebrates known. One was estimated to be at least 272 years old.",
-  "source": "https://en.wikipedia.org/wiki/Greenland_shark"
- },
- {
-  "topic": "Nature",
-  "text": "Pando looks like a forest in Utah, but its tens of thousands of trunks are a single aspen tree sharing one root system.",
-  "source": "https://en.wikipedia.org/wiki/Pando_(tree)"
- },
- {
-  "topic": "Nature",
-  "text": "Tyrannosaurus lived closer in time to us than to Stegosaurus. About 80 million years separated the two dinosaurs.",
-  "source": "https://en.wikipedia.org/wiki/Tyrannosaurus"
- },
- {
-  "topic": "Nature",
-  "text": "An axolotl can regrow a lost limb, and even repair parts of its brain.",
-  "source": "https://en.wikipedia.org/wiki/Axolotl"
- },
- {
-  "topic": "Nature",
-  "text": "The Arctic tern flies between the Arctic and the Antarctic every year, so it sees two summers and more daylight than any other animal.",
-  "source": "https://en.wikipedia.org/wiki/Arctic_tern"
- },
- {
-  "topic": "Nature",
-  "text": "A honeybee tells its hive where to find flowers by dancing. The angle of the dance gives the direction relative to the Sun, and its length gives the distance.",
-  "source": "https://en.wikipedia.org/wiki/Waggle_dance"
- },
- {
-  "topic": "Nature",
-  "text": "One small jellyfish, Turritopsis dohrnii, can turn its adult body back into its juvenile stage and start its life cycle again.",
-  "source": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
- },
- {
-  "topic": "Nature",
-  "text": "The blue whale is the largest animal known ever to have existed, dinosaurs included.",
-  "source": "https://en.wikipedia.org/wiki/Blue_whale"
- },
- {
-  "topic": "Nature",
-  "text": "A lichen is not one organism. It is a partnership between a fungus and algae or bacteria that make food from sunlight.",
-  "source": "https://en.wikipedia.org/wiki/Lichen"
- },
- {
-  "topic": "Nature",
-  "text": "Some bamboo grows so fast that it can gain about 90 centimetres in a single day.",
-  "source": "https://en.wikipedia.org/wiki/Bamboo"
- },
- {
-  "topic": "Geography",
-  "text": "France uses more time zones than any other country, 12 of them, thanks to its overseas territories.",
-  "source": "https://en.wikipedia.org/wiki/Time_in_France"
- },
- {
-  "topic": "Geography",
-  "text": "On many world maps Greenland looks about the size of Africa. Africa is actually around 14 times larger.",
-  "source": "https://en.wikipedia.org/wiki/Mercator_projection"
- },
- {
-  "topic": "Geography",
-  "text": "Measured from its base on the ocean floor, Mauna Kea in Hawaii is taller than Mount Everest.",
-  "source": "https://en.wikipedia.org/wiki/Mauna_Kea"
- },
- {
-  "topic": "Geography",
-  "text": "Lake Baikal in Siberia is the world's deepest lake and holds more than a fifth of the fresh water on Earth's surface that isn't frozen.",
-  "source": "https://en.wikipedia.org/wiki/Lake_Baikal"
- },
- {
-  "topic": "Geography",
-  "text": "The largest desert in the world is Antarctica. A desert is defined by how little rain or snow it gets, not by heat.",
-  "source": "https://en.wikipedia.org/wiki/Desert"
- },
- {
-  "topic": "Geography",
-  "text": "Point Nemo in the South Pacific is the spot in the ocean farthest from any land. The nearest people are sometimes astronauts passing overhead.",
-  "source": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
- },
- {
-  "topic": "Geography",
-  "text": "Lesotho is completely surrounded by South Africa, and it is the only independent country that lies entirely above 1,000 metres.",
-  "source": "https://en.wikipedia.org/wiki/Lesotho"
- },
- {
-  "topic": "Geography",
-  "text": "The shores of the Dead Sea are the lowest land on Earth, more than 430 metres below sea level.",
-  "source": "https://en.wikipedia.org/wiki/Dead_Sea"
- },
- {
-  "topic": "Art",
-  "text": "The Mona Lisa became world famous partly because it was stolen in 1911. Picasso was among the people questioned.",
-  "source": "https://en.wikipedia.org/wiki/Mona_Lisa"
- },
- {
-  "topic": "Art",
-  "text": "Hokusai was in his seventies when he made The Great Wave. Its striking blue was Prussian blue, a pigment newly imported to Japan.",
-  "source": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
- },
- {
-  "topic": "Art",
-  "text": "Renaissance painters' finest blue, ultramarine, was ground from lapis lazuli mined in Afghanistan. It was so costly that it was often saved for the robes of the Virgin Mary.",
-  "source": "https://en.wikipedia.org/wiki/Ultramarine"
- },
- {
-  "topic": "Art",
-  "text": "Van Gogh based The Starry Night on the view from his window at an asylum in Saint-Rémy, then added an imaginary village.",
-  "source": "https://en.wikipedia.org/wiki/The_Starry_Night"
- },
- {
-  "topic": "Art",
-  "text": "Ancient Greek statues were not meant to be plain white. They were painted in bright colours that have mostly worn away.",
-  "source": "https://en.wikipedia.org/wiki/Ancient_Greek_sculpture"
- },
- {
-  "topic": "Art",
-  "text": "Kintsugi is the Japanese art of mending broken pottery with lacquer mixed with gold, so the repair becomes part of the object's history instead of being hidden.",
-  "source": "https://en.wikipedia.org/wiki/Kintsugi"
- },
- {
-  "topic": "Art",
-  "text": "Girl with a Pearl Earring is probably not a portrait of a real person. It is a tronie, a Dutch study of a type of face or expression.",
-  "source": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
- },
- {
-  "topic": "Art",
-  "text": "Construction of Barcelona's Sagrada Família began in 1882. Gaudí, who took it over a year later, saw less than a quarter of it finished.",
-  "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
- },
- {
-  "topic": "Music",
-  "text": "Beethoven was almost completely deaf when his Ninth Symphony premiered in 1824. A singer had to turn him around to see the audience applauding.",
-  "source": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
- },
- {
-  "topic": "Music",
-  "text": "John Cage's 4′33″ asks the musicians not to play a note. The music is whatever sounds happen in the room.",
-  "source": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3"
- },
- {
-  "topic": "Music",
-  "text": "The even tuning used on modern pianos was worked out mathematically by a Ming dynasty prince, Zhu Zaiyu, in 1584.",
-  "source": "https://en.wikipedia.org/wiki/Zhu_Zaiyu"
- },
- {
-  "topic": "Music",
-  "text": "The oldest complete piece of music that survives with its notation is carved on an ancient Greek tombstone. Its words say: while you live, shine.",
-  "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph"
- },
- {
-  "topic": "Music",
-  "text": "Stravinsky's The Rite of Spring caused an uproar in the audience at its Paris premiere in 1913. It is now one of the most influential works of the century.",
-  "source": "https://en.wikipedia.org/wiki/The_Rite_of_Spring"
- },
- {
-  "topic": "Music",
-  "text": "In blind tests, expert violinists have not reliably preferred priceless Stradivarius violins to good modern ones.",
-  "source": "https://en.wikipedia.org/wiki/Stradivarius"
- },
- {
-  "topic": "Language",
-  "text": "The word robot comes from a 1920 Czech play, R.U.R. It is based on robota, meaning forced labour.",
-  "source": "https://en.wikipedia.org/wiki/R.U.R."
- },
- {
-  "topic": "Language",
-  "text": "The word muscle comes from the Latin for little mouse, perhaps because a flexing muscle looks like a mouse moving under the skin.",
-  "source": "https://en.wikipedia.org/wiki/Muscle"
- },
- {
-  "topic": "Language",
-  "text": "Korea's alphabet, Hangul, was designed in the 1440s under King Sejong so that ordinary people could learn to read. Its basic consonants show the shape the mouth makes.",
-  "source": "https://en.wikipedia.org/wiki/Hangul"
- },
- {
-  "topic": "Language",
-  "text": "On the Canary Island of La Gomera, people can hold conversations across deep valleys in Silbo Gomero, a whistled form of Spanish.",
-  "source": "https://en.wikipedia.org/wiki/Silbo_Gomero"
- },
- {
-  "topic": "Language",
-  "text": "Basque is not related to any other living language. It was spoken in the area before Latin arrived.",
-  "source": "https://en.wikipedia.org/wiki/Basque_language"
- },
- {
-  "topic": "Language",
-  "text": "Papua New Guinea has more languages than any other country, more than 800 of them.",
-  "source": "https://en.wikipedia.org/wiki/Languages_of_Papua_New_Guinea"
- },
- {
-  "topic": "Language",
-  "text": "Quarantine comes from the Venetian for forty days, the time ships had to wait at anchor to keep plague out.",
-  "source": "https://en.wikipedia.org/wiki/Quarantine"
- },
- {
-  "topic": "Language",
-  "text": "Sequoyah could not read any language when he set out to create a writing system for Cherokee. He completed it in 1821, and it spread rapidly through the Cherokee Nation.",
-  "source": "https://en.wikipedia.org/wiki/Sequoyah"
- },
- {
-  "topic": "Language",
-  "text": "A famous Chinese poem tells a story about a poet who eats lions using only the syllable shi. The tones differ, but in Mandarin it is almost impossible to follow by ear.",
-  "source": "https://en.wikipedia.org/wiki/Lion-Eating_Poet_in_the_Stone_Den"
- },
- {
-  "topic": "Literature",
-  "text": "The Tale of Genji, often called the world's first novel, was written in the early 11th century by Murasaki Shikibu, a lady-in-waiting at the Japanese court.",
-  "source": "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
- },
- {
-  "topic": "Literature",
-  "text": "Mary Shelley began Frankenstein at 18, during a rainy summer in which Lord Byron challenged his guests to write ghost stories.",
-  "source": "https://en.wikipedia.org/wiki/Frankenstein"
- },
- {
-  "topic": "Literature",
-  "text": "An unknown writer published a fake sequel to Don Quixote. Cervantes answered with his own second part in 1615, in which the characters mock the fake.",
-  "source": "https://en.wikipedia.org/wiki/Don_Quixote"
- },
- {
-  "topic": "Literature",
-  "text": "Aladdin was not in the original Arabic One Thousand and One Nights. A French translator added it after hearing it from a Syrian storyteller, Hanna Diyab.",
-  "source": "https://en.wikipedia.org/wiki/Aladdin"
- },
- {
-  "topic": "Literature",
-  "text": "Franz Kafka asked his friend Max Brod to burn his unpublished work. Brod published it instead, including The Trial and The Castle.",
-  "source": "https://en.wikipedia.org/wiki/Franz_Kafka"
- },
- {
-  "topic": "Literature",
-  "text": "The Epic of Gilgamesh, from ancient Mesopotamia, tells of a man who survives a great flood by building a boat. It was written down long before the Bible.",
-  "source": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
- },
- {
-  "topic": "Philosophy",
-  "text": "Marcus Aurelius wrote his Meditations while he was emperor of Rome. They were private notes to himself, not a book he meant to publish.",
-  "source": "https://en.wikipedia.org/wiki/Meditations"
- },
- {
-  "topic": "Philosophy",
-  "text": "Zhuangzi dreamed he was a butterfly. On waking, he wondered whether he was a man who had dreamed of being a butterfly, or a butterfly now dreaming of being a man.",
-  "source": "https://en.wikipedia.org/wiki/Zhuangzi_(book)"
- },
- {
-  "topic": "Philosophy",
-  "text": "Socrates left no writings. What we know of him comes from others, mostly his students Plato and Xenophon.",
-  "source": "https://en.wikipedia.org/wiki/Socrates"
- },
- {
-  "topic": "Philosophy",
-  "text": "If every plank of a ship is replaced over time, is it still the same ship? Philosophers have argued about the Ship of Theseus since antiquity.",
-  "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
- },
- {
-  "topic": "Maths",
-  "text": "In a room of just 23 people, there is a better than even chance that two share a birthday.",
-  "source": "https://en.wikipedia.org/wiki/Birthday_problem"
- },
- {
-  "topic": "Maths",
-  "text": "A pack of cards can be ordered in about 8 × 10⁶⁷ ways. A well-shuffled deck is almost certainly in an order that has never existed before.",
-  "source": "https://en.wikipedia.org/wiki/Shuffling"
- },
- {
-  "topic": "Maths",
-  "text": "The Indian mathematician Brahmagupta set out rules for calculating with zero and negative numbers in 628.",
-  "source": "https://en.wikipedia.org/wiki/Brahmagupta"
- },
- {
-  "topic": "Maths",
-  "text": "You pick one of three doors, and the host, who knows where the prize is, opens a losing one. Switching doors now wins two times out of three.",
-  "source": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
- },
- {
-  "topic": "Maths",
-  "text": "In many real-world sets of numbers, about 30% start with the digit 1. Investigators use this pattern to look for invented figures.",
-  "source": "https://en.wikipedia.org/wiki/Benford's_law"
- },
- {
-  "topic": "Maths",
-  "text": "Hardy told Ramanujan his taxi number, 1729, was dull. Ramanujan replied that it is the smallest number that is the sum of two positive cubes in two different ways.",
-  "source": "https://en.wikipedia.org/wiki/1729_(number)"
- },
- {
-  "topic": "Maths",
-  "text": "Could you walk through Königsberg and cross each of its seven bridges exactly once? Euler proved in the 1730s that you can't, and founded graph theory in the process.",
-  "source": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg"
- },
- {
-  "topic": "Mind",
-  "text": "You remember more when you spread study out over time than when you cram. Hermann Ebbinghaus described this in the 1880s.",
-  "source": "https://en.wikipedia.org/wiki/Spacing_effect"
- },
- {
-  "topic": "Mind",
-  "text": "Trying to recall something strengthens the memory more than reading it again. That is why flash cards work.",
-  "source": "https://en.wikipedia.org/wiki/Testing_effect"
- },
- {
-  "topic": "Mind",
-  "text": "People tend to like things more simply because they have come across them before. Psychologists call this the mere-exposure effect.",
-  "source": "https://en.wikipedia.org/wiki/Mere-exposure_effect"
- },
- {
-  "topic": "Mind",
-  "text": "We overestimate how much others notice about us, from a stained shirt to an awkward remark. This is known as the spotlight effect.",
-  "source": "https://en.wikipedia.org/wiki/Spotlight_effect"
- },
- {
-  "topic": "Mind",
-  "text": "We tend to judge an experience by its most intense moment and by how it ended, more than by how long it lasted.",
-  "source": "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule"
- },
- {
-  "topic": "Mind",
-  "text": "People value things more when they have helped to make them. Researchers named this the IKEA effect.",
-  "source": "https://en.wikipedia.org/wiki/IKEA_effect"
- },
- {
-  "topic": "Mind",
-  "text": "Learn a new word and it suddenly seems to be everywhere. It is no more common than before. You have just started noticing it.",
-  "source": "https://en.wikipedia.org/wiki/Frequency_illusion"
- },
- {
-  "topic": "Food",
-  "text": "Ketchup began as a fermented fish sauce in Asia. The tomato version came much later.",
-  "source": "https://en.wikipedia.org/wiki/Ketchup"
- },
- {
-  "topic": "Food",
-  "text": "There were no tomatoes in Italian cooking until after the 1500s. The plant comes from the Americas.",
-  "source": "https://en.wikipedia.org/wiki/Tomato"
- },
- {
-  "topic": "Food",
-  "text": "Vanilla could be farmed around the world thanks to Edmond Albius. In 1841, aged 12 and enslaved, he found a quick way to pollinate the orchid by hand.",
-  "source": "https://en.wikipedia.org/wiki/Edmond_Albius"
- },
- {
-  "topic": "Food",
-  "text": "Cocoa beans were used as money in Mesoamerica before the Spanish arrived.",
-  "source": "https://en.wikipedia.org/wiki/Cocoa_bean"
- },
- {
-  "topic": "Food",
-  "text": "Birds can't feel the burn of chilli peppers. They eat the fruit and spread the seeds, while mammals are put off by the heat.",
-  "source": "https://en.wikipedia.org/wiki/Capsaicin"
- },
- {
-  "topic": "Food",
-  "text": "Green, white, oolong and black tea all come from the same plant. The difference is in how the leaves are processed.",
-  "source": "https://en.wikipedia.org/wiki/Camellia_sinensis"
- },
- {
-  "topic": "Food",
-  "text": "The croissant descends from the kipferl, a crescent-shaped pastry from Austria.",
-  "source": "https://en.wikipedia.org/wiki/Croissant"
- },
- {
-  "topic": "Technology",
-  "text": "In 1843 Ada Lovelace published what is often called the first computer program, for a machine that was never built.",
-  "source": "https://en.wikipedia.org/wiki/Ada_Lovelace"
- },
- {
-  "topic": "Technology",
-  "text": "The film star Hedy Lamarr co-invented a radio guidance system that hopped between frequencies to avoid jamming. It was patented in 1942.",
-  "source": "https://en.wikipedia.org/wiki/Hedy_Lamarr"
- },
- {
-  "topic": "Technology",
-  "text": "Bluetooth is named after Harald Bluetooth, a 10th-century king who united Danish tribes. The logo combines the runes for his initials.",
-  "source": "https://en.wikipedia.org/wiki/Bluetooth"
- },
- {
-  "topic": "Technology",
-  "text": "Nintendo was founded in 1889. It made playing cards long before video games.",
-  "source": "https://en.wikipedia.org/wiki/Nintendo"
- },
- {
-  "topic": "Technology",
-  "text": "The QR code was invented in 1994 to track car parts in Japan. Its design was inspired by the black and white pieces on a Go board.",
-  "source": "https://en.wikipedia.org/wiki/QR_code"
- },
- {
-  "topic": "Technology",
-  "text": "The first webcam pointed at a coffee pot in a Cambridge computer lab, so researchers could check whether it was empty before walking over.",
-  "source": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
- },
- {
-  "topic": "Technology",
-  "text": "Margaret Hamilton led the team that wrote the onboard software for the Apollo missions, and helped make the term software engineering popular.",
-  "source": "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)"
+  "name": "Science",
+  "topics": [
+   {
+    "id": "physics",
+    "name": "Physics",
+    "facts": [
+     {
+      "text": "Einstein's Nobel Prize was not for relativity. The 1921 prize singled out his explanation of the photoelectric effect, which helped launch quantum theory.",
+      "source": "https://en.wikipedia.org/wiki/Albert_Einstein"
+     },
+     {
+      "text": "Send electrons one at a time towards two slits and they still build up an interference pattern, as if each one had passed through both.",
+      "source": "https://en.wikipedia.org/wiki/Double-slit_experiment"
+     },
+     {
+      "text": "Since 1983 the metre has been defined by how far light travels in a tiny fraction of a second. That makes the speed of light an exact number: 299,792,458 metres per second.",
+      "source": "https://en.wikipedia.org/wiki/Metre"
+     },
+     {
+      "text": "In 2015 detectors in the United States felt space itself stretch and squeeze. The ripple came from two black holes that had merged more than a billion light-years away.",
+      "source": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+     },
+     {
+      "text": "The blue glow in a nuclear reactor's cooling water comes from particles travelling faster than light does in water. Nothing beats light's speed in a vacuum.",
+      "source": "https://en.wikipedia.org/wiki/Cherenkov_radiation"
+     },
+     {
+      "text": "Superconductivity was discovered in 1911, when mercury cooled to about 4 degrees above absolute zero suddenly lost all its electrical resistance.",
+      "source": "https://en.wikipedia.org/wiki/Superconductivity"
+     },
+     {
+      "text": "Pitch looks solid and shatters if you hit it, yet it flows. A funnel of it in Queensland has been dripping since 1930, at a rate of about one drop per decade.",
+      "source": "https://en.wikipedia.org/wiki/Pitch_drop_experiment"
+     },
+     {
+      "text": "Tens of billions of neutrinos from the Sun pass through every square centimetre of you each second. Almost none of them touch anything on the way.",
+      "source": "https://en.wikipedia.org/wiki/Neutrino"
+     },
+     {
+      "text": "Absolute zero is −273.15 °C. Laboratories have come within a tiny fraction of a degree, but the laws of thermodynamics say it can never quite be reached.",
+      "source": "https://en.wikipedia.org/wiki/Absolute_zero"
+     }
+    ]
+   },
+   {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "facts": [
+     {
+      "text": "Marie Curie is the only person to have won Nobel Prizes in two different sciences. Her papers are still so radioactive that they are kept in lead-lined boxes.",
+      "source": "https://en.wikipedia.org/wiki/Marie_Curie"
+     },
+     {
+      "text": "Dmitri Mendeleev left gaps in his periodic table for elements nobody had found yet, and predicted their properties. Gallium turned up a few years later and fitted closely.",
+      "source": "https://en.wikipedia.org/wiki/Mendeleev's_predicted_elements"
+     },
+     {
+      "text": "Only two elements are liquid at ordinary room conditions: mercury and bromine.",
+      "source": "https://en.wikipedia.org/wiki/Bromine"
+     },
+     {
+      "text": "The Haber process turns nitrogen from the air into ammonia for fertiliser. About half of the nitrogen in people's bodies today has passed through it.",
+      "source": "https://en.wikipedia.org/wiki/Haber_process"
+     },
+     {
+      "text": "Diamond and graphite are both pure carbon. One is among the hardest natural materials and the other is soft enough to write with. Only the arrangement of atoms differs.",
+      "source": "https://en.wikipedia.org/wiki/Allotropes_of_carbon"
+     },
+     {
+      "text": "Noble gases were thought never to react with anything until 1962, when Neil Bartlett made a compound containing xenon.",
+      "source": "https://en.wikipedia.org/wiki/Neil_Bartlett_(chemist)"
+     },
+     {
+      "text": "When the Nazis occupied Denmark, the chemist George de Hevesy hid two gold Nobel medals by dissolving them in acid. The gold was later recovered and the medals recast.",
+      "source": "https://en.wikipedia.org/wiki/Aqua_regia"
+     },
+     {
+      "text": "August Kekulé said the ring shape of the benzene molecule came to him in a daydream of a snake seizing its own tail.",
+      "source": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
+     },
+     {
+      "text": "In 1856 the 18-year-old William Perkin was trying to make a malaria drug and made a purple sludge instead. It became one of the first mass-produced synthetic dyes.",
+      "source": "https://en.wikipedia.org/wiki/Mauveine"
+     }
+    ]
+   },
+   {
+    "id": "living-things",
+    "name": "Living things",
+    "facts": [
+     {
+      "text": "To a botanist, bananas, grapes and tomatoes are berries. Strawberries and raspberries are not.",
+      "source": "https://en.wikipedia.org/wiki/Berry_(botany)"
+     },
+     {
+      "text": "An octopus has three hearts and blue blood.",
+      "source": "https://en.wikipedia.org/wiki/Octopus"
+     },
+     {
+      "text": "Wombats produce cube-shaped droppings.",
+      "source": "https://en.wikipedia.org/wiki/Wombat"
+     },
+     {
+      "text": "Greenland sharks are the longest-lived vertebrates known. One was estimated to be at least 272 years old.",
+      "source": "https://en.wikipedia.org/wiki/Greenland_shark"
+     },
+     {
+      "text": "Pando looks like a forest in Utah, but its tens of thousands of trunks are a single aspen tree sharing one root system.",
+      "source": "https://en.wikipedia.org/wiki/Pando_(tree)"
+     },
+     {
+      "text": "Tyrannosaurus lived closer in time to us than to Stegosaurus. About 80 million years separated the two dinosaurs.",
+      "source": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+     },
+     {
+      "text": "An axolotl can regrow a lost limb, and even repair parts of its brain.",
+      "source": "https://en.wikipedia.org/wiki/Axolotl"
+     },
+     {
+      "text": "The Arctic tern flies between the Arctic and the Antarctic every year, so it sees two summers and more daylight than any other animal.",
+      "source": "https://en.wikipedia.org/wiki/Arctic_tern"
+     },
+     {
+      "text": "A honeybee tells its hive where to find flowers by dancing. The angle of the dance gives the direction relative to the Sun, and its length gives the distance.",
+      "source": "https://en.wikipedia.org/wiki/Waggle_dance"
+     },
+     {
+      "text": "One small jellyfish, Turritopsis dohrnii, can turn its adult body back into its juvenile stage and start its life cycle again.",
+      "source": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+     },
+     {
+      "text": "The blue whale is the largest animal known ever to have existed, dinosaurs included.",
+      "source": "https://en.wikipedia.org/wiki/Blue_whale"
+     },
+     {
+      "text": "A lichen is not one organism. It is a partnership between a fungus and algae or bacteria that make food from sunlight.",
+      "source": "https://en.wikipedia.org/wiki/Lichen"
+     },
+     {
+      "text": "Some bamboo grows so fast that it can gain about 90 centimetres in a single day.",
+      "source": "https://en.wikipedia.org/wiki/Bamboo"
+     }
+    ]
+   },
+   {
+    "id": "medicine",
+    "name": "Medicine",
+    "facts": [
+     {
+      "text": "In 1847 Ignaz Semmelweis cut deaths on a maternity ward sharply by making doctors wash their hands. Many colleagues rejected the idea in his lifetime.",
+      "source": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+     },
+     {
+      "text": "Alexander Fleming noticed penicillin in 1928 after coming back from holiday to find mould on one of his culture plates, with the bacteria around it destroyed.",
+      "source": "https://en.wikipedia.org/wiki/Alexander_Fleming"
+     },
+     {
+      "text": "Smallpox is the only human disease ever to have been eradicated. The World Health Organization declared it gone in 1980.",
+      "source": "https://en.wikipedia.org/wiki/Smallpox"
+     },
+     {
+      "text": "The word vaccine comes from vacca, Latin for cow, because the first one used cowpox to protect people against smallpox.",
+      "source": "https://en.wikipedia.org/wiki/Vaccine"
+     },
+     {
+      "text": "Many people who lose a limb still feel it, sometimes painfully. For some, watching the reflection of the other limb in a mirror brings relief.",
+      "source": "https://en.wikipedia.org/wiki/Phantom_limb"
+     },
+     {
+      "text": "Blood transfusions were a deadly gamble until Karl Landsteiner identified the main blood groups around 1900. He received a Nobel Prize for it in 1930.",
+      "source": "https://en.wikipedia.org/wiki/Karl_Landsteiner"
+     },
+     {
+      "text": "In 1854 the doctor John Snow traced a London cholera outbreak to a single water pump, at a time when most people blamed bad air.",
+      "source": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+     },
+     {
+      "text": "To prove that bacteria cause stomach ulcers, Barry Marshall drank a culture of them and fell ill. He shared the Nobel Prize in 2005.",
+      "source": "https://en.wikipedia.org/wiki/Barry_Marshall"
+     },
+     {
+      "text": "In 1922 Leonard Thompson, a boy of 13 close to death from diabetes, became the first person treated with insulin. He lived for another 13 years.",
+      "source": "https://en.wikipedia.org/wiki/Leonard_Thompson_(diabetic)"
+     }
+    ]
+   },
+   {
+    "id": "earth-science",
+    "name": "Earth science",
+    "facts": [
+     {
+      "text": "Earth's early atmosphere had almost no oxygen. Microbes that released it as waste changed the planet, starting more than 2 billion years ago.",
+      "source": "https://en.wikipedia.org/wiki/Great_Oxidation_Event"
+     },
+     {
+      "text": "The continents are still moving, typically by a few centimetres a year. That is about as fast as your fingernails grow.",
+      "source": "https://en.wikipedia.org/wiki/Plate_tectonics"
+     },
+     {
+      "text": "Earth's inner core is about as hot as the surface of the Sun, yet it is solid. The pressure is too great for it to melt.",
+      "source": "https://en.wikipedia.org/wiki/Earth's_inner_core"
+     },
+     {
+      "text": "When Krakatoa erupted in 1883, the explosion was heard on the island of Rodrigues, about 4,800 kilometres away.",
+      "source": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+     },
+     {
+      "text": "Earth's magnetic north and south have swapped places many times. The last full reversal was about 780,000 years ago.",
+      "source": "https://en.wikipedia.org/wiki/Geomagnetic_reversal"
+     },
+     {
+      "text": "The rock at the top of Mount Everest formed on the floor of a sea. It contains fragments of ancient marine animals.",
+      "source": "https://en.wikipedia.org/wiki/Mount_Everest"
+     },
+     {
+      "text": "1816 was called the Year Without a Summer. Ash and gases from the eruption of Mount Tambora in Indonesia ruined harvests in Europe and North America.",
+      "source": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+     },
+     {
+      "text": "The deepest hole ever drilled, on Russia's Kola Peninsula, reaches 12,262 metres. That is only about a third of the way through the crust there.",
+      "source": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+     },
+     {
+      "text": "Out at sea, a tsunami can travel as fast as a jet plane while raising the surface so little that ships may not notice it.",
+      "source": "https://en.wikipedia.org/wiki/Tsunami"
+     }
+    ]
+   },
+   {
+    "id": "space",
+    "name": "Space",
+    "facts": [
+     {
+      "text": "A day on Venus is longer than its year. It takes 243 Earth days to rotate once but only about 225 to orbit the Sun.",
+      "source": "https://en.wikipedia.org/wiki/Venus"
+     },
+     {
+      "text": "Neutron stars are so dense that a matchbox-sized piece would weigh around 3 billion tonnes.",
+      "source": "https://en.wikipedia.org/wiki/Neutron_star"
+     },
+     {
+      "text": "Both Voyager spacecraft carry a gold-plated record for anyone who finds them. It includes greetings in 55 languages, whale song, Bach and Chuck Berry.",
+      "source": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+     },
+     {
+      "text": "Olympus Mons on Mars is about two and a half times as tall as Mount Everest is above sea level.",
+      "source": "https://en.wikipedia.org/wiki/Olympus_Mons"
+     },
+     {
+      "text": "Saturn is the only planet in the Solar System that is less dense than water.",
+      "source": "https://en.wikipedia.org/wiki/Saturn"
+     },
+     {
+      "text": "When two radio astronomers picked up a constant hiss in the 1960s, they suspected pigeon droppings in their antenna. It was the afterglow of the Big Bang, and it won them a Nobel Prize.",
+      "source": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation"
+     },
+     {
+      "text": "Helium was detected in sunlight in 1868, before it was found on Earth. It is named after the Greek word for the Sun.",
+      "source": "https://en.wikipedia.org/wiki/Helium"
+     },
+     {
+      "text": "Tardigrades, animals about half a millimetre long, have survived being exposed to the vacuum of open space.",
+      "source": "https://en.wikipedia.org/wiki/Tardigrade"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Maths and technology",
+  "topics": [
+   {
+    "id": "mathematics",
+    "name": "Mathematics",
+    "facts": [
+     {
+      "text": "In a room of just 23 people, there is a better than even chance that two share a birthday.",
+      "source": "https://en.wikipedia.org/wiki/Birthday_problem"
+     },
+     {
+      "text": "A pack of cards can be ordered in about 8 × 10⁶⁷ ways. A well-shuffled deck is almost certainly in an order that has never existed before.",
+      "source": "https://en.wikipedia.org/wiki/Shuffling"
+     },
+     {
+      "text": "The Indian mathematician Brahmagupta set out rules for calculating with zero and negative numbers in 628.",
+      "source": "https://en.wikipedia.org/wiki/Brahmagupta"
+     },
+     {
+      "text": "You pick one of three doors, and the host, who knows where the prize is, opens a losing one. Switching doors now wins two times out of three.",
+      "source": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+     },
+     {
+      "text": "In many real-world sets of numbers, about 30% start with the digit 1. Investigators use this pattern to look for invented figures.",
+      "source": "https://en.wikipedia.org/wiki/Benford's_law"
+     },
+     {
+      "text": "Hardy told Ramanujan his taxi number, 1729, was dull. Ramanujan replied that it is the smallest number that is the sum of two positive cubes in two different ways.",
+      "source": "https://en.wikipedia.org/wiki/1729_(number)"
+     },
+     {
+      "text": "Could you walk through Königsberg and cross each of its seven bridges exactly once? Euler proved in the 1730s that you can't, and founded graph theory in the process.",
+      "source": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg"
+     },
+     {
+      "text": "Any flat map can be coloured with just four colours so that no neighbours match. The 1976 proof was the first of a major theorem to rely on a computer.",
+      "source": "https://en.wikipedia.org/wiki/Four_color_theorem"
+     },
+     {
+      "text": "Around 1637 Pierre de Fermat wrote that he had a proof too large for the margin of his book. It took until the 1990s for Andrew Wiles to find one.",
+      "source": "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem"
+     }
+    ]
+   },
+   {
+    "id": "computing",
+    "name": "Computing",
+    "facts": [
+     {
+      "text": "In 1843 Ada Lovelace published what is often called the first computer program, for a machine that was never built.",
+      "source": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+     },
+     {
+      "text": "Bluetooth is named after Harald Bluetooth, a 10th-century king who united Danish tribes. The logo combines the runes for his initials.",
+      "source": "https://en.wikipedia.org/wiki/Bluetooth"
+     },
+     {
+      "text": "The QR code was invented in 1994 to track car parts in Japan. Its design was inspired by the black and white pieces on a Go board.",
+      "source": "https://en.wikipedia.org/wiki/QR_code"
+     },
+     {
+      "text": "The first webcam pointed at a coffee pot in a Cambridge computer lab, so researchers could check whether it was empty before walking over.",
+      "source": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
+     },
+     {
+      "text": "Margaret Hamilton led the team that wrote the onboard software for the Apollo missions, and helped make the term software engineering popular.",
+      "source": "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)"
+     },
+     {
+      "text": "In 1936 Alan Turing's work showed that no program can decide, for every possible program, whether it will ever stop running.",
+      "source": "https://en.wikipedia.org/wiki/Halting_problem"
+     },
+     {
+      "text": "In 1947 engineers working with Grace Hopper found a moth stuck in a computer relay and taped it in the logbook as the first actual case of a bug being found.",
+      "source": "https://en.wikipedia.org/wiki/Grace_Hopper"
+     },
+     {
+      "text": "Ray Tomlinson sent the first email between computers on a network in 1971. He chose the @ sign to separate the user's name from the machine's.",
+      "source": "https://en.wikipedia.org/wiki/Ray_Tomlinson"
+     },
+     {
+      "text": "Clifford Cocks worked out the idea behind RSA encryption in 1973 while at a British intelligence agency. It stayed secret until 1997, long after others had found it independently.",
+      "source": "https://en.wikipedia.org/wiki/Clifford_Cocks"
+     },
+     {
+      "text": "Tim Berners-Lee invented the World Wide Web in 1989 while working at the physics laboratory CERN. He and CERN made it free for anyone to use.",
+      "source": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+     }
+    ]
+   },
+   {
+    "id": "inventions",
+    "name": "Inventions",
+    "facts": [
+     {
+      "text": "The film star Hedy Lamarr co-invented a radio guidance system that hopped between frequencies to avoid jamming. It was patented in 1942.",
+      "source": "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+     },
+     {
+      "text": "Nintendo was founded in 1889. It made playing cards long before video games.",
+      "source": "https://en.wikipedia.org/wiki/Nintendo"
+     },
+     {
+      "text": "The idea for Velcro came from a walk. George de Mestral looked closely at the burrs stuck to his dog and saw tiny hooks.",
+      "source": "https://en.wikipedia.org/wiki/Hook-and-loop_fastener"
+     },
+     {
+      "text": "Percy Spencer was working on radar equipment when he noticed that a sweet in his pocket had melted. It led to the microwave oven.",
+      "source": "https://en.wikipedia.org/wiki/Percy_Spencer"
+     },
+     {
+      "text": "Movable type was invented in China around 1040 by Bi Sheng, about four centuries before Gutenberg's press.",
+      "source": "https://en.wikipedia.org/wiki/Movable_type"
+     },
+     {
+      "text": "Louis Braille, blind since early childhood, had largely completed his raised-dot alphabet by 1824, when he was 15.",
+      "source": "https://en.wikipedia.org/wiki/Louis_Braille"
+     },
+     {
+      "text": "The three-point seat belt was developed at Volvo by Nils Bohlin in 1959. Volvo made the design available to other car makers for free.",
+      "source": "https://en.wikipedia.org/wiki/Nils_Bohlin"
+     },
+     {
+      "text": "The Wright brothers' first powered flight, in 1903, lasted 12 seconds and covered 120 feet. That is shorter than the wingspan of many modern airliners.",
+      "source": "https://en.wikipedia.org/wiki/Wright_Flyer"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Mind and society",
+  "topics": [
+   {
+    "id": "psychology",
+    "name": "Psychology",
+    "facts": [
+     {
+      "text": "You remember more when you spread study out over time than when you cram. Hermann Ebbinghaus described this in the 1880s.",
+      "source": "https://en.wikipedia.org/wiki/Spacing_effect"
+     },
+     {
+      "text": "Trying to recall something strengthens the memory more than reading it again. That is why flash cards work.",
+      "source": "https://en.wikipedia.org/wiki/Testing_effect"
+     },
+     {
+      "text": "People tend to like things more simply because they have come across them before. Psychologists call this the mere-exposure effect.",
+      "source": "https://en.wikipedia.org/wiki/Mere-exposure_effect"
+     },
+     {
+      "text": "We overestimate how much others notice about us, from a stained shirt to an awkward remark. This is known as the spotlight effect.",
+      "source": "https://en.wikipedia.org/wiki/Spotlight_effect"
+     },
+     {
+      "text": "We tend to judge an experience by its most intense moment and by how it ended, more than by how long it lasted.",
+      "source": "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule"
+     },
+     {
+      "text": "People value things more when they have helped to make them. Researchers named this the IKEA effect.",
+      "source": "https://en.wikipedia.org/wiki/IKEA_effect"
+     },
+     {
+      "text": "Learn a new word and it suddenly seems to be everywhere. It is no more common than before. You have just started noticing it.",
+      "source": "https://en.wikipedia.org/wiki/Frequency_illusion"
+     },
+     {
+      "text": "Name the ink colour of the word red printed in blue and you will slow down. Reading is so automatic that it gets in the way. This is the Stroop effect.",
+      "source": "https://en.wikipedia.org/wiki/Stroop_effect"
+     }
+    ]
+   },
+   {
+    "id": "economics",
+    "name": "Economics",
+    "facts": [
+     {
+      "text": "At the height of tulip mania in the Netherlands in 1637, some single bulbs sold for more than ten times a skilled craftworker's yearly income.",
+      "source": "https://en.wikipedia.org/wiki/Tulip_mania"
+     },
+     {
+      "text": "David Ricardo argued in 1817 that two countries can both gain from trade even if one is better at making everything. What matters is what each gives up.",
+      "source": "https://en.wikipedia.org/wiki/Comparative_advantage"
+     },
+     {
+      "text": "Elinor Ostrom showed that communities often manage shared forests, fisheries and water well by making their own rules. In 2009 she became the first woman to win the economics Nobel.",
+      "source": "https://en.wikipedia.org/wiki/Elinor_Ostrom"
+     },
+     {
+      "text": "For a few goods, called Giffen goods, a higher price makes people buy more. If a staple food gets dearer, poor households may have to cut back on everything else.",
+      "source": "https://en.wikipedia.org/wiki/Giffen_good"
+     },
+     {
+      "text": "The worst inflation on record was in Hungary in 1946, when prices doubled about every 15 hours.",
+      "source": "https://en.wikipedia.org/wiki/Hyperinflation"
+     },
+     {
+      "text": "Goodhart's law says that when a measure becomes a target, it stops being a good measure.",
+      "source": "https://en.wikipedia.org/wiki/Goodhart's_law"
+     },
+     {
+      "text": "Finishing a bad film because you paid for the ticket is the sunk cost fallacy. The money is gone either way, so only what comes next should count.",
+      "source": "https://en.wikipedia.org/wiki/Sunk_cost"
+     },
+     {
+      "text": "On the island of Yap, huge stone discs serve as money. Many never move. One lost at sea still counted, because everyone agreed on who owned it.",
+      "source": "https://en.wikipedia.org/wiki/Rai_stones"
+     }
+    ]
+   },
+   {
+    "id": "language",
+    "name": "Language",
+    "facts": [
+     {
+      "text": "The word robot comes from a 1920 Czech play, R.U.R. It is based on robota, meaning forced labour.",
+      "source": "https://en.wikipedia.org/wiki/R.U.R."
+     },
+     {
+      "text": "The word muscle comes from the Latin for little mouse, perhaps because a flexing muscle looks like a mouse moving under the skin.",
+      "source": "https://en.wikipedia.org/wiki/Muscle"
+     },
+     {
+      "text": "Korea's alphabet, Hangul, was designed in the 1440s under King Sejong so that ordinary people could learn to read. Its basic consonants show the shape the mouth makes.",
+      "source": "https://en.wikipedia.org/wiki/Hangul"
+     },
+     {
+      "text": "On the Canary Island of La Gomera, people can hold conversations across deep valleys in Silbo Gomero, a whistled form of Spanish.",
+      "source": "https://en.wikipedia.org/wiki/Silbo_Gomero"
+     },
+     {
+      "text": "Basque is not related to any other living language. It was spoken in the area before Latin arrived.",
+      "source": "https://en.wikipedia.org/wiki/Basque_language"
+     },
+     {
+      "text": "Papua New Guinea has more languages than any other country, more than 800 of them.",
+      "source": "https://en.wikipedia.org/wiki/Languages_of_Papua_New_Guinea"
+     },
+     {
+      "text": "Quarantine comes from the Venetian for forty days, the time ships had to wait at anchor to keep plague out.",
+      "source": "https://en.wikipedia.org/wiki/Quarantine"
+     },
+     {
+      "text": "Sequoyah could not read any language when he set out to create a writing system for Cherokee. He completed it in 1821, and it spread rapidly through the Cherokee Nation.",
+      "source": "https://en.wikipedia.org/wiki/Sequoyah"
+     },
+     {
+      "text": "A famous Chinese poem tells a story about a poet who eats lions using only the syllable shi. The tones differ, but in Mandarin it is almost impossible to follow by ear.",
+      "source": "https://en.wikipedia.org/wiki/Lion-Eating_Poet_in_the_Stone_Den"
+     }
+    ]
+   },
+   {
+    "id": "philosophy",
+    "name": "Philosophy",
+    "facts": [
+     {
+      "text": "Marcus Aurelius wrote his Meditations while he was emperor of Rome. They were private notes to himself, not a book he meant to publish.",
+      "source": "https://en.wikipedia.org/wiki/Meditations"
+     },
+     {
+      "text": "Zhuangzi dreamed he was a butterfly. On waking, he wondered whether he was a man who had dreamed of being a butterfly, or a butterfly now dreaming of being a man.",
+      "source": "https://en.wikipedia.org/wiki/Zhuangzi_(book)"
+     },
+     {
+      "text": "Socrates left no writings. What we know of him comes from others, mostly his students Plato and Xenophon.",
+      "source": "https://en.wikipedia.org/wiki/Socrates"
+     },
+     {
+      "text": "If every plank of a ship is replaced over time, is it still the same ship? Philosophers have argued about the Ship of Theseus since antiquity.",
+      "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+     },
+     {
+      "text": "Is it right to divert a runaway trolley so that it kills one person instead of five? Philippa Foot introduced the modern version of this puzzle in 1967.",
+      "source": "https://en.wikipedia.org/wiki/Trolley_problem"
+     },
+     {
+      "text": "Plato imagined prisoners in a cave who see only shadows on a wall and take them for reality. Philosophy, he suggested, is turning to face the light.",
+      "source": "https://en.wikipedia.org/wiki/Allegory_of_the_cave"
+     },
+     {
+      "text": "When Alexander the Great offered Diogenes any favour he wanted, the philosopher is said to have asked him to stop blocking the sunlight.",
+      "source": "https://en.wikipedia.org/wiki/Diogenes"
+     },
+     {
+      "text": "One is not born, but rather becomes, a woman. With that claim in The Second Sex, in 1949, Simone de Beauvoir separated biology from social expectation.",
+      "source": "https://en.wikipedia.org/wiki/The_Second_Sex"
+     },
+     {
+      "text": "Jeremy Bentham, who argued for the greatest happiness of the greatest number, had his body preserved. His dressed skeleton still sits on display at University College London.",
+      "source": "https://en.wikipedia.org/wiki/Jeremy_Bentham"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Arts and culture",
+  "topics": [
+   {
+    "id": "art",
+    "name": "Art",
+    "facts": [
+     {
+      "text": "The Mona Lisa became world famous partly because it was stolen in 1911. Picasso was among the people questioned.",
+      "source": "https://en.wikipedia.org/wiki/Mona_Lisa"
+     },
+     {
+      "text": "Hokusai was in his seventies when he made The Great Wave. Its striking blue was Prussian blue, a pigment newly imported to Japan.",
+      "source": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+     },
+     {
+      "text": "Renaissance painters' finest blue, ultramarine, was ground from lapis lazuli mined in Afghanistan. It was so costly that it was often saved for the robes of the Virgin Mary.",
+      "source": "https://en.wikipedia.org/wiki/Ultramarine"
+     },
+     {
+      "text": "Van Gogh based The Starry Night on the view from his window at an asylum in Saint-Rémy, then added an imaginary village.",
+      "source": "https://en.wikipedia.org/wiki/The_Starry_Night"
+     },
+     {
+      "text": "Ancient Greek statues were not meant to be plain white. They were painted in bright colours that have mostly worn away.",
+      "source": "https://en.wikipedia.org/wiki/Ancient_Greek_sculpture"
+     },
+     {
+      "text": "Kintsugi is the Japanese art of mending broken pottery with lacquer mixed with gold, so the repair becomes part of the object's history instead of being hidden.",
+      "source": "https://en.wikipedia.org/wiki/Kintsugi"
+     },
+     {
+      "text": "Girl with a Pearl Earring is probably not a portrait of a real person. It is a tronie, a Dutch study of a type of face or expression.",
+      "source": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+     }
+    ]
+   },
+   {
+    "id": "music",
+    "name": "Music",
+    "facts": [
+     {
+      "text": "Beethoven was almost completely deaf when his Ninth Symphony premiered in 1824. A singer had to turn him around to see the audience applauding.",
+      "source": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
+     },
+     {
+      "text": "John Cage's 4′33″ asks the musicians not to play a note. The music is whatever sounds happen in the room.",
+      "source": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3"
+     },
+     {
+      "text": "The even tuning used on modern pianos was worked out mathematically by a Ming dynasty prince, Zhu Zaiyu, in 1584.",
+      "source": "https://en.wikipedia.org/wiki/Zhu_Zaiyu"
+     },
+     {
+      "text": "The oldest complete piece of music that survives with its notation is carved on an ancient Greek tombstone. Its words say: while you live, shine.",
+      "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph"
+     },
+     {
+      "text": "Stravinsky's The Rite of Spring caused an uproar in the audience at its Paris premiere in 1913. It is now one of the most influential works of the century.",
+      "source": "https://en.wikipedia.org/wiki/The_Rite_of_Spring"
+     },
+     {
+      "text": "In blind tests, expert violinists have not reliably preferred priceless Stradivarius violins to good modern ones.",
+      "source": "https://en.wikipedia.org/wiki/Stradivarius"
+     },
+     {
+      "text": "The theremin is played without being touched. The player's hands move near two antennas, one for pitch and one for volume.",
+      "source": "https://en.wikipedia.org/wiki/Theremin"
+     },
+     {
+      "text": "Allegri's Miserere was long guarded by the Vatican. According to a famous story, the 14-year-old Mozart heard it there and wrote it down from memory.",
+      "source": "https://en.wikipedia.org/wiki/Miserere_(Allegri)"
+     },
+     {
+      "text": "Hildegard of Bingen, a 12th-century German abbess, is one of the best-known composers of the Middle Ages. She also wrote on medicine and natural history.",
+      "source": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen"
+     }
+    ]
+   },
+   {
+    "id": "literature",
+    "name": "Literature",
+    "facts": [
+     {
+      "text": "The Tale of Genji, often called the world's first novel, was written in the early 11th century by Murasaki Shikibu, a lady-in-waiting at the Japanese court.",
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
+     },
+     {
+      "text": "Mary Shelley began Frankenstein at 18, during a rainy summer in which Lord Byron challenged his guests to write ghost stories.",
+      "source": "https://en.wikipedia.org/wiki/Frankenstein"
+     },
+     {
+      "text": "An unknown writer published a fake sequel to Don Quixote. Cervantes answered with his own second part in 1615, in which the characters mock the fake.",
+      "source": "https://en.wikipedia.org/wiki/Don_Quixote"
+     },
+     {
+      "text": "Aladdin was not in the original Arabic One Thousand and One Nights. A French translator added it after hearing it from a Syrian storyteller, Hanna Diyab.",
+      "source": "https://en.wikipedia.org/wiki/Aladdin"
+     },
+     {
+      "text": "Franz Kafka asked his friend Max Brod to burn his unpublished work. Brod published it instead, including The Trial and The Castle.",
+      "source": "https://en.wikipedia.org/wiki/Franz_Kafka"
+     },
+     {
+      "text": "The Epic of Gilgamesh, from ancient Mesopotamia, tells of a man who survives a great flood by building a boat. It was written down long before the Bible.",
+      "source": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
+     },
+     {
+      "text": "Beowulf survives in only one medieval manuscript, and that was scorched in a library fire in 1731.",
+      "source": "https://en.wikipedia.org/wiki/Beowulf"
+     },
+     {
+      "text": "Agatha Christie disappeared for 11 days in 1926, prompting a huge search. She was found at a hotel, registered under another name, and never explained it in her autobiography.",
+      "source": "https://en.wikipedia.org/wiki/Agatha_Christie"
+     },
+     {
+      "text": "The first author known by name is Enheduanna, a high priestess in the Sumerian city of Ur more than 4,000 years ago.",
+      "source": "https://en.wikipedia.org/wiki/Enheduanna"
+     }
+    ]
+   },
+   {
+    "id": "architecture",
+    "name": "Architecture",
+    "facts": [
+     {
+      "text": "Construction of Barcelona's Sagrada Família began in 1882. Gaudí, who took it over a year later, saw less than a quarter of it finished.",
+      "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+     },
+     {
+      "text": "The dome of the Pantheon in Rome is still the largest unreinforced concrete dome in the world, nearly 2,000 years after it was built.",
+      "source": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+     },
+     {
+      "text": "The Leaning Tower of Pisa began to tilt while it was still being built. Construction stretched over 199 years because of wars and unstable ground.",
+      "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+     },
+     {
+      "text": "The Eiffel Tower was meant to stand for only 20 years. It was kept partly because it was so useful for radio.",
+      "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+     },
+     {
+      "text": "The Great Wall of China can't be seen from the Moon with the naked eye. The wall is long, but far too narrow.",
+      "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+     },
+     {
+      "text": "Hagia Sophia in Istanbul was completed in 537 as a cathedral. It has since been a mosque, a museum and a mosque again.",
+      "source": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+     },
+     {
+      "text": "Brunelleschi's dome in Florence is still the largest brick dome ever built. He raised it without the usual wooden framework to hold it up from below.",
+      "source": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+     },
+     {
+      "text": "The Sydney Opera House opened in 1973, ten years late and at about 14 times its original budget. Its architect, Jørn Utzon, had resigned and never saw it finished.",
+      "source": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+     }
+    ]
+   },
+   {
+    "id": "film",
+    "name": "Film",
+    "facts": [
+     {
+      "text": "A popular story says that early cinema audiences fled in panic from an 1896 film of an arriving train. Historians doubt that it ever happened.",
+      "source": "https://en.wikipedia.org/wiki/L'Arriv%C3%A9e_d'un_train_en_gare_de_La_Ciotat"
+     },
+     {
+      "text": "The mechanical sharks built for Jaws kept breaking down, so Steven Spielberg mostly suggested the animal instead. Many think the film is scarier for it.",
+      "source": "https://en.wikipedia.org/wiki/Jaws_(film)"
+     },
+     {
+      "text": "Georges Méliès made A Trip to the Moon in 1902. Its picture of a rocket stuck in the Moon's eye is one of the most famous images in cinema.",
+      "source": "https://en.wikipedia.org/wiki/A_Trip_to_the_Moon"
+     },
+     {
+      "text": "Alice Guy-Blaché began directing in 1896 and was among the first people to tell a story on film. She later ran her own studio in the United States.",
+      "source": "https://en.wikipedia.org/wiki/Alice_Guy-Blach%C3%A9"
+     },
+     {
+      "text": "Akira Kurosawa's Seven Samurai, from 1954, was remade in Hollywood as the western The Magnificent Seven.",
+      "source": "https://en.wikipedia.org/wiki/Seven_Samurai"
+     },
+     {
+      "text": "Toy Story, released in 1995, was the first feature film made entirely with computer animation.",
+      "source": "https://en.wikipedia.org/wiki/Toy_Story"
+     },
+     {
+      "text": "In a famous experiment, viewers praised an actor's changing expression as he looked at soup, a coffin and a woman. His face was the same shot each time. The editing did the acting.",
+      "source": "https://en.wikipedia.org/wiki/Kuleshov_effect"
+     }
+    ]
+   },
+   {
+    "id": "mythology",
+    "name": "Mythology",
+    "facts": [
+     {
+      "text": "Thursday is named after Thor, the Norse god of thunder. In several Romance languages the same day belongs to Jupiter, his Roman counterpart.",
+      "source": "https://en.wikipedia.org/wiki/Thursday"
+     },
+     {
+      "text": "In Greek myth, Prometheus stole fire for humanity. Zeus had him chained to a rock, where an eagle ate his liver each day and it grew back each night.",
+      "source": "https://en.wikipedia.org/wiki/Prometheus"
+     },
+     {
+      "text": "Anansi, the trickster spider of Akan folklore in West Africa, crossed the Atlantic in the stories of enslaved people and lives on in the Caribbean.",
+      "source": "https://en.wikipedia.org/wiki/Anansi"
+     },
+     {
+      "text": "In Japanese myth, the sun goddess Amaterasu once hid in a cave and left the world dark. The other gods lured her out with laughter and a mirror.",
+      "source": "https://en.wikipedia.org/wiki/Amaterasu"
+     },
+     {
+      "text": "Ancient Egyptians believed the heart of the dead was weighed against a feather. If it was heavy with wrongdoing, the monster Ammit devoured it.",
+      "source": "https://en.wikipedia.org/wiki/Ammit"
+     },
+     {
+      "text": "Sisyphus cheated death twice in Greek myth. His punishment was to push a boulder up a hill for ever, only for it to roll back down each time.",
+      "source": "https://en.wikipedia.org/wiki/Sisyphus"
+     },
+     {
+      "text": "Chang'e is the Chinese goddess of the Moon, celebrated at the Mid-Autumn Festival. China named its lunar spacecraft after her.",
+      "source": "https://en.wikipedia.org/wiki/Chang'e"
+     },
+     {
+      "text": "Quetzalcoatl, the feathered serpent, was an Aztec god of wind and learning. Similar feathered serpents appear in art from much older Mesoamerican cultures.",
+      "source": "https://en.wikipedia.org/wiki/Quetzalcoatl"
+     }
+    ]
+   },
+   {
+    "id": "food",
+    "name": "Food",
+    "facts": [
+     {
+      "text": "Ketchup began as a fermented fish sauce in Asia. The tomato version came much later.",
+      "source": "https://en.wikipedia.org/wiki/Ketchup"
+     },
+     {
+      "text": "There were no tomatoes in Italian cooking until after the 1500s. The plant comes from the Americas.",
+      "source": "https://en.wikipedia.org/wiki/Tomato"
+     },
+     {
+      "text": "Vanilla could be farmed around the world thanks to Edmond Albius. In 1841, aged 12 and enslaved, he found a quick way to pollinate the orchid by hand.",
+      "source": "https://en.wikipedia.org/wiki/Edmond_Albius"
+     },
+     {
+      "text": "Cocoa beans were used as money in Mesoamerica before the Spanish arrived.",
+      "source": "https://en.wikipedia.org/wiki/Cocoa_bean"
+     },
+     {
+      "text": "Birds can't feel the burn of chilli peppers. They eat the fruit and spread the seeds, while mammals are put off by the heat.",
+      "source": "https://en.wikipedia.org/wiki/Capsaicin"
+     },
+     {
+      "text": "Green, white, oolong and black tea all come from the same plant. The difference is in how the leaves are processed.",
+      "source": "https://en.wikipedia.org/wiki/Camellia_sinensis"
+     },
+     {
+      "text": "The croissant descends from the kipferl, a crescent-shaped pastry from Austria.",
+      "source": "https://en.wikipedia.org/wiki/Croissant"
+     },
+     {
+      "text": "The taste umami was identified in 1908 by the chemist Kikunae Ikeda, who traced the savoury flavour of seaweed broth to glutamate.",
+      "source": "https://en.wikipedia.org/wiki/Umami"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "History and places",
+  "topics": [
+   {
+    "id": "ancient-history",
+    "name": "Ancient history",
+    "facts": [
+     {
+      "text": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid, which was already about 2,500 years old when she was born.",
+      "source": "https://en.wikipedia.org/wiki/Cleopatra"
+     },
+     {
+      "text": "The Rosetta Stone, the key to reading Egyptian hieroglyphs, carries a fairly dry priestly decree about King Ptolemy V. It mattered because the same text appears in three scripts.",
+      "source": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+     },
+     {
+      "text": "The Terracotta Army was discovered in 1974 by farmers digging a well. It had guarded the tomb of China's first emperor for more than 2,000 years.",
+      "source": "https://en.wikipedia.org/wiki/Terracotta_Army"
+     },
+     {
+      "text": "A shipwreck found off a Greek island in 1901 held a bronze device with dozens of gears. The ancient Greeks used it to predict eclipses and the positions of the Sun and Moon.",
+      "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+     },
+     {
+      "text": "One of the oldest known customer complaints is a clay tablet from about 1750 BC. A man named Nanni was furious about being sold poor-quality copper.",
+      "source": "https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-n%C4%81%E1%B9%A3ir"
+     },
+     {
+      "text": "The carved stone pillars of Göbekli Tepe in Turkey were raised about 11,000 years ago, thousands of years before Stonehenge or the invention of writing.",
+      "source": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+     },
+     {
+      "text": "The Roman emperor Diocletian gave up power voluntarily and retired to his palace to tend his vegetable garden. Asked to return, he is said to have pointed to his cabbages.",
+      "source": "https://en.wikipedia.org/wiki/Diocletian"
+     },
+     {
+      "text": "Around 2500 BC the city of Mohenjo-daro, in today's Pakistan, had a planned street grid, brick houses and covered drains.",
+      "source": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+     },
+     {
+      "text": "The ancient Olympic Games, traditionally dated from 776 BC, were held for more than a thousand years. A truce was meant to let athletes and spectators travel safely.",
+      "source": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+     }
+    ]
+   },
+   {
+    "id": "medieval-to-1800",
+    "name": "Medieval to 1800",
+    "facts": [
+     {
+      "text": "Teaching was under way at Oxford by 1096, more than two centuries before the Aztecs founded their capital, Tenochtitlan, in 1325.",
+      "source": "https://en.wikipedia.org/wiki/University_of_Oxford"
+     },
+     {
+      "text": "When Mansa Musa of Mali passed through Cairo in 1324 on his way to Mecca, he gave away so much gold that its value there reportedly fell for years.",
+      "source": "https://en.wikipedia.org/wiki/Mansa_Musa"
+     },
+     {
+      "text": "The Chinese admiral Zheng He led enormous fleets as far as East Africa in the early 1400s, decades before Columbus crossed the Atlantic.",
+      "source": "https://en.wikipedia.org/wiki/Zheng_He"
+     },
+     {
+      "text": "The words algebra and algorithm both go back to one 9th-century scholar in Baghdad. Algebra comes from the title of his book, and algorithm from his name, al-Khwarizmi.",
+      "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi"
+     },
+     {
+      "text": "King John agreed to Magna Carta in 1215, and the Pope annulled it within months. Later kings reissued it, and its reputation grew over the centuries.",
+      "source": "https://en.wikipedia.org/wiki/Magna_Carta"
+     },
+     {
+      "text": "In the summer of 1518, people in Strasbourg began to dance and could not seem to stop. The outbreak lasted for weeks, and its cause is still debated.",
+      "source": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+     },
+     {
+      "text": "The massive stone walls of Great Zimbabwe were built without mortar by ancestors of the Shona people. Colonial authorities long refused to admit that Africans had made them.",
+      "source": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+     },
+     {
+      "text": "The Black Death swept through Europe in the mid-1300s and may have killed as much as half of the continent's people.",
+      "source": "https://en.wikipedia.org/wiki/Black_Death"
+     }
+    ]
+   },
+   {
+    "id": "modern-history",
+    "name": "Modern history",
+    "facts": [
+     {
+      "text": "The shortest war on record, between Britain and Zanzibar in 1896, was over in less than 45 minutes.",
+      "source": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+     },
+     {
+      "text": "In 1932 Australia sent soldiers with machine guns to cull emus that were damaging crops. The birds scattered so well that the operation was withdrawn.",
+      "source": "https://en.wikipedia.org/wiki/Emu_War"
+     },
+     {
+      "text": "Zheng Yi Sao, who is said to have worked in a floating brothel, came to lead one of history's largest pirate confederations. In 1810 she negotiated her surrender and lived on to about 68.",
+      "source": "https://en.wikipedia.org/wiki/Zheng_Yi_Sao"
+     },
+     {
+      "text": "The Berlin Wall fell on the night of a mistake. In 1989 the official Günter Schabowski, unsure of his notes, told reporters that new travel rules applied immediately.",
+      "source": "https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
+     },
+     {
+      "text": "The Haitian Revolution is one of the only known uprisings by enslaved people to have led to the founding of a state free of slavery. Haiti declared independence in 1804.",
+      "source": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+     },
+     {
+      "text": "In 1893 New Zealand became the first self-governing country in which women could vote in parliamentary elections.",
+      "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand"
+     },
+     {
+      "text": "In 1983 a Soviet warning system reported incoming American missiles. The officer on duty, Stanislav Petrov, judged it a false alarm, and he was right.",
+      "source": "https://en.wikipedia.org/wiki/Stanislav_Petrov"
+     },
+     {
+      "text": "At Christmas in 1914, soldiers on both sides of the Western Front climbed out of their trenches to exchange gifts and sing. Some even kicked a football about.",
+      "source": "https://en.wikipedia.org/wiki/Christmas_truce"
+     }
+    ]
+   },
+   {
+    "id": "geography",
+    "name": "Geography",
+    "facts": [
+     {
+      "text": "France uses more time zones than any other country, 12 of them, thanks to its overseas territories.",
+      "source": "https://en.wikipedia.org/wiki/Time_in_France"
+     },
+     {
+      "text": "On many world maps Greenland looks about the size of Africa. Africa is actually around 14 times larger.",
+      "source": "https://en.wikipedia.org/wiki/Mercator_projection"
+     },
+     {
+      "text": "Measured from its base on the ocean floor, Mauna Kea in Hawaii is taller than Mount Everest.",
+      "source": "https://en.wikipedia.org/wiki/Mauna_Kea"
+     },
+     {
+      "text": "Lake Baikal in Siberia is the world's deepest lake and holds more than a fifth of the fresh water on Earth's surface that isn't frozen.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Baikal"
+     },
+     {
+      "text": "The largest desert in the world is Antarctica. A desert is defined by how little rain or snow it gets, not by heat.",
+      "source": "https://en.wikipedia.org/wiki/Desert"
+     },
+     {
+      "text": "Point Nemo in the South Pacific is the spot in the ocean farthest from any land. The nearest people are sometimes astronauts passing overhead.",
+      "source": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
+     },
+     {
+      "text": "Lesotho is completely surrounded by South Africa, and it is the only independent country that lies entirely above 1,000 metres.",
+      "source": "https://en.wikipedia.org/wiki/Lesotho"
+     },
+     {
+      "text": "The shores of the Dead Sea are the lowest land on Earth, more than 430 metres below sea level.",
+      "source": "https://en.wikipedia.org/wiki/Dead_Sea"
+     }
+    ]
+   }
+  ]
  }
 ]

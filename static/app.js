@@ -11,9 +11,13 @@ let lastCategory = null;
 let undoAction = null;
 let toastTimer;
 let onName = null;
-let facts = [];
+let groups = []; // built-in knowledge: groups of topics, each with facts
+let facts = []; // every fact, flattened
+let topicsOff = new Set(); // topic ids kept off the home page
+let savingTopics = Promise.resolve();
 let fact = null;
 let cardIds = []; // entries showing on the home page
+let cardFacts = []; // facts filling the cards that entries don't
 const flipped = new Set();
 
 async function api(method, path, data) {
@@ -51,6 +55,8 @@ function render() {
   renderCategoryOptions();
   if (!$("page-list").hidden) renderList();
   if (!$("page-home").hidden) renderHome();
+  if (!$("page-knowledge").hidden) renderKnowledge();
+  if (!$("page-topic").hidden) renderTopic();
 }
 
 function renderNav() {
@@ -305,6 +311,88 @@ async function setOnHome(changed, onHome) {
   renderList();
 }
 
+// Knowledge
+
+const findTopic = (id) => groups.flatMap((g) => g.topics).find((t) => t.id === id);
+const homeFacts = () => facts.filter((f) => !topicsOff.has(f.topic.id));
+
+function renderTopicNav() {
+  $("count-knowledge").textContent = facts.length;
+  $("nav-topics").replaceChildren(...groups.map((g) => el("details", {},
+    el("summary", {}, g.name),
+    ...g.topics.map((t) => el("a", { href: `#topic/${t.id}` }, t.name, " ", el("span", { className: "count" }, String(t.facts.length)))),
+  )));
+}
+
+function renderKnowledge() {
+  $("topic-groups").replaceChildren(...groups.map((g) => {
+    const allOn = g.topics.every((t) => !topicsOff.has(t.id));
+    const toggle = el("button", { type: "button", className: "quiet" }, allOn ? "Untick all" : "Tick all");
+    toggle.setAttribute("aria-label", `${toggle.textContent}: ${g.name}`);
+    toggle.onclick = () => showTopics(g.topics, !allOn);
+    return el("section", {},
+      el("div", { className: "row" }, el("h3", {}, g.name), toggle),
+      el("ul", { className: "topics" }, ...g.topics.map((t) => {
+        const box = el("input", { type: "checkbox", id: `topic-${t.id}`, checked: !topicsOff.has(t.id) });
+        box.setAttribute("aria-label", `Show ${t.name} on home`);
+        box.onchange = () => showTopics([t], box.checked);
+        return el("li", {}, box, el("a", { href: `#topic/${t.id}` }, t.name), el("span", { className: "count" }, String(t.facts.length)));
+      })),
+    );
+  }));
+}
+
+function renderTopic() {
+  const topic = findTopic(currentHash().split("/")[1]);
+  $("topic-heading").textContent = topic.name;
+  $("topic-home").checked = !topicsOff.has(topic.id);
+  $("topic-home").onchange = () => showTopics([topic], $("topic-home").checked);
+  $("topic-facts").replaceChildren(...facts.filter((f) => f.topic === topic).map((f) =>
+    el("li", {}, el("p", { className: "text lead" }, f.text), factMeta(f))));
+}
+
+function factMeta(f) {
+  const button = el("button", { type: "button", className: "quiet" });
+  labelKeep(button, f);
+  button.onclick = () => keepFact(f, button);
+  return el("div", { className: "meta" }, renderSource(f.source), button);
+}
+
+function showTopics(topics, on) {
+  for (const t of topics) on ? topicsOff.delete(t.id) : topicsOff.add(t.id);
+  const focused = document.activeElement?.id;
+  render();
+  if (focused) $(focused)?.focus();
+  // One at a time, so quick clicks are saved in order.
+  const off = [...topicsOff];
+  savingTopics = savingTopics.then(() => api("PUT", "/topics", { off })).catch((err) => toast(err.message));
+}
+
+function labelKeep(button, f) {
+  const kept = entries.some((e) => e.body === f.text);
+  button.disabled = kept;
+  button.textContent = kept ? "Kept" : "Keep as flash card";
+}
+
+async function keepFact(f, button) {
+  button.disabled = true;
+  try {
+    let category = categories.find((c) => c.name.toLowerCase() === "fun facts");
+    if (!category) {
+      category = await api("POST", "/categories", { name: "Fun facts" });
+      categories.push(category);
+    }
+    entries.unshift(await api("POST", "/entries", {
+      body: f.text, source: f.source, title: "", category_id: category.id, on_home: true,
+    }));
+    render();
+    toast("Saved to Fun facts");
+  } catch (err) {
+    labelKeep(button, f);
+    toast(err.message);
+  }
+}
+
 // Home
 
 function stored(key, fallback) {
@@ -341,6 +429,7 @@ const homeEntries = () => entries.filter((e) => e.on_home);
 function shuffleCards() {
   flipped.clear();
   cardIds = draw("seen-cards", homeEntries().map((e) => e.id), cardCount());
+  cardFacts = [];
   renderHome();
 }
 
@@ -351,10 +440,31 @@ function renderHome() {
   const missing = Math.min(cardCount(), available.length) - cardIds.length;
   if (missing > 0) cardIds.push(...draw("seen-cards", available.filter((id) => !cardIds.includes(id)), missing));
 
-  $("cards").replaceChildren(...cardIds.map((id) => renderCard(entries.find((e) => e.id === id))));
-  $("cards-empty").hidden = available.length > 0;
-  $("shuffle").hidden = available.length <= cardIds.length;
+  // Facts from the chosen topics fill the big spot and any cards left over.
+  const usable = homeFacts().filter((f) => f === fact || !entries.some((e) => e.on_home && e.body === f.text));
+  if (!usable.includes(fact)) fact = drawFacts(usable, 1)[0] ?? null;
+  const spare = usable.filter((f) => f !== fact);
+  const room = cardCount() - cardIds.length;
+  cardFacts = cardFacts.filter((f) => spare.includes(f)).slice(0, room);
+  cardFacts.push(...drawFacts(spare.filter((f) => !cardFacts.includes(f)), room - cardFacts.length));
+
+  $("cards").replaceChildren(
+    ...cardIds.map((id) => renderCard(entries.find((e) => e.id === id))),
+    ...cardFacts.map(renderFactCard),
+  );
+  const shown = cardIds.length + cardFacts.length;
+  $("cards-empty").hidden = shown > 0;
+  $("shuffle").hidden = available.length + spare.length <= shown;
   renderFact();
+}
+
+function drawFacts(from, count) {
+  if (count <= 0 || !from.length) return [];
+  return draw("seen-facts", from.map((f) => f.text), count).map((text) => from.find((f) => f.text === text));
+}
+
+function renderFactCard(f) {
+  return el("li", {}, el("p", { className: "card-category" }, f.topic.name), el("p", { className: "text" }, f.text), factMeta(f));
 }
 
 function renderCard(entry) {
@@ -374,21 +484,18 @@ function renderCard(entry) {
 }
 
 function nextFact() {
-  if (!facts.length) return;
-  const [text] = draw("seen-facts", facts.map((f) => f.text), 1);
-  fact = facts.find((f) => f.text === text);
+  const others = homeFacts().filter((f) => f !== fact && !cardFacts.includes(f));
+  fact = drawFacts(others, 1)[0] ?? fact;
   renderFact();
 }
 
 function renderFact() {
   $("fact").hidden = !fact;
   if (!fact) return;
-  const kept = entries.some((e) => e.body === fact.text);
-  $("fact-topic").textContent = fact.topic;
+  $("fact-topic").replaceChildren(el("a", { href: `#topic/${fact.topic.id}` }, fact.topic.name));
   $("fact-text").textContent = fact.text;
   $("fact-source").href = fact.source;
-  $("keep-fact").disabled = kept;
-  $("keep-fact").textContent = kept ? "Kept" : "Keep as flash card";
+  labelKeep($("keep-fact"), fact);
 }
 
 $("next-fact").onclick = nextFact;
@@ -398,32 +505,16 @@ $("card-count").onchange = () => {
   renderHome();
 };
 
-$("keep-fact").onclick = async () => {
-  $("keep-fact").disabled = true;
-  try {
-    let category = categories.find((c) => c.name.toLowerCase() === "fun facts");
-    if (!category) {
-      category = await api("POST", "/categories", { name: "Fun facts" });
-      categories.push(category);
-    }
-    entries.unshift(await api("POST", "/entries", {
-      body: fact.text, source: fact.source, title: "", category_id: category.id, on_home: true,
-    }));
-    render();
-    toast("Saved to Fun facts");
-  } catch (err) {
-    renderFact();
-    toast(err.message);
-  }
-};
+$("keep-fact").onclick = () => keepFact(fact, $("keep-fact"));
 
 // Pages
 
-// Addresses: #home, #add, #all, #category/ID, #edit/ID
+// Addresses: #home, #add, #all, #category/ID, #edit/ID, #knowledge, #topic/NAME
 function currentHash() {
-  const [, page, id] = location.hash.match(/^#(home|add|all|category|edit)(?:\/(\d+))?$/) ?? [];
+  const [, page, id] = location.hash.match(/^#(home|add|all|category|edit|knowledge|topic)(?:\/([a-z0-9-]+))?$/) ?? [];
   if (page === "category") return categories.some((c) => c.id === Number(id)) ? `#category/${id}` : "#all";
   if (page === "edit") return entries.some((e) => e.id === Number(id)) ? `#edit/${id}` : "#all";
+  if (page === "topic") return findTopic(id) ? `#topic/${id}` : "#knowledge";
   return page ? `#${page}` : "#home";
 }
 
@@ -432,7 +523,9 @@ function showPage() {
   const isForm = page === "add" || page === "edit";
   $("page-home").hidden = page !== "home";
   $("page-form").hidden = !isForm;
-  $("page-list").hidden = isForm || page === "home";
+  $("page-list").hidden = page !== "all" && page !== "category";
+  $("page-knowledge").hidden = page !== "knowledge";
+  $("page-topic").hidden = page !== "topic";
 
   if (page === "add" && editingId !== null) stopEdit();
   // Coming back to an edit in progress keeps what was typed.
@@ -447,7 +540,10 @@ function showPage() {
   }
 
   render();
-  document.querySelector("#sidebar [aria-current]")?.scrollIntoView({ block: "nearest", inline: "nearest" });
+  const current = document.querySelector("#sidebar [aria-current]");
+  const group = current?.closest("details");
+  if (group) group.open = true;
+  current?.scrollIntoView({ block: "nearest", inline: "nearest" });
   scrollTo(0, 0);
   if (isForm) $("body").focus();
 }
@@ -522,7 +618,9 @@ $("logout").onclick = async () => {
 };
 
 async function load() {
-  ({ categories, entries } = await api("GET", "/all"));
+  const data = await api("GET", "/all");
+  ({ categories, entries } = data);
+  topicsOff = new Set(data.topics_off);
   lastCategory ??= categories[0]?.id ?? null;
 }
 
@@ -541,6 +639,9 @@ async function start() {
   $("logout").hidden = local;
   $("card-count").value = stored("card-count", 3);
   if (!$("card-count").value) $("card-count").value = 3;
+  groups = await fetch("/facts.json").then((res) => res.json()).catch(() => []);
+  facts = groups.flatMap((g) => g.topics.flatMap((topic) => topic.facts.map((f) => ({ ...f, topic }))));
+  renderTopicNav();
   try {
     await load();
   } catch (err) {
@@ -549,7 +650,5 @@ async function start() {
     return;
   }
   showPage();
-  facts = await fetch("/facts.json").then((res) => res.json()).catch(() => []);
-  nextFact();
 }
 start();

@@ -150,8 +150,27 @@ def get_entry(db, entry_id):
     return dict(row)
 
 
+def topics_off(db):
+    row = db.execute("SELECT value FROM settings WHERE key = 'topics_off'").fetchone()
+    return json.loads(row["value"]) if row else []
+
+
+def set_topics_off(db, _id, data):
+    """Remember which built-in knowledge topics to keep off the home page."""
+    off = data.get("off")
+    if (
+        not isinstance(off, list)
+        or len(off) > 200
+        or any(not isinstance(topic, str) or len(topic) > 60 for topic in off)
+    ):
+        raise ApiError(400, "Bad request.")
+    db.execute("INSERT OR REPLACE INTO settings VALUES ('topics_off', ?)", (json.dumps(off),))
+    return {"ok": True}
+
+
 def list_all(db, _id, _data):
     return {
+        "topics_off": topics_off(db),
         "categories": [dict(r) for r in db.execute("SELECT * FROM categories ORDER BY id")],
         "entries": [
             dict(r)
@@ -237,6 +256,7 @@ ROUTES = [
     ("DELETE", r"/api/entries/(\d+)", delete_entry),
     ("POST", r"/api/entries/(\d+)/restore", restore_entry),
     ("PUT", r"/api/home", set_on_home),
+    ("PUT", r"/api/topics", set_topics_off),
     ("POST", r"/api/categories", create_category),
     ("PUT", r"/api/categories/(\d+)", rename_category),
 ]
@@ -248,7 +268,7 @@ def backup_bytes(path):
         copy_path = Path(folder) / "tidbit.db"
         with closing(connect(path)) as source, closing(sqlite3.connect(copy_path)) as copy:
             source.backup(copy)
-            copy.execute("DELETE FROM settings")
+            copy.execute("DELETE FROM settings WHERE key = 'password'")
             copy.execute("DELETE FROM sessions")
             copy.commit()
             copy.execute("VACUUM")

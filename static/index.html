@@ -17,6 +17,8 @@
       <a href="#all" id="nav-all">All entries <span class="count" id="count-all"></span></a>
       <div id="nav-categories" role="group" aria-label="Categories"></div>
       <button type="button" id="new-category" class="quiet">New category</button>
+      <a href="#knowledge" id="nav-knowledge">Knowledge <span class="count" id="count-knowledge"></span></a>
+      <div id="nav-topics" role="group" aria-label="Knowledge topics"></div>
     </nav>
     <div class="account">
       <a href="/api/backup" class="quiet" download>Backup</a>
@@ -38,7 +40,7 @@
 
     <section id="cards-section" aria-labelledby="cards-heading">
       <div class="row">
-        <h2 id="cards-heading">From your entries</h2>
+        <h2 id="cards-heading">Flash cards</h2>
         <label for="card-count">Cards</label>
         <select id="card-count">
           <option>1</option><option>2</option><option>3</option><option>4</option><option>6</option>
@@ -46,7 +48,7 @@
         <button type="button" id="shuffle">Shuffle</button>
       </div>
       <ul id="cards"></ul>
-      <p id="cards-empty" hidden>No flash cards yet. Open <a href="#all">your entries</a> and tick “On home” for anything you want to remember.</p>
+      <p id="cards-empty" hidden>Nothing to show yet. Choose some <a href="#knowledge">knowledge topics</a>, or tick “On home” on any of <a href="#all">your entries</a>.</p>
     </section>
   </main>
 
@@ -87,6 +89,18 @@
     </div>
     <ul id="entries"></ul>
     <p id="empty" hidden></p>
+  </main>
+
+  <main id="page-knowledge" hidden>
+    <h2 class="page-heading">Knowledge</h2>
+    <p class="note">Ticked topics appear on your home page. These facts were written by AI and come with a Wikipedia link, so you can check anything that surprises you.</p>
+    <div id="topic-groups"></div>
+  </main>
+
+  <main id="page-topic" hidden>
+    <h2 class="page-heading" id="topic-heading"></h2>
+    <label class="check"><input type="checkbox" id="topic-home"> Show on home</label>
+    <ul id="topic-facts"></ul>
   </main>
 
   <div id="toast" role="status" hidden>
