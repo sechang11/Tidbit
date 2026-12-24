@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Tidbit</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Tidbit</h1>
+    <nav class="tabs" aria-label="Pages">
+      <a href="#home" id="tab-home">Home</a>
+      <a href="#index" id="tab-index">Index</a>
+    </nav>
+    <span class="account">
+      <a href="/api/backup" class="quiet" download>Backup</a>
+      <button type="button" id="phone" class="quiet" hidden>Phone access</button>
+      <button type="button" id="logout" class="quiet" hidden>Log out</button>
+    </span>
+    <button type="button" id="add">Add entry</button>
+  </header>
+
+  <main id="page-home" hidden>
+    <section id="fact" aria-labelledby="fact-topic" hidden>
+      <h2 id="fact-topic"></h2>
+      <p id="fact-text"></p>
+      <div class="row">
+        <button type="button" id="next-fact" class="primary">Another fact</button>
+        <button type="button" id="keep-fact">Keep as flash card</button>
+        <a id="fact-source" target="_blank" rel="noopener noreferrer">Read more</a>
+      </div>
+    </section>
+
+    <section id="cards-section" aria-labelledby="cards-heading">
+      <div class="row">
+        <h2 id="cards-heading">From your index</h2>
+        <label for="card-count">Cards</label>
+        <select id="card-count">
+          <option>1</option><option>2</option><option>3</option><option>4</option><option>6</option>
+        </select>
+        <button type="button" id="shuffle">Shuffle</button>
+      </div>
+      <ul id="cards"></ul>
+      <p id="cards-empty" hidden>No flash cards yet. In your <a href="#index">index</a>, tick “On home” for anything you want to remember.</p>
+    </section>
+  </main>
+
+  <div id="page-index" hidden>
+    <aside>
+      <form id="composer">
+        <h2 id="composer-heading">New entry</h2>
+
+        <label for="body">Text</label>
+        <textarea id="body" rows="5"></textarea>
+
+        <label for="source">Source</label>
+        <input id="source" autocomplete="off" placeholder="Paste a link">
+
+        <label for="category">Category</label>
+        <select id="category"></select>
+
+        <label for="title">Title <span class="optional">optional</span></label>
+        <input id="title" autocomplete="off">
+
+        <label class="check"><input type="checkbox" id="on-home"> Show on home</label>
+
+        <p id="form-error" role="alert" hidden></p>
+        <div class="form-actions">
+          <button type="submit" class="primary" id="save" title="Ctrl+Enter">Save</button>
+          <button type="button" id="cancel" hidden>Cancel</button>
+        </div>
+      </form>
+    </aside>
+
+    <main id="list">
+      <div class="toolbar">
+        <nav id="filters" class="tabs" aria-label="Categories"></nav>
+        <input id="search" type="search" placeholder="Search" aria-label="Search entries">
+      </div>
+      <div class="row" id="category-actions" hidden>
+        <button type="button" id="rename" class="quiet">Rename category</button>
+        <button type="button" id="all-home" class="quiet"></button>
+      </div>
+      <ul id="entries"></ul>
+      <p id="empty" hidden></p>
+    </main>
+  </div>
+
+  <div id="toast" role="status" hidden>
+    <span id="toast-text"></span>
+    <button type="button" id="undo">Undo</button>
+  </div>
+
+  <dialog id="name-dialog">
+    <form id="name-form">
+      <label for="name-input" id="name-label"></label>
+      <input id="name-input" autocomplete="off" maxlength="60">
+      <p id="name-error" role="alert" hidden></p>
+      <div class="form-actions">
+        <button type="submit" class="primary">Save</button>
+        <button type="button" id="name-cancel">Cancel</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="phone-dialog" aria-labelledby="phone-heading">
+    <form id="phone-form">
+      <h2 id="phone-heading">Phone access</h2>
+      <div id="phone-on">
+        <p>On your phone, connect to the same Wi-Fi as this computer and open:</p>
+        <p id="phone-address"></p>
+        <p>This computer has to be on. If the page doesn't load, check that Windows Firewall allows Python on private networks.</p>
+      </div>
+      <p id="phone-off">Choose a password to open Tidbit from your phone at home. Don't reuse one from another site.</p>
+      <label for="phone-password" id="phone-password-label"></label>
+      <input id="phone-password" type="password" autocomplete="new-password">
+      <p id="phone-error" role="alert" hidden></p>
+      <div class="form-actions">
+        <button type="submit" class="primary" id="phone-save"></button>
+        <button type="button" id="phone-stop">Turn off</button>
+        <button type="button" id="phone-close">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/app.js"></script>
+</body>
+</html>
