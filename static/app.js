@@ -5,6 +5,7 @@ let categories = [];
 let entries = [];
 let filter = null; // category id, or null for all
 let editingId = null;
+let returnTo = "#all"; // where to go after an edit
 let draft = null; // unsaved new entry, set aside while editing another
 let lastCategory = null;
 let undoAction = null;
@@ -46,31 +47,22 @@ function showError(id, message) {
 // Rendering
 
 function render() {
-  renderFilters();
+  renderNav();
   renderCategoryOptions();
-  renderEntries();
+  if (!$("page-list").hidden) renderList();
   if (!$("page-home").hidden) renderHome();
 }
 
-function renderFilters() {
-  const button = (id, name, count) => {
-    const b = el("button", { type: "button" }, name, el("span", { className: "count" }, String(count)));
-    b.setAttribute("aria-pressed", String(filter === id));
-    b.onclick = () => {
-      filter = id;
-      if (id !== null && editingId === null) lastCategory = id;
-      render();
-    };
-    return b;
-  };
-  $("filters").replaceChildren(
-    button(null, "All", entries.length),
-    ...categories.map((c) => button(c.id, c.name, entries.filter((e) => e.category_id === c.id).length)),
-  );
-  const inCategory = entries.filter((e) => e.category_id === filter);
-  $("category-actions").hidden = filter === null;
-  $("all-home").hidden = inCategory.length === 0;
-  $("all-home").textContent = inCategory.every((e) => e.on_home) ? "Take all off home" : "Put all on home";
+function renderNav() {
+  $("count-all").textContent = entries.length;
+  $("nav-categories").replaceChildren(...categories.map((c) => {
+    const count = entries.filter((e) => e.category_id === c.id).length;
+    return el("a", { href: `#category/${c.id}` }, c.name, " ", el("span", { className: "count" }, String(count)));
+  }));
+  for (const link of document.querySelectorAll("#sidebar nav a")) {
+    if (link.hash === currentHash()) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
 }
 
 function renderCategoryOptions() {
@@ -79,6 +71,15 @@ function renderCategoryOptions() {
     new Option("New category…", NEW_CATEGORY),
   );
   $("category").value = lastCategory;
+}
+
+function renderList() {
+  const inCategory = entries.filter((e) => e.category_id === filter);
+  $("list-heading").textContent = categories.find((c) => c.id === filter)?.name ?? "All entries";
+  $("category-actions").hidden = filter === null;
+  $("all-home").hidden = inCategory.length === 0;
+  $("all-home").textContent = inCategory.every((e) => e.on_home) ? "Take all off home" : "Put all on home";
+  renderEntries();
 }
 
 function renderEntries() {
@@ -90,9 +91,9 @@ function renderEntries() {
   });
   $("entries").replaceChildren(...shown.map(renderEntry));
   $("empty").hidden = shown.length > 0;
-  $("empty").textContent = words.length
-    ? "No entries match your search."
-    : "Nothing here yet. Write or paste something in the form and save it.";
+  $("empty").replaceChildren(
+    ...(words.length ? ["No entries match your search."] : ["Nothing here yet. ", el("a", { href: "#add" }, "Add an entry")]),
+  );
 }
 
 function renderEntry(entry) {
@@ -112,7 +113,7 @@ function renderEntry(entry) {
   const actions = el("span", { className: "actions" });
   const action = (label, onclick) => actions.append(el("button", { type: "button", className: "quiet", onclick }, label));
   if (entry.body) action("Copy", (e) => copy(entry.body, e.currentTarget));
-  action("Edit", () => startEdit(entry));
+  action("Edit", () => (location.hash = `#edit/${entry.id}`));
   action("Delete", () => remove(entry));
   meta.append(actions);
   li.append(meta);
@@ -154,7 +155,6 @@ function startEdit(entry) {
   if (editingId === null) draft = readForm();
   setEditing(entry.id);
   fillForm(entry);
-  $("body").focus();
 }
 
 function stopEdit() {
@@ -163,7 +163,10 @@ function stopEdit() {
   draft = null;
 }
 
-$("cancel").onclick = stopEdit;
+$("cancel").onclick = () => {
+  stopEdit();
+  location.hash = returnTo;
+};
 
 $("composer").onsubmit = async (event) => {
   event.preventDefault();
@@ -175,17 +178,15 @@ $("composer").onsubmit = async (event) => {
       const saved = await api("POST", "/entries", readForm());
       entries.unshift(saved);
       fillForm(null);
-      if (filter !== null) filter = saved.category_id;
-      $("search").value = "";
+      location.hash = `#category/${saved.category_id}`;
       toast("Saved");
     } else {
       const saved = await api("PUT", `/entries/${editingId}`, readForm());
       entries = entries.map((e) => (e.id === saved.id ? saved : e));
       stopEdit();
+      location.hash = returnTo;
       toast("Changes saved");
     }
-    render();
-    $("body").focus();
   } catch (err) {
     showError("form-error", err.message);
   } finally {
@@ -273,6 +274,14 @@ $("category").onchange = () => {
   });
 };
 
+$("new-category").onclick = () => {
+  askName("New category name", "", async (name) => {
+    const created = await api("POST", "/categories", { name });
+    categories.push(created);
+    location.hash = `#category/${created.id}`;
+  });
+};
+
 $("rename").onclick = () => {
   const category = categories.find((c) => c.id === filter);
   askName("Category name", category.name, async (name) => {
@@ -289,11 +298,11 @@ async function setOnHome(changed, onHome) {
   try {
     await api("PUT", "/home", { ids: changed.map((e) => e.id), on_home: onHome });
     for (const e of changed) e.on_home = Number(onHome);
+    if (changed.some((e) => e.id === editingId)) $("on-home").checked = onHome;
   } catch (err) {
     toast(err.message);
   }
-  renderFilters();
-  renderEntries();
+  renderList();
 }
 
 // Home
@@ -410,24 +419,39 @@ $("keep-fact").onclick = async () => {
 
 // Pages
 
+// Addresses: #home, #add, #all, #category/ID, #edit/ID
+function currentHash() {
+  const [, page, id] = location.hash.match(/^#(home|add|all|category|edit)(?:\/(\d+))?$/) ?? [];
+  if (page === "category") return categories.some((c) => c.id === Number(id)) ? `#category/${id}` : "#all";
+  if (page === "edit") return entries.some((e) => e.id === Number(id)) ? `#edit/${id}` : "#all";
+  return page ? `#${page}` : "#home";
+}
+
 function showPage() {
-  const page = location.hash === "#index" ? "index" : "home";
-  for (const name of ["home", "index"]) {
-    $("page-" + name).hidden = name !== page;
-    if (name === page) $("tab-" + name).setAttribute("aria-current", "page");
-    else $("tab-" + name).removeAttribute("aria-current");
+  const [page, id] = currentHash().slice(1).split("/");
+  const isForm = page === "add" || page === "edit";
+  $("page-home").hidden = page !== "home";
+  $("page-form").hidden = !isForm;
+  $("page-list").hidden = isForm || page === "home";
+
+  if (page === "add" && editingId !== null) stopEdit();
+  // Coming back to an edit in progress keeps what was typed.
+  if (page === "edit" && editingId !== Number(id)) startEdit(entries.find((e) => e.id === Number(id)));
+  if (page === "all" || page === "category") {
+    filter = page === "category" ? Number(id) : null;
+    returnTo = currentHash();
+    $("search").value = "";
+    // Start the next new entry in this category, unless one is already being written.
+    const writing = $("body").value || $("source").value || $("title").value;
+    if (filter !== null && editingId === null && !writing) lastCategory = filter;
   }
-  if (page === "home") renderHome();
+
+  render();
+  document.querySelector("#sidebar [aria-current]")?.scrollIntoView({ block: "nearest", inline: "nearest" });
   scrollTo(0, 0);
+  if (isForm) $("body").focus();
 }
 addEventListener("hashchange", showPage);
-
-$("add").onclick = () => {
-  location.hash = "#index";
-  showPage();
-  if (editingId !== null) stopEdit();
-  $("body").focus();
-};
 
 // Phone access (only offered on this computer)
 
@@ -522,12 +546,10 @@ async function start() {
   } catch (err) {
     showPage();
     $("cards-empty").textContent = $("empty").textContent = err.message;
-    $("empty").hidden = false;
     return;
   }
-  facts = await fetch("/facts.json").then((res) => res.json()).catch(() => []);
-  render();
   showPage();
+  facts = await fetch("/facts.json").then((res) => res.json()).catch(() => []);
   nextFact();
 }
 start();

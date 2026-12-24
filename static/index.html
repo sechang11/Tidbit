@@ -9,19 +9,21 @@
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <header>
+  <aside id="sidebar">
     <h1>Tidbit</h1>
-    <nav class="tabs" aria-label="Pages">
-      <a href="#home" id="tab-home">Home</a>
-      <a href="#index" id="tab-index">Index</a>
+    <nav aria-label="Main">
+      <a href="#add" id="nav-add">Add entry</a>
+      <a href="#home" id="nav-home">Home</a>
+      <a href="#all" id="nav-all">All entries <span class="count" id="count-all"></span></a>
+      <div id="nav-categories" role="group" aria-label="Categories"></div>
+      <button type="button" id="new-category" class="quiet">New category</button>
     </nav>
-    <span class="account">
+    <div class="account">
       <a href="/api/backup" class="quiet" download>Backup</a>
       <button type="button" id="phone" class="quiet" hidden>Phone access</button>
       <button type="button" id="logout" class="quiet" hidden>Log out</button>
-    </span>
-    <button type="button" id="add">Add entry</button>
-  </header>
+    </div>
+  </aside>
 
   <main id="page-home" hidden>
     <section id="fact" aria-labelledby="fact-topic" hidden>
@@ -36,7 +38,7 @@
 
     <section id="cards-section" aria-labelledby="cards-heading">
       <div class="row">
-        <h2 id="cards-heading">From your index</h2>
+        <h2 id="cards-heading">From your entries</h2>
         <label for="card-count">Cards</label>
         <select id="card-count">
           <option>1</option><option>2</option><option>3</option><option>4</option><option>6</option>
@@ -44,50 +46,48 @@
         <button type="button" id="shuffle">Shuffle</button>
       </div>
       <ul id="cards"></ul>
-      <p id="cards-empty" hidden>No flash cards yet. In your <a href="#index">index</a>, tick “On home” for anything you want to remember.</p>
+      <p id="cards-empty" hidden>No flash cards yet. Open <a href="#all">your entries</a> and tick “On home” for anything you want to remember.</p>
     </section>
   </main>
 
-  <div id="page-index" hidden>
-    <aside>
-      <form id="composer">
-        <h2 id="composer-heading">New entry</h2>
+  <main id="page-form" hidden>
+    <form id="composer">
+      <h2 id="composer-heading">New entry</h2>
 
-        <label for="body">Text</label>
-        <textarea id="body" rows="5"></textarea>
+      <label for="body">Text</label>
+      <textarea id="body" rows="5"></textarea>
 
-        <label for="source">Source</label>
-        <input id="source" autocomplete="off" placeholder="Paste a link">
+      <label for="source">Source</label>
+      <input id="source" autocomplete="off" placeholder="Paste a link">
 
-        <label for="category">Category</label>
-        <select id="category"></select>
+      <label for="category">Category</label>
+      <select id="category"></select>
 
-        <label for="title">Title <span class="optional">optional</span></label>
-        <input id="title" autocomplete="off">
+      <label for="title">Title <span class="optional">optional</span></label>
+      <input id="title" autocomplete="off">
 
-        <label class="check"><input type="checkbox" id="on-home"> Show on home</label>
+      <label class="check"><input type="checkbox" id="on-home"> Show on home</label>
 
-        <p id="form-error" role="alert" hidden></p>
-        <div class="form-actions">
-          <button type="submit" class="primary" id="save" title="Ctrl+Enter">Save</button>
-          <button type="button" id="cancel" hidden>Cancel</button>
-        </div>
-      </form>
-    </aside>
-
-    <main id="list">
-      <div class="toolbar">
-        <nav id="filters" class="tabs" aria-label="Categories"></nav>
-        <input id="search" type="search" placeholder="Search" aria-label="Search entries">
+      <p id="form-error" role="alert" hidden></p>
+      <div class="form-actions">
+        <button type="submit" class="primary" id="save" title="Ctrl+Enter">Save</button>
+        <button type="button" id="cancel" hidden>Cancel</button>
       </div>
-      <div class="row" id="category-actions" hidden>
-        <button type="button" id="rename" class="quiet">Rename category</button>
-        <button type="button" id="all-home" class="quiet"></button>
-      </div>
-      <ul id="entries"></ul>
-      <p id="empty" hidden></p>
-    </main>
-  </div>
+    </form>
+  </main>
+
+  <main id="page-list" hidden>
+    <div class="toolbar">
+      <h2 id="list-heading"></h2>
+      <input id="search" type="search" placeholder="Search" aria-label="Search these entries">
+    </div>
+    <div class="row" id="category-actions" hidden>
+      <button type="button" id="rename" class="quiet">Rename category</button>
+      <button type="button" id="all-home" class="quiet"></button>
+    </div>
+    <ul id="entries"></ul>
+    <p id="empty" hidden></p>
+  </main>
 
   <div id="toast" role="status" hidden>
     <span id="toast-text"></span>
