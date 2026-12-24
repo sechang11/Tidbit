@@ -7,40 +7,19 @@
     "name": "Physics",
     "facts": [
      {
-      "text": "Einstein's Nobel Prize was not for relativity. The 1921 prize singled out his explanation of the photoelectric effect, which helped launch quantum theory.",
-      "source": "https://en.wikipedia.org/wiki/Albert_Einstein"
+      "title": "Time runs faster on a GPS satellite",
+      "text": "Your phone's map depends on Einstein. GPS works by comparing very precise clocks on satellites, but those clocks don't tick at the same rate as clocks on the ground. Because the satellites move fast, they lose about 7 microseconds a day. Because gravity is weaker up there, they gain about 45. The net effect is that they run about 38 microseconds a day fast.\n\nThat sounds like nothing, but light covers more than 11 kilometres in that time. Left uncorrected, the positions would drift by kilometres every day. So engineers slow the clocks slightly before launch, and relativity, often treated as the most abstract idea in physics, ends up helping you find a parking space.",
+      "source": "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
      },
      {
-      "text": "Send electrons one at a time towards two slits and they still build up an interference pattern, as if each one had passed through both.",
-      "source": "https://en.wikipedia.org/wiki/Double-slit_experiment"
-     },
-     {
-      "text": "Since 1983 the metre has been defined by how far light travels in a tiny fraction of a second. That makes the speed of light an exact number: 299,792,458 metres per second.",
-      "source": "https://en.wikipedia.org/wiki/Metre"
-     },
-     {
-      "text": "In 2015 detectors in the United States felt space itself stretch and squeeze. The ripple came from two black holes that had merged more than a billion light-years away.",
-      "source": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
-     },
-     {
-      "text": "The blue glow in a nuclear reactor's cooling water comes from particles travelling faster than light does in water. Nothing beats light's speed in a vacuum.",
-      "source": "https://en.wikipedia.org/wiki/Cherenkov_radiation"
-     },
-     {
-      "text": "Superconductivity was discovered in 1911, when mercury cooled to about 4 degrees above absolute zero suddenly lost all its electrical resistance.",
-      "source": "https://en.wikipedia.org/wiki/Superconductivity"
-     },
-     {
-      "text": "Pitch looks solid and shatters if you hit it, yet it flows. A funnel of it in Queensland has been dripping since 1930, at a rate of about one drop per decade.",
+      "title": "The solid that drips once a decade",
+      "text": "Pitch, a tar-like substance, feels solid. Hit it with a hammer and it shatters. In 1927 Thomas Parnell, a professor in Queensland, wanted to show his students that it is really a very thick liquid. He poured some into a sealed funnel, let it settle for three years, and then cut the stem open.\n\nIt has been dripping ever since, at roughly one drop a decade. The physicist John Mainstone looked after it for more than fifty years and never saw a drop fall. In 1988 he stepped away for refreshments and missed it. In 2000 the camera failed. He and Parnell were awarded an Ig Nobel Prize in 2005, and Mainstone died in 2013, months before the next drop came down.",
       "source": "https://en.wikipedia.org/wiki/Pitch_drop_experiment"
      },
      {
-      "text": "Tens of billions of neutrinos from the Sun pass through every square centimetre of you each second. Almost none of them touch anything on the way.",
-      "source": "https://en.wikipedia.org/wiki/Neutrino"
-     },
-     {
-      "text": "Absolute zero is −273.15 °C. Laboratories have come within a tiny fraction of a degree, but the laws of thermodynamics say it can never quite be reached.",
-      "source": "https://en.wikipedia.org/wiki/Absolute_zero"
+      "title": "The day we felt space shake",
+      "text": "Einstein predicted in 1916 that violent events should send ripples through space itself, though he doubted anyone could detect them. On 14 September 2015, someone did. Two black holes, about 1.4 billion light-years away, had spiralled together and merged.\n\nIn the final fraction of a second they gave off more power than all the stars in the visible universe combined. By the time the ripple reached Earth, it changed the length of a detector's 4-kilometre arms by far less than the width of a proton. Turned into sound, it is a short rising chirp. The discovery won the 2017 Nobel Prize, and it gave astronomers a new sense: before then they could only look at the universe, and now they can listen.",
+      "source": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
      }
     ]
    },
@@ -49,40 +28,19 @@
     "name": "Chemistry",
     "facts": [
      {
-      "text": "Marie Curie is the only person to have won Nobel Prizes in two different sciences. Her papers are still so radioactive that they are kept in lead-lined boxes.",
-      "source": "https://en.wikipedia.org/wiki/Marie_Curie"
-     },
-     {
-      "text": "Dmitri Mendeleev left gaps in his periodic table for elements nobody had found yet, and predicted their properties. Gallium turned up a few years later and fitted closely.",
-      "source": "https://en.wikipedia.org/wiki/Mendeleev's_predicted_elements"
-     },
-     {
-      "text": "Only two elements are liquid at ordinary room conditions: mercury and bromine.",
-      "source": "https://en.wikipedia.org/wiki/Bromine"
-     },
-     {
-      "text": "The Haber process turns nitrogen from the air into ammonia for fertiliser. About half of the nitrogen in people's bodies today has passed through it.",
-      "source": "https://en.wikipedia.org/wiki/Haber_process"
-     },
-     {
-      "text": "Diamond and graphite are both pure carbon. One is among the hardest natural materials and the other is soft enough to write with. Only the arrangement of atoms differs.",
-      "source": "https://en.wikipedia.org/wiki/Allotropes_of_carbon"
-     },
-     {
-      "text": "Noble gases were thought never to react with anything until 1962, when Neil Bartlett made a compound containing xenon.",
-      "source": "https://en.wikipedia.org/wiki/Neil_Bartlett_(chemist)"
-     },
-     {
-      "text": "When the Nazis occupied Denmark, the chemist George de Hevesy hid two gold Nobel medals by dissolving them in acid. The gold was later recovered and the medals recast.",
+      "title": "The Nobel medals that hid in a jar",
+      "text": "When Germany invaded Denmark in 1940, two gold Nobel medals were being kept in Niels Bohr's institute in Copenhagen. They belonged to the German physicists Max von Laue and James Franck. Sending gold out of Germany was a serious crime, and the winners' names were engraved on the medals.\n\nThe chemist George de Hevesy decided not to bury them. He dissolved them in aqua regia, a mixture of acids that is one of the few things able to attack gold. The Nazis searched the building and ignored the jar of orange liquid on the shelf. After the war de Hevesy found it untouched, recovered the gold, and sent it to Stockholm, where the Nobel Foundation had the medals recast for their owners.",
       "source": "https://en.wikipedia.org/wiki/Aqua_regia"
      },
      {
-      "text": "August Kekulé said the ring shape of the benzene molecule came to him in a daydream of a snake seizing its own tail.",
-      "source": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
+      "title": "The failed medicine that turned the world purple",
+      "text": "In 1856 an 18-year-old chemistry student, William Perkin, was working in a home laboratory in London, trying to make quinine, the drug for malaria. He got a dark sludge. While cleaning it out, he noticed that it turned the liquid a brilliant purple that stained silk and didn't wash out.\n\nPurple had long been expensive to make, so he left college and built a factory. Fashion did the rest. Queen Victoria wore the colour, and mauve became a craze. The bigger effect came later: Perkin had shown there was money in turning coal tar, an industrial waste, into useful chemicals. The dye companies that followed went on to help create the modern drug industry.",
+      "source": "https://en.wikipedia.org/wiki/Mauveine"
      },
      {
-      "text": "In 1856 the 18-year-old William Perkin was trying to make a malaria drug and made a purple sludge instead. It became one of the first mass-produced synthetic dyes.",
-      "source": "https://en.wikipedia.org/wiki/Mauveine"
+      "title": "The man who fed billions and invented gas warfare",
+      "text": "Few people have saved and ended as many lives as Fritz Haber. In the early 1900s the world was short of nitrogen fertiliser, even though the air is mostly nitrogen. Haber found a way to pull it out of the air and turn it into ammonia. Around half of the nitrogen in human bodies today has passed through his process.\n\nIn the First World War he put his skill to another use and directed Germany's first large chlorine gas attack, at Ypres in 1915. His wife Clara, also a chemist, took her own life days later. Haber received the 1918 Nobel Prize for ammonia. In 1933, being of Jewish descent, he left Nazi Germany, and he died the next year.",
+      "source": "https://en.wikipedia.org/wiki/Fritz_Haber"
      }
     ]
    },
@@ -91,56 +49,19 @@
     "name": "Living things",
     "facts": [
      {
-      "text": "To a botanist, bananas, grapes and tomatoes are berries. Strawberries and raspberries are not.",
-      "source": "https://en.wikipedia.org/wiki/Berry_(botany)"
-     },
-     {
-      "text": "An octopus has three hearts and blue blood.",
+      "title": "The animal that thinks with its arms",
+      "text": "An octopus has three hearts and blue blood. Two hearts push blood through the gills, and the third sends it around the body. The blue comes from copper: where we use iron to carry oxygen, the octopus uses a copper-based protein that works well in cold water with little oxygen.\n\nIts nervous system is stranger still. It has around 500 million neurons, similar to a dog, but about two thirds of them are in its arms. Each arm can taste what it touches and solve simple problems without waiting for the brain. Our last shared ancestor lived more than 500 million years ago and was probably little more than a worm. So when an octopus studies you through the glass, you are looking at intelligence that evolved almost entirely separately from ours.",
       "source": "https://en.wikipedia.org/wiki/Octopus"
      },
      {
-      "text": "Wombats produce cube-shaped droppings.",
-      "source": "https://en.wikipedia.org/wiki/Wombat"
-     },
-     {
-      "text": "Greenland sharks are the longest-lived vertebrates known. One was estimated to be at least 272 years old.",
-      "source": "https://en.wikipedia.org/wiki/Greenland_shark"
-     },
-     {
-      "text": "Pando looks like a forest in Utah, but its tens of thousands of trunks are a single aspen tree sharing one root system.",
+      "title": "The forest that is a single tree",
+      "text": "In Utah there is an aspen wood that covers about 43 hectares. It has some 47,000 trunks, and every one is genetically identical. They are all shoots from one shared root system, which makes the whole wood a single living thing. It is called Pando, Latin for I spread.\n\nAt about 6,000 tonnes, it is among the heaviest organisms known. Each trunk lives for a century or so and is then replaced, so the plant itself is far older than any tree you can see. Its exact age is debated, but estimates run to many thousands of years. Now it is struggling: deer and cattle eat the young shoots before they can grow, so parts of it have been fenced off.",
       "source": "https://en.wikipedia.org/wiki/Pando_(tree)"
      },
      {
-      "text": "Tyrannosaurus lived closer in time to us than to Stegosaurus. About 80 million years separated the two dinosaurs.",
-      "source": "https://en.wikipedia.org/wiki/Tyrannosaurus"
-     },
-     {
-      "text": "An axolotl can regrow a lost limb, and even repair parts of its brain.",
-      "source": "https://en.wikipedia.org/wiki/Axolotl"
-     },
-     {
-      "text": "The Arctic tern flies between the Arctic and the Antarctic every year, so it sees two summers and more daylight than any other animal.",
-      "source": "https://en.wikipedia.org/wiki/Arctic_tern"
-     },
-     {
-      "text": "A honeybee tells its hive where to find flowers by dancing. The angle of the dance gives the direction relative to the Sun, and its length gives the distance.",
-      "source": "https://en.wikipedia.org/wiki/Waggle_dance"
-     },
-     {
-      "text": "One small jellyfish, Turritopsis dohrnii, can turn its adult body back into its juvenile stage and start its life cycle again.",
-      "source": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
-     },
-     {
-      "text": "The blue whale is the largest animal known ever to have existed, dinosaurs included.",
-      "source": "https://en.wikipedia.org/wiki/Blue_whale"
-     },
-     {
-      "text": "A lichen is not one organism. It is a partnership between a fungus and algae or bacteria that make food from sunlight.",
-      "source": "https://en.wikipedia.org/wiki/Lichen"
-     },
-     {
-      "text": "Some bamboo grows so fast that it can gain about 90 centimetres in a single day.",
-      "source": "https://en.wikipedia.org/wiki/Bamboo"
+      "title": "A shark that may be older than the United States",
+      "text": "In the cold, deep water of the Arctic lives a shark that swims at about walking pace and seems to have forgotten how to die. To find out how old Greenland sharks get, scientists dated tissue from the centre of the eye lens, which forms before birth and never changes.\n\nThe results, published in 2016, stunned people. The largest shark they tested was estimated to be about 392 years old, give or take 120. Even the lowest figure, 272, makes this the longest-lived vertebrate known. They grow about a centimetre a year, and females may not be ready to breed until they are around 150. There could be sharks alive today that were already swimming when Isaac Newton was working on gravity.",
+      "source": "https://en.wikipedia.org/wiki/Greenland_shark"
      }
     ]
    },
@@ -149,40 +70,19 @@
     "name": "Medicine",
     "facts": [
      {
-      "text": "In 1847 Ignaz Semmelweis cut deaths on a maternity ward sharply by making doctors wash their hands. Many colleagues rejected the idea in his lifetime.",
-      "source": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
-     },
-     {
-      "text": "Alexander Fleming noticed penicillin in 1928 after coming back from holiday to find mould on one of his culture plates, with the bacteria around it destroyed.",
-      "source": "https://en.wikipedia.org/wiki/Alexander_Fleming"
-     },
-     {
-      "text": "Smallpox is the only human disease ever to have been eradicated. The World Health Organization declared it gone in 1980.",
-      "source": "https://en.wikipedia.org/wiki/Smallpox"
-     },
-     {
-      "text": "The word vaccine comes from vacca, Latin for cow, because the first one used cowpox to protect people against smallpox.",
-      "source": "https://en.wikipedia.org/wiki/Vaccine"
-     },
-     {
-      "text": "Many people who lose a limb still feel it, sometimes painfully. For some, watching the reflection of the other limb in a mirror brings relief.",
-      "source": "https://en.wikipedia.org/wiki/Phantom_limb"
-     },
-     {
-      "text": "Blood transfusions were a deadly gamble until Karl Landsteiner identified the main blood groups around 1900. He received a Nobel Prize for it in 1930.",
-      "source": "https://en.wikipedia.org/wiki/Karl_Landsteiner"
-     },
-     {
-      "text": "In 1854 the doctor John Snow traced a London cholera outbreak to a single water pump, at a time when most people blamed bad air.",
-      "source": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
-     },
-     {
-      "text": "To prove that bacteria cause stomach ulcers, Barry Marshall drank a culture of them and fell ill. He shared the Nobel Prize in 2005.",
+      "title": "The doctor who drank his own evidence",
+      "text": "For most of the 20th century, doctors blamed stomach ulcers on stress and spicy food. In the early 1980s two Australians, Barry Marshall and Robin Warren, thought the cause was a spiral-shaped bacterium. Almost nobody believed them, because bacteria weren't supposed to survive in stomach acid.\n\nMarshall couldn't infect laboratory animals, and he couldn't ethically infect patients. So in 1984 he drank a broth of the bacteria himself. Within days he was nauseous and vomiting, and tests showed that his stomach was inflamed and full of the microbe. He then treated it. Ulcers went from a condition people lived with for decades to one that is often cured by a short course of antibiotics. He and Warren won the Nobel Prize in 2005.",
       "source": "https://en.wikipedia.org/wiki/Barry_Marshall"
      },
      {
-      "text": "In 1922 Leonard Thompson, a boy of 13 close to death from diabetes, became the first person treated with insulin. He lived for another 13 years.",
-      "source": "https://en.wikipedia.org/wiki/Leonard_Thompson_(diabetic)"
+      "title": "The man who told doctors to wash their hands",
+      "text": "In the 1840s, a Vienna hospital had two maternity clinics. In the one staffed by midwives, around 4% of mothers died. In the one staffed by doctors, it was about 10%. Women begged not to be sent there.\n\nIgnaz Semmelweis, a young doctor, worked out why after a colleague died from a cut received during an autopsy. The doctors were going straight from dissecting bodies to delivering babies. In 1847 he made them wash their hands in a chlorine solution, and deaths fell sharply. But he couldn't explain how it worked, and many doctors were offended by the idea that they were the cause. He was ignored, grew bitter, and died in an asylum in 1865, just as the germ theory that would prove him right was taking hold.",
+      "source": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+     },
+     {
+      "title": "The map that beat an epidemic",
+      "text": "In 1854 cholera tore through Soho in London and killed 616 people. Most experts blamed miasma, or bad air. The doctor John Snow suspected the water. He went from door to door, marked each death on a map, and saw them cluster around one public pump on Broad Street.\n\nThe exceptions convinced him. Workers at a nearby brewery were mostly spared, and it turned out that they drank beer. A woman who had died miles away had been having water brought from that pump because she liked the taste. Snow persuaded officials to remove the pump's handle. The outbreak was already fading by then, and many still doubted him, but his way of thinking, looking for patterns in who falls ill, became the foundation of epidemiology.",
+      "source": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
      }
     ]
    },
@@ -191,40 +91,19 @@
     "name": "Earth science",
     "facts": [
      {
-      "text": "Earth's early atmosphere had almost no oxygen. Microbes that released it as waste changed the planet, starting more than 2 billion years ago.",
-      "source": "https://en.wikipedia.org/wiki/Great_Oxidation_Event"
-     },
-     {
-      "text": "The continents are still moving, typically by a few centimetres a year. That is about as fast as your fingernails grow.",
-      "source": "https://en.wikipedia.org/wiki/Plate_tectonics"
-     },
-     {
-      "text": "Earth's inner core is about as hot as the surface of the Sun, yet it is solid. The pressure is too great for it to melt.",
-      "source": "https://en.wikipedia.org/wiki/Earth's_inner_core"
-     },
-     {
-      "text": "When Krakatoa erupted in 1883, the explosion was heard on the island of Rodrigues, about 4,800 kilometres away.",
+      "title": "The loudest sound in recorded history",
+      "text": "On 27 August 1883 the volcanic island of Krakatoa, in Indonesia, blew itself apart. The explosion was heard on Rodrigues, an island about 4,800 kilometres away, where people thought it was gunfire from a ship. Imagine being in London and hearing something happen in Pakistan.\n\nPressure gauges around the world recorded the shock wave circling the globe several times. The tsunamis did most of the killing: the official toll was more than 36,000 people. For months afterwards, dust high in the atmosphere turned sunsets so red that fire engines were called out in some American towns. Some researchers have suggested that the blood-red sky in Edvard Munch's The Scream was a memory of those evenings, though others disagree.",
       "source": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
      },
      {
-      "text": "Earth's magnetic north and south have swapped places many times. The last full reversal was about 780,000 years ago.",
-      "source": "https://en.wikipedia.org/wiki/Geomagnetic_reversal"
-     },
-     {
-      "text": "The rock at the top of Mount Everest formed on the floor of a sea. It contains fragments of ancient marine animals.",
-      "source": "https://en.wikipedia.org/wiki/Mount_Everest"
-     },
-     {
-      "text": "1816 was called the Year Without a Summer. Ash and gases from the eruption of Mount Tambora in Indonesia ruined harvests in Europe and North America.",
+      "title": "The volcano that helped create Frankenstein",
+      "text": "In April 1815 Mount Tambora in Indonesia erupted, in the most powerful eruption in recorded history. The gas and ash it threw up dimmed sunlight around the world, and 1816 became known as the Year Without a Summer. Snow fell in New England in June. Crops failed across Europe, food prices soared, and there were riots.\n\nBy Lake Geneva, a group of young English writers were trapped indoors by constant rain. Lord Byron suggested that they each write a ghost story. One of them, Mary Shelley, aged 18, began Frankenstein. Another guest, John Polidori, wrote The Vampyre, which helped to shape the modern vampire. So one eruption on the far side of the world left us with two of our best-known monsters.",
       "source": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
      },
      {
-      "text": "The deepest hole ever drilled, on Russia's Kola Peninsula, reaches 12,262 metres. That is only about a third of the way through the crust there.",
-      "source": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
-     },
-     {
-      "text": "Out at sea, a tsunami can travel as fast as a jet plane while raising the surface so little that ships may not notice it.",
-      "source": "https://en.wikipedia.org/wiki/Tsunami"
+      "title": "There are sea creatures on top of Everest",
+      "text": "The summit of Mount Everest is made of limestone that formed on the floor of a shallow tropical sea more than 400 million years ago. It contains fragments of trilobites and other sea animals. They were lifted there when India, then an island continent, drifted north and crashed into Asia. The collision hasn't finished, and the mountain is still rising by a few millimetres a year.\n\nThe name has a story too. A British surveyor, Andrew Waugh, named the peak in 1865 after his predecessor, George Everest, who objected that people in India couldn't easily pronounce or write it. Tibetans already had a name: Chomolungma. And Everest himself pronounced his surname Eve-rest, so nearly everyone has been saying it wrong.",
+      "source": "https://en.wikipedia.org/wiki/Mount_Everest"
      }
     ]
    },
@@ -233,36 +112,40 @@
     "name": "Space",
     "facts": [
      {
-      "text": "A day on Venus is longer than its year. It takes 243 Earth days to rotate once but only about 225 to orbit the Sun.",
+      "title": "A day on Venus is longer than its year",
+      "text": "Venus takes 225 Earth days to go around the Sun, but 243 to turn once on its axis. It also spins backwards compared with most planets. If you could stand there and see through the clouds, the Sun would rise in the west and set in the east.\n\nYou wouldn't stand there for long. Venus is close to Earth in size and is often called our twin, but its thick carbon dioxide atmosphere traps so much heat that the surface is around 465 °C. That is hot enough to melt lead, and hotter than Mercury, even though Mercury is much nearer the Sun. The pressure is like being 900 metres under the sea. The longest any lander has survived there is about two hours.",
       "source": "https://en.wikipedia.org/wiki/Venus"
      },
      {
-      "text": "Neutron stars are so dense that a matchbox-sized piece would weigh around 3 billion tonnes.",
-      "source": "https://en.wikipedia.org/wiki/Neutron_star"
-     },
-     {
-      "text": "Both Voyager spacecraft carry a gold-plated record for anyone who finds them. It includes greetings in 55 languages, whale song, Bach and Chuck Berry.",
-      "source": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
-     },
-     {
-      "text": "Olympus Mons on Mars is about two and a half times as tall as Mount Everest is above sea level.",
-      "source": "https://en.wikipedia.org/wiki/Olympus_Mons"
-     },
-     {
-      "text": "Saturn is the only planet in the Solar System that is less dense than water.",
-      "source": "https://en.wikipedia.org/wiki/Saturn"
-     },
-     {
-      "text": "When two radio astronomers picked up a constant hiss in the 1960s, they suspected pigeon droppings in their antenna. It was the afterglow of the Big Bang, and it won them a Nobel Prize.",
+      "title": "The hiss that turned out to be the Big Bang",
+      "text": "In 1964 two radio astronomers in New Jersey, Arno Penzias and Robert Wilson, had a problem. Their antenna picked up a faint hiss that came from every direction, day and night. They checked the equipment. They checked New York City. They even evicted a pair of pigeons and scrubbed out the droppings. The hiss stayed.\n\nA short drive away at Princeton, a team led by Robert Dicke was preparing to look for heat left over from the birth of the universe. When Penzias rang, Dicke put down the phone and told his colleagues that they had been scooped. The hiss was light from about 380,000 years after the Big Bang, stretched into microwaves. Penzias and Wilson won the Nobel Prize in 1978.",
       "source": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation"
      },
      {
-      "text": "Helium was detected in sunlight in 1868, before it was found on Earth. It is named after the Greek word for the Sun.",
-      "source": "https://en.wikipedia.org/wiki/Helium"
+      "title": "A love story is travelling between the stars",
+      "text": "In 1977 NASA launched two Voyager probes, each carrying a gold-plated record in case anyone ever finds them. A team led by Carl Sagan had less than a year to choose what should represent Earth. They picked greetings in 55 languages, whale song, a mother's kiss, Bach, and Chuck Berry's Johnny B. Goode.\n\nThe creative director, Ann Druyan, also had her brain waves recorded for the disc. Days before, she and Sagan had decided during a phone call to get married, and she later said that she was thinking about what it is like to fall in love. Both probes have now left the Sun's protective bubble. The record could last a billion years, longer than anything else we have made is likely to.",
+      "source": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+     }
+    ]
+   },
+   {
+    "id": "scientific-terms",
+    "name": "Scientific terms",
+    "facts": [
+     {
+      "title": "Entropy: why your room never tidies itself",
+      "text": "Entropy is often described as disorder, but a better way to think of it is counting. There are a few ways for a room to be tidy and a vast number of ways for it to be messy. Change things at random and you will almost certainly end up with a mess. The same goes for molecules, and that is why coffee cools, smoke spreads, and eggs don't unbreak.\n\nThe German physicist Rudolf Clausius coined the word in 1865, choosing it to sound like energy. The rule that entropy tends to increase is the second law of thermodynamics. It is also one of the few basic laws of physics that distinguishes the past from the future. In that sense, entropy is the reason that time seems to have a direction.",
+      "source": "https://en.wikipedia.org/wiki/Entropy"
      },
      {
-      "text": "Tardigrades, animals about half a millimetre long, have survived being exposed to the vacuum of open space.",
-      "source": "https://en.wikipedia.org/wiki/Tardigrade"
+      "title": "Nocebo: the placebo's evil twin",
+      "text": "Most people know the placebo effect: you expect a treatment to help, and you feel better. The nocebo effect is the reverse. Expect harm and you may well feel it. The term was introduced in 1961 by Walter Kennedy and comes from the Latin for I will harm.\n\nIt shows up constantly in drug trials, where people given a dummy pill report the same side effects they were warned about, sometimes badly enough to drop out. The symptoms are real, not imagined. This leaves doctors with a true dilemma. They have a duty to tell patients about possible side effects, but telling them can help to bring those effects about. How something is said turns out to be part of the medicine.",
+      "source": "https://en.wikipedia.org/wiki/Nocebo"
+     },
+     {
+      "title": "Emergence: when more is different",
+      "text": "No single water molecule is wet. No single ant knows how to build a colony, and no single brain cell has ever had a thought. Yet put enough of them together and wetness, cities and minds appear. Scientists call this emergence: a whole that has properties none of its parts have.\n\nTermites are a lovely example. Following simple local rules, with no architect and no plan, they build mounds many times their own height with working ventilation. Emergence matters because it limits a tempting idea, that if you understand the smallest pieces you understand everything. The physicist Philip Anderson summed it up in the title of a famous 1972 essay: More Is Different. Whether consciousness is an example is one of the biggest open questions there is.",
+      "source": "https://en.wikipedia.org/wiki/Emergence"
      }
     ]
    }
@@ -276,40 +159,19 @@
     "name": "Mathematics",
     "facts": [
      {
-      "text": "In a room of just 23 people, there is a better than even chance that two share a birthday.",
+      "title": "Two people in this room share a birthday",
+      "text": "How many people do you need in a room before it's more likely than not that two share a birthday? Most people guess around 180. The answer is 23. With 70 people, it's 99.9% certain.\n\nThe trick is that you aren't looking for someone who shares your birthday. You're looking for any match at all, and what counts is the number of pairs. Among 23 people there are 253 pairs, and each is another chance. It is a good one to try at a party or in an office. It also matters in computer security, where attackers use the same logic, called a birthday attack, to find two files with the same digital fingerprint much sooner than you would expect.",
       "source": "https://en.wikipedia.org/wiki/Birthday_problem"
      },
      {
-      "text": "A pack of cards can be ordered in about 8 × 10⁶⁷ ways. A well-shuffled deck is almost certainly in an order that has never existed before.",
-      "source": "https://en.wikipedia.org/wiki/Shuffling"
-     },
-     {
-      "text": "The Indian mathematician Brahmagupta set out rules for calculating with zero and negative numbers in 628.",
-      "source": "https://en.wikipedia.org/wiki/Brahmagupta"
-     },
-     {
-      "text": "You pick one of three doors, and the host, who knows where the prize is, opens a losing one. Switching doors now wins two times out of three.",
+      "title": "The puzzle that fooled a thousand PhDs",
+      "text": "You're on a game show with three doors. One hides a car, the others goats. You pick door 1. The host, who knows what is behind them, opens door 3 to show a goat and offers you the chance to switch. Should you?\n\nYes. Switching wins two times out of three. Your first pick had a one in three chance, and nothing the host does changes that, so the other door now holds the remaining two thirds. When Marilyn vos Savant explained this in a magazine in 1990, about 10,000 readers wrote in, nearly 1,000 of them with PhDs, and most told her she was wrong. Even the great mathematician Paul Erdős wasn't convinced until he saw a computer simulation.",
       "source": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
      },
      {
-      "text": "In many real-world sets of numbers, about 30% start with the digit 1. Investigators use this pattern to look for invented figures.",
-      "source": "https://en.wikipedia.org/wiki/Benford's_law"
-     },
-     {
-      "text": "Hardy told Ramanujan his taxi number, 1729, was dull. Ramanujan replied that it is the smallest number that is the sum of two positive cubes in two different ways.",
+      "title": "The dull taxi number",
+      "text": "Srinivasa Ramanujan was a clerk in Madras with almost no formal training when he wrote to the Cambridge mathematician G. H. Hardy in 1913. The letter was full of astonishing formulas. Hardy decided they had to be true because no one would have had the imagination to invent them, and brought him to England.\n\nLater, visiting Ramanujan in hospital, Hardy remarked that he had come in taxi number 1729, which seemed a rather dull number. Not at all, said Ramanujan. It is the smallest number that can be written as the sum of two cubes in two different ways: 1 cubed plus 12 cubed, and 9 cubed plus 10 cubed. He died in 1920, aged 32. Mathematicians are still working through his notebooks.",
       "source": "https://en.wikipedia.org/wiki/1729_(number)"
-     },
-     {
-      "text": "Could you walk through Königsberg and cross each of its seven bridges exactly once? Euler proved in the 1730s that you can't, and founded graph theory in the process.",
-      "source": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg"
-     },
-     {
-      "text": "Any flat map can be coloured with just four colours so that no neighbours match. The 1976 proof was the first of a major theorem to rely on a computer.",
-      "source": "https://en.wikipedia.org/wiki/Four_color_theorem"
-     },
-     {
-      "text": "Around 1637 Pierre de Fermat wrote that he had a proof too large for the margin of his book. It took until the 1990s for Andrew Wiles to find one.",
-      "source": "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem"
      }
     ]
    },
@@ -318,44 +180,19 @@
     "name": "Computing",
     "facts": [
      {
-      "text": "In 1843 Ada Lovelace published what is often called the first computer program, for a machine that was never built.",
+      "title": "The first programmer never saw a computer",
+      "text": "Ada Lovelace was the daughter of the poet Lord Byron, who left when she was a baby. Her mother, determined that she should not turn out like him, had her taught mathematics.\n\nIn 1843 she translated an article about the Analytical Engine, a mechanical computer designed by Charles Babbage, and added notes of her own that were about three times as long. One set out, step by step, how the machine could calculate a sequence called the Bernoulli numbers. It is often called the first computer program. The engine was never built. But she had seen something that even Babbage hadn't stressed: a machine that handles numbers could handle anything that numbers can represent, including music. That is a fair description of the device you are reading this on.",
       "source": "https://en.wikipedia.org/wiki/Ada_Lovelace"
      },
      {
-      "text": "Bluetooth is named after Harald Bluetooth, a 10th-century king who united Danish tribes. The logo combines the runes for his initials.",
-      "source": "https://en.wikipedia.org/wiki/Bluetooth"
-     },
-     {
-      "text": "The QR code was invented in 1994 to track car parts in Japan. Its design was inspired by the black and white pieces on a Go board.",
-      "source": "https://en.wikipedia.org/wiki/QR_code"
-     },
-     {
-      "text": "The first webcam pointed at a coffee pot in a Cambridge computer lab, so researchers could check whether it was empty before walking over.",
+      "title": "The world's first webcam watched a coffee pot",
+      "text": "In 1991 researchers at Cambridge University had one coffee machine between them, and many worked on other floors. Too often they climbed the stairs to find the pot empty. So they pointed a camera at it and wrote a program to show a small grey picture of the pot on their screens.\n\nIn 1993 it was connected to the web, and it became one of the internet's first celebrities. People around the world visited to look at a coffee pot, and some reportedly asked for a lamp to be left on at night so they could see it. It was switched off in 2001, which made front-page news. The last pot, a broken Krups, was sold on eBay for £3,350 to a German news magazine.",
       "source": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
      },
      {
-      "text": "Margaret Hamilton led the team that wrote the onboard software for the Apollo missions, and helped make the term software engineering popular.",
-      "source": "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)"
-     },
-     {
-      "text": "In 1936 Alan Turing's work showed that no program can decide, for every possible program, whether it will ever stop running.",
-      "source": "https://en.wikipedia.org/wiki/Halting_problem"
-     },
-     {
-      "text": "In 1947 engineers working with Grace Hopper found a moth stuck in a computer relay and taped it in the logbook as the first actual case of a bug being found.",
-      "source": "https://en.wikipedia.org/wiki/Grace_Hopper"
-     },
-     {
-      "text": "Ray Tomlinson sent the first email between computers on a network in 1971. He chose the @ sign to separate the user's name from the machine's.",
-      "source": "https://en.wikipedia.org/wiki/Ray_Tomlinson"
-     },
-     {
-      "text": "Clifford Cocks worked out the idea behind RSA encryption in 1973 while at a British intelligence agency. It stayed secret until 1997, long after others had found it independently.",
+      "title": "The secret he couldn't tell anyone for 24 years",
+      "text": "Every time you pay online, you rely on a trick that once seemed impossible: two strangers agreeing on a secret while everyone listens. The famous solution, RSA, was published in 1977 by three researchers in the United States, whose initials gave it its name.\n\nBut a British mathematician had got there first. In 1973 Clifford Cocks, newly arrived at the intelligence agency GCHQ, was told about an idea of his colleague James Ellis that nobody could make work. He solved it in his head that evening. Because of his job he wasn't even allowed to write it down at home. It was classified, and he had to watch others become famous for the same discovery. The work was finally made public in 1997.",
       "source": "https://en.wikipedia.org/wiki/Clifford_Cocks"
-     },
-     {
-      "text": "Tim Berners-Lee invented the World Wide Web in 1989 while working at the physics laboratory CERN. He and CERN made it free for anyone to use.",
-      "source": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
      }
     ]
    },
@@ -364,36 +201,19 @@
     "name": "Inventions",
     "facts": [
      {
-      "text": "The film star Hedy Lamarr co-invented a radio guidance system that hopped between frequencies to avoid jamming. It was patented in 1942.",
+      "title": "The film star who invented frequency hopping",
+      "text": "In the 1940s Hedy Lamarr was promoted as the most beautiful woman in the world. Between films she worked on inventions. During the Second World War she heard that radio-guided torpedoes could easily be jammed, and she had an idea: if the transmitter and receiver kept jumping between frequencies together, the enemy wouldn't know where to aim.\n\nShe worked it out with the composer George Antheil, who had experience of synchronising player pianos. Their design even used 88 frequencies, like piano keys. It was patented in 1942. The US Navy wasn't interested, and the patent expired before she earned anything from it. Similar techniques later became part of technologies such as Bluetooth. Recognition came late, with an award in 1997, when she was in her eighties.",
       "source": "https://en.wikipedia.org/wiki/Hedy_Lamarr"
      },
      {
-      "text": "Nintendo was founded in 1889. It made playing cards long before video games.",
-      "source": "https://en.wikipedia.org/wiki/Nintendo"
-     },
-     {
-      "text": "The idea for Velcro came from a walk. George de Mestral looked closely at the burrs stuck to his dog and saw tiny hooks.",
+      "title": "Velcro was invented by a dog walk",
+      "text": "In 1941 a Swiss engineer, George de Mestral, came home from a hunting trip in the Alps and found his clothes and his dog covered in burrs. Most people would have picked them off and complained. He put one under a microscope and saw hundreds of tiny hooks that caught on anything with a loop, such as fabric or fur.\n\nCopying it took more than a decade. Cotton wore out, and he eventually found that nylon formed tough hooks when sewn under hot infrared light. The name joins two French words, velours and crochet, meaning velvet and hook. The fashion world wasn't impressed at first. Its image changed when astronauts began using it to stop things floating away.",
       "source": "https://en.wikipedia.org/wiki/Hook-and-loop_fastener"
      },
      {
-      "text": "Percy Spencer was working on radar equipment when he noticed that a sweet in his pocket had melted. It led to the microwave oven.",
+      "title": "The melted sweet that led to the microwave",
+      "text": "Percy Spencer never finished primary school. Orphaned young and working in a mill at 12, he taught himself electrical engineering and became one of the leading radar experts in the United States.\n\nOne day in the 1940s, standing near an active radar set, he noticed that the sweet in his pocket had melted. Others had felt the warmth before, but Spencer got curious. He tried popcorn kernels, which popped, and then an egg, which exploded in a colleague's face. The first commercial microwave oven went on sale in 1947. It was nearly as tall as a person, weighed about 340 kilograms and cost thousands of dollars. For the invention, his company is said to have paid him its standard bonus: two dollars.",
       "source": "https://en.wikipedia.org/wiki/Percy_Spencer"
-     },
-     {
-      "text": "Movable type was invented in China around 1040 by Bi Sheng, about four centuries before Gutenberg's press.",
-      "source": "https://en.wikipedia.org/wiki/Movable_type"
-     },
-     {
-      "text": "Louis Braille, blind since early childhood, had largely completed his raised-dot alphabet by 1824, when he was 15.",
-      "source": "https://en.wikipedia.org/wiki/Louis_Braille"
-     },
-     {
-      "text": "The three-point seat belt was developed at Volvo by Nils Bohlin in 1959. Volvo made the design available to other car makers for free.",
-      "source": "https://en.wikipedia.org/wiki/Nils_Bohlin"
-     },
-     {
-      "text": "The Wright brothers' first powered flight, in 1903, lasted 12 seconds and covered 120 feet. That is shorter than the wingspan of many modern airliners.",
-      "source": "https://en.wikipedia.org/wiki/Wright_Flyer"
      }
     ]
    }
@@ -407,36 +227,40 @@
     "name": "Psychology",
     "facts": [
      {
-      "text": "You remember more when you spread study out over time than when you cram. Hermann Ebbinghaus described this in the 1880s.",
-      "source": "https://en.wikipedia.org/wiki/Spacing_effect"
-     },
-     {
-      "text": "Trying to recall something strengthens the memory more than reading it again. That is why flash cards work.",
+      "title": "The best way to learn feels like the worst",
+      "text": "Most people study by reading their notes again. It feels productive because the words grow familiar. But familiarity isn't memory. Decades of research show that closing the book and trying to recall what it said works far better. Psychologists call this the testing effect.\n\nIn one well-known pair of experiments, students who reread a passage did slightly better on a test five minutes later. A week later, those who had practised recalling it were clearly ahead. The struggle to remember is what strengthens the memory, which is why the method that feels harder works better. Spreading practice over days adds even more. It's the whole idea behind flash cards: the useful moment is the pause before you turn the card over.",
       "source": "https://en.wikipedia.org/wiki/Testing_effect"
      },
      {
-      "text": "People tend to like things more simply because they have come across them before. Psychologists call this the mere-exposure effect.",
-      "source": "https://en.wikipedia.org/wiki/Mere-exposure_effect"
-     },
-     {
-      "text": "We overestimate how much others notice about us, from a stained shirt to an awkward remark. This is known as the spotlight effect.",
+      "title": "Nobody noticed your embarrassing T-shirt",
+      "text": "In a study published in 2000, the psychologist Thomas Gilovich and his colleagues asked students to put on a T-shirt with a large picture of the singer Barry Manilow, which they found embarrassing, and then walk into a room full of other students. The wearers guessed that about half of the room had noticed who was on the shirt. In fact, only about a quarter had.\n\nThis is the spotlight effect. We live at the centre of our own world, so we assume that we are at the centre of everyone else's. The stumble in your presentation and the stain on your sleeve loom much larger to you than to anyone watching. They are mostly busy worrying about their own.",
       "source": "https://en.wikipedia.org/wiki/Spotlight_effect"
      },
      {
-      "text": "We tend to judge an experience by its most intense moment and by how it ended, more than by how long it lasted.",
+      "title": "Why the ending matters more than the length",
+      "text": "Would you rather have 60 seconds of pain or 90? Daniel Kahneman and his colleagues tested this. People held a hand in painfully cold water for 60 seconds. In another round they did the same, then kept it in for 30 seconds more while the water warmed by about one degree. Asked which they would repeat, most chose the longer one.\n\nIt makes no sense on paper, but memory doesn't add up every moment. It mostly keeps the most intense point and the end. The same pattern was found in patients recalling a medical procedure. It is a useful thing to know if you are planning a holiday, a dinner or a talk: a strong high point and a good finish count for more than making it longer.",
       "source": "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule"
+     }
+    ]
+   },
+   {
+    "id": "famous-studies",
+    "name": "Famous studies",
+    "facts": [
+     {
+      "title": "What 80 years of data say about a good life",
+      "text": "In 1938 researchers at Harvard began following 268 male students to learn what makes people thrive. They kept going for the rest of the men's lives, and later combined the work with a study of boys from poor Boston neighbourhoods. The project now includes their children. One of the original students was John F. Kennedy.\n\nThe clearest finding wasn't about money, fame or cholesterol. It was that warm relationships were the best predictor of health and happiness in old age. George Vaillant, who ran the study for decades, put it as simply as possible: happiness is love, full stop. There are limits. The first group were all white, privileged men, and a study like this shows links, not proof of cause. But few studies have ever watched whole lives unfold.",
+      "source": "https://en.wikipedia.org/wiki/Grant_Study"
      },
      {
-      "text": "People value things more when they have helped to make them. Researchers named this the IKEA effect.",
-      "source": "https://en.wikipedia.org/wiki/IKEA_effect"
+      "title": "The marshmallow test isn't what you think",
+      "text": "Around 1970 the psychologist Walter Mischel offered young children a choice: one treat now, or two if they could wait. Years later, those who had waited longer tended to do better at school and in life. It became one of the most famous studies in psychology, and proof for many that willpower is destiny.\n\nIn 2018 researchers repeated the idea with a much larger and more varied group of about 900 children. The link was about half as strong, and most of it disappeared once family background was taken into account. That makes sense. If you have learned that promised treats may not arrive, taking the one in front of you isn't weak will. It's a sensible decision.",
+      "source": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment"
      },
      {
-      "text": "Learn a new word and it suddenly seems to be everywhere. It is no more common than before. You have just started noticing it.",
-      "source": "https://en.wikipedia.org/wiki/Frequency_illusion"
-     },
-     {
-      "text": "Name the ink colour of the word red printed in blue and you will slow down. Reading is so automatic that it gets in the way. This is the Stroop effect.",
-      "source": "https://en.wikipedia.org/wiki/Stroop_effect"
+      "title": "Half of people miss the gorilla",
+      "text": "In 1999 Daniel Simons and Christopher Chabris asked people to watch a short video of two teams passing basketballs, and to count the passes made by the team in white. Halfway through, a person in a gorilla suit walks into the middle, beats their chest and strolls off.\n\nAbout half of the viewers didn't see it. Many were so sure that they accused the researchers of switching the tape. The effect is called inattentional blindness: we don't see what is in front of our eyes so much as what we are paying attention to. Later, researchers put a small gorilla into lung scans, and most of the expert radiologists missed it too. It's a good argument for not using your phone while driving, even hands-free.",
+      "source": "https://en.wikipedia.org/wiki/Inattentional_blindness"
      }
     ]
    },
@@ -445,36 +269,19 @@
     "name": "Economics",
     "facts": [
      {
-      "text": "At the height of tulip mania in the Netherlands in 1637, some single bulbs sold for more than ten times a skilled craftworker's yearly income.",
-      "source": "https://en.wikipedia.org/wiki/Tulip_mania"
-     },
-     {
-      "text": "David Ricardo argued in 1817 that two countries can both gain from trade even if one is better at making everything. What matters is what each gives up.",
-      "source": "https://en.wikipedia.org/wiki/Comparative_advantage"
-     },
-     {
-      "text": "Elinor Ostrom showed that communities often manage shared forests, fisheries and water well by making their own rules. In 2009 she became the first woman to win the economics Nobel.",
-      "source": "https://en.wikipedia.org/wiki/Elinor_Ostrom"
-     },
-     {
-      "text": "For a few goods, called Giffen goods, a higher price makes people buy more. If a staple food gets dearer, poor households may have to cut back on everything else.",
-      "source": "https://en.wikipedia.org/wiki/Giffen_good"
-     },
-     {
-      "text": "The worst inflation on record was in Hungary in 1946, when prices doubled about every 15 hours.",
-      "source": "https://en.wikipedia.org/wiki/Hyperinflation"
-     },
-     {
-      "text": "Goodhart's law says that when a measure becomes a target, it stops being a good measure.",
-      "source": "https://en.wikipedia.org/wiki/Goodhart's_law"
-     },
-     {
-      "text": "Finishing a bad film because you paid for the ticket is the sunk cost fallacy. The money is gone either way, so only what comes next should count.",
-      "source": "https://en.wikipedia.org/wiki/Sunk_cost"
-     },
-     {
-      "text": "On the island of Yap, huge stone discs serve as money. Many never move. One lost at sea still counted, because everyone agreed on who owned it.",
+      "title": "The money at the bottom of the sea",
+      "text": "On the Pacific island of Yap, people used stone discs as money. Some are taller than a person and weigh more than a car. They were quarried on Palau, hundreds of kilometres away, and brought back by canoe, and a stone was worth more if its journey had been dangerous.\n\nSince the big ones are so hard to move, they usually stay where they are. When one is spent, everyone simply agrees that it now belongs to someone else. The best example is a stone that sank in a storm on the way home. Nobody ever saw it again, but everyone accepted that it was still down there, so it kept its value and kept changing hands. It sounds strange until you ask where the money in your bank account is.",
       "source": "https://en.wikipedia.org/wiki/Rai_stones"
+     },
+     {
+      "title": "When rewards make things worse",
+      "text": "In 1902 the French rulers of Hanoi wanted to get rid of the city's rats, so they paid a bounty for each one killed. To claim it, you only had to hand in the tail. Soon officials noticed rats running around without tails. People were cutting them off and letting the animals go, so they could breed and supply more tails. Some were even farming rats.\n\nEconomists call this a perverse incentive, or the cobra effect, after a similar story about snakes in colonial Delhi that may not be true. The lesson turns up everywhere: pay by the hour and work slows down, reward test scores and schools teach the test. People don't do what you hoped for. They do what you pay for.",
+      "source": "https://en.wikipedia.org/wiki/Perverse_incentive"
+     },
+     {
+      "title": "The tulip crash that mostly didn't happen",
+      "text": "Here is the famous version. In the 1630s the Dutch went mad for tulips. A single rare bulb could cost as much as a grand house. Then, in February 1637, buyers vanished overnight, prices collapsed, and the country was ruined.\n\nThe first half is roughly true. Some bulbs did sell for more than ten times a skilled craftworker's yearly income. But when the historian Anne Goldgar searched the archives, she found few people who had been ruined and no sign of wider economic damage. The dramatic stories came largely from pamphlets mocking the traders, and were repeated by Charles Mackay in a popular book of 1841. So the best-known example of a financial bubble is itself a story that people passed along without checking.",
+      "source": "https://en.wikipedia.org/wiki/Tulip_mania"
      }
     ]
    },
@@ -483,40 +290,19 @@
     "name": "Language",
     "facts": [
      {
-      "text": "The word robot comes from a 1920 Czech play, R.U.R. It is based on robota, meaning forced labour.",
-      "source": "https://en.wikipedia.org/wiki/R.U.R."
-     },
-     {
-      "text": "The word muscle comes from the Latin for little mouse, perhaps because a flexing muscle looks like a mouse moving under the skin.",
-      "source": "https://en.wikipedia.org/wiki/Muscle"
-     },
-     {
-      "text": "Korea's alphabet, Hangul, was designed in the 1440s under King Sejong so that ordinary people could learn to read. Its basic consonants show the shape the mouth makes.",
+      "title": "The alphabet designed by a king",
+      "text": "Most alphabets grew slowly over centuries. Korea's was designed on purpose. In the 1400s Koreans wrote with Chinese characters, which took years to learn, so most people couldn't read. King Sejong thought this was unjust, and in 1446 he introduced a new script, now called Hangul.\n\nIts design is brilliant. The basic consonants are drawings of the mouth: the letter for g shows the back of the tongue raised, and the one for m shows the lips. Related sounds get an extra stroke. The original guide said that a wise man could learn it before the morning was over. Many scholars looked down on it, partly because it was so easy. Today South Korea gives it a national holiday.",
       "source": "https://en.wikipedia.org/wiki/Hangul"
      },
      {
-      "text": "On the Canary Island of La Gomera, people can hold conversations across deep valleys in Silbo Gomero, a whistled form of Spanish.",
+      "title": "Where the word robot comes from",
+      "text": "Robots were invented in a theatre. In 1920 the Czech writer Karel Čapek wrote a play, R.U.R., about a factory that makes artificial workers. He needed a name for them and considered one based on the Latin for labour, but thought it sounded bookish. His brother Josef, a painter, suggested roboti, from robota, a Czech word for the forced labour that serfs owed their lords.\n\nThe play was a hit and was soon translated into dozens of languages, and the word went with it. Čapek's robots weren't metal machines. They were made of something like flesh and looked just like people. And the plot will sound familiar: humans grow lazy, the robots rebel, and mankind is wiped out. The very first robot story was already a warning.",
+      "source": "https://en.wikipedia.org/wiki/R.U.R."
+     },
+     {
+      "title": "The language that is whistled across valleys",
+      "text": "On La Gomera, one of the Canary Islands, the land is cut by ravines so steep that visiting a neighbour could take hours. So the islanders learned to whistle, and not just signals. Silbo Gomero turns spoken Spanish into whistles, with changes in pitch and gaps standing in for vowels and consonants, so you can say almost anything. A good whistler can be understood several kilometres away.\n\nIt existed before the Spanish came and was adapted to their language. By the late 20th century, telephones and emigration had nearly ended it. Then, in 1999, the island made it a compulsory subject at school. Brain scans have shown that when experienced whistlers listen to Silbo, the parts of the brain that handle language light up.",
       "source": "https://en.wikipedia.org/wiki/Silbo_Gomero"
-     },
-     {
-      "text": "Basque is not related to any other living language. It was spoken in the area before Latin arrived.",
-      "source": "https://en.wikipedia.org/wiki/Basque_language"
-     },
-     {
-      "text": "Papua New Guinea has more languages than any other country, more than 800 of them.",
-      "source": "https://en.wikipedia.org/wiki/Languages_of_Papua_New_Guinea"
-     },
-     {
-      "text": "Quarantine comes from the Venetian for forty days, the time ships had to wait at anchor to keep plague out.",
-      "source": "https://en.wikipedia.org/wiki/Quarantine"
-     },
-     {
-      "text": "Sequoyah could not read any language when he set out to create a writing system for Cherokee. He completed it in 1821, and it spread rapidly through the Cherokee Nation.",
-      "source": "https://en.wikipedia.org/wiki/Sequoyah"
-     },
-     {
-      "text": "A famous Chinese poem tells a story about a poet who eats lions using only the syllable shi. The tones differ, but in Mandarin it is almost impossible to follow by ear.",
-      "source": "https://en.wikipedia.org/wiki/Lion-Eating_Poet_in_the_Stone_Den"
      }
     ]
    },
@@ -525,40 +311,75 @@
     "name": "Philosophy",
     "facts": [
      {
-      "text": "Marcus Aurelius wrote his Meditations while he was emperor of Rome. They were private notes to himself, not a book he meant to publish.",
-      "source": "https://en.wikipedia.org/wiki/Meditations"
-     },
-     {
-      "text": "Zhuangzi dreamed he was a butterfly. On waking, he wondered whether he was a man who had dreamed of being a butterfly, or a butterfly now dreaming of being a man.",
-      "source": "https://en.wikipedia.org/wiki/Zhuangzi_(book)"
-     },
-     {
-      "text": "Socrates left no writings. What we know of him comes from others, mostly his students Plato and Xenophon.",
-      "source": "https://en.wikipedia.org/wiki/Socrates"
-     },
-     {
-      "text": "If every plank of a ship is replaced over time, is it still the same ship? Philosophers have argued about the Ship of Theseus since antiquity.",
+      "title": "Is it still the same ship?",
+      "text": "The Athenians were said to have kept the ship of their hero Theseus for centuries. As planks rotted, they replaced them, until none of the original wood was left. Plutarch reported that philosophers were already arguing about it: was it still the same ship?\n\nIn the 17th century Thomas Hobbes made it worse. Suppose someone had collected the old planks and put them back together. Now there are two ships. Which one is the real one? The puzzle isn't really about boats. Most of the atoms in your body are replaced over the years, and your opinions and memories change too. If you say that you are the same person who started school, you need an answer to the question of what exactly has stayed the same.",
       "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
      },
      {
-      "text": "Is it right to divert a runaway trolley so that it kills one person instead of five? Philippa Foot introduced the modern version of this puzzle in 1967.",
+      "title": "Would you pull the lever?",
+      "text": "A runaway trolley is heading for five people. You can pull a lever to send it onto another track, where it will kill one. Most people say they would. Now imagine that you are on a bridge, and the only way to stop the trolley is to push a large man in front of it. It is still one life for five, but most people refuse.\n\nPhilippa Foot introduced the problem in 1967, and Judith Jarvis Thomson developed it and added the man on the bridge. What makes it interesting isn't the right answer. It's that our judgement changes when the arithmetic doesn't. We seem to care not only about results, but also about whether we use someone as a tool. Designers of self-driving cars have had to think about it too.",
       "source": "https://en.wikipedia.org/wiki/Trolley_problem"
      },
      {
-      "text": "Plato imagined prisoners in a cave who see only shadows on a wall and take them for reality. Philosophy, he suggested, is turning to face the light.",
-      "source": "https://en.wikipedia.org/wiki/Allegory_of_the_cave"
-     },
-     {
-      "text": "When Alexander the Great offered Diogenes any favour he wanted, the philosopher is said to have asked him to stop blocking the sunlight.",
+      "title": "The philosopher who lived in a jar",
+      "text": "Diogenes thought that most of what people chase is pointless, and he lived as though he meant it. He slept in a large clay jar in Athens, owned almost nothing, and is said to have thrown away his cup after seeing a child drink from his hands. He walked about in daylight with a lamp, saying he was looking for a true human being.\n\nWhen Plato defined a human being as a featherless biped, Diogenes brought a plucked chicken to his school and announced: here is Plato's man. The best story is about Alexander the Great, who came to see him and offered him anything he wanted. Diogenes, who was sunbathing, asked him to stop blocking the sun. Alexander supposedly said that if he weren't Alexander, he would like to be Diogenes.",
       "source": "https://en.wikipedia.org/wiki/Diogenes"
+     }
+    ]
+   },
+   {
+    "id": "quotes",
+    "name": "Quotes",
+    "facts": [
+     {
+      "quote": "The unexamined life is not worth living.",
+      "by": "Socrates, in Plato's Apology",
+      "source": "https://en.wikiquote.org/wiki/Plato"
      },
      {
-      "text": "One is not born, but rather becomes, a woman. With that claim in The Second Sex, in 1949, Simone de Beauvoir separated biology from social expectation.",
-      "source": "https://en.wikipedia.org/wiki/The_Second_Sex"
+      "quote": "If I have seen further it is by standing on the shoulders of giants.",
+      "by": "Isaac Newton, in a letter to Robert Hooke, 1675",
+      "source": "https://en.wikiquote.org/wiki/Isaac_Newton"
      },
      {
-      "text": "Jeremy Bentham, who argued for the greatest happiness of the greatest number, had his body preserved. His dressed skeleton still sits on display at University College London.",
-      "source": "https://en.wikipedia.org/wiki/Jeremy_Bentham"
+      "quote": "There is nothing either good or bad, but thinking makes it so.",
+      "by": "William Shakespeare, Hamlet",
+      "source": "https://en.wikiquote.org/wiki/Hamlet"
+     },
+     {
+      "quote": "A journey of a thousand miles begins with a single step.",
+      "by": "Laozi, Tao Te Ching, chapter 64",
+      "source": "https://en.wikiquote.org/wiki/Laozi"
+     },
+     {
+      "quote": "I do not wish them to have power over men; but over themselves.",
+      "by": "Mary Wollstonecraft, A Vindication of the Rights of Woman, 1792",
+      "source": "https://www.gutenberg.org/ebooks/3420"
+     },
+     {
+      "quote": "A foolish consistency is the hobgoblin of little minds.",
+      "by": "Ralph Waldo Emerson, Self-Reliance, 1841",
+      "source": "https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson"
+     },
+     {
+      "quote": "In the fields of observation chance favours only the prepared mind.",
+      "by": "Louis Pasteur, in a lecture, 1854",
+      "source": "https://en.wikiquote.org/wiki/Louis_Pasteur"
+     },
+     {
+      "quote": "For what do we live, but to make sport for our neighbours, and laugh at them in our turn?",
+      "by": "Jane Austen, Pride and Prejudice",
+      "source": "https://en.wikiquote.org/wiki/Pride_and_Prejudice"
+     },
+     {
+      "quote": "The heart has its reasons, which reason does not know.",
+      "by": "Blaise Pascal, Pensées",
+      "source": "https://en.wikiquote.org/wiki/Blaise_Pascal"
+     },
+     {
+      "quote": "Life can only be understood backwards; but it must be lived forwards.",
+      "by": "Søren Kierkegaard, paraphrased from his journals, 1843",
+      "source": "https://en.wikiquote.org/wiki/S%C3%B8ren_Kierkegaard"
      }
     ]
    }
@@ -572,32 +393,19 @@
     "name": "Art",
     "facts": [
      {
-      "text": "The Mona Lisa became world famous partly because it was stolen in 1911. Picasso was among the people questioned.",
+      "title": "The theft that made the Mona Lisa famous",
+      "text": "In 1911 the Mona Lisa was admired by art lovers but wasn't yet the most famous painting in the world. Then, one Monday in August, it vanished from the Louvre. Nobody noticed until the next day. The police questioned the poet Guillaume Apollinaire and his friend Pablo Picasso. Crowds queued to look at the empty space on the wall.\n\nThe thief was Vincenzo Peruggia, an Italian who had worked at the museum. He had hidden inside, taken it off the wall and walked out with it under his clothes. He kept it in his room for two years and was caught trying to sell it in Florence. By then her face had been in newspapers everywhere. She came back to Paris a celebrity, and has been one ever since.",
       "source": "https://en.wikipedia.org/wiki/Mona_Lisa"
      },
      {
-      "text": "Hokusai was in his seventies when he made The Great Wave. Its striking blue was Prussian blue, a pigment newly imported to Japan.",
-      "source": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
-     },
-     {
-      "text": "Renaissance painters' finest blue, ultramarine, was ground from lapis lazuli mined in Afghanistan. It was so costly that it was often saved for the robes of the Virgin Mary.",
+      "title": "The blue that cost as much as gold",
+      "text": "For centuries the best blue in Europe came from one remote place: the lapis lazuli mines of Afghanistan. The stone travelled thousands of kilometres, which is why the colour is called ultramarine, from the Latin for beyond the sea. Turning it into paint took weeks of grinding and kneading, and it could cost as much as gold.\n\nSo painters used it carefully, and patrons sometimes wrote into contracts how much was to be used. It was often reserved for the robes of the Virgin Mary, which is one reason she so often wears blue. In 1824 a French society offered a prize for a cheap artificial version, and Jean-Baptiste Guimet won it. Within a few years, a colour once fit for heaven was cheap enough for anyone.",
       "source": "https://en.wikipedia.org/wiki/Ultramarine"
      },
      {
-      "text": "Van Gogh based The Starry Night on the view from his window at an asylum in Saint-Rémy, then added an imaginary village.",
-      "source": "https://en.wikipedia.org/wiki/The_Starry_Night"
-     },
-     {
-      "text": "Ancient Greek statues were not meant to be plain white. They were painted in bright colours that have mostly worn away.",
-      "source": "https://en.wikipedia.org/wiki/Ancient_Greek_sculpture"
-     },
-     {
-      "text": "Kintsugi is the Japanese art of mending broken pottery with lacquer mixed with gold, so the repair becomes part of the object's history instead of being hidden.",
+      "title": "The bowl that is better for being broken",
+      "text": "When a treasured bowl breaks in Japan, a craftsperson may mend it with lacquer dusted with gold. The cracks aren't hidden. They become shining lines. The technique is called kintsugi, which means golden joinery.\n\nOne story dates it to the 15th century, when the shogun Ashikaga Yoshimasa sent a damaged Chinese tea bowl back to China for repair. It came home held together with ugly metal staples, and Japanese craftsmen looked for something better. It suits an outlook called wabi-sabi, which finds beauty in things that are worn and imperfect. Some collectors grew so fond of the look that they were accused of breaking good pottery on purpose. The idea has travelled far beyond ceramics: damage is part of a thing's history, and mending it can be something to be proud of.",
       "source": "https://en.wikipedia.org/wiki/Kintsugi"
-     },
-     {
-      "text": "Girl with a Pearl Earring is probably not a portrait of a real person. It is a tronie, a Dutch study of a type of face or expression.",
-      "source": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
      }
     ]
    },
@@ -606,40 +414,19 @@
     "name": "Music",
     "facts": [
      {
-      "text": "Beethoven was almost completely deaf when his Ninth Symphony premiered in 1824. A singer had to turn him around to see the audience applauding.",
-      "source": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
-     },
-     {
-      "text": "John Cage's 4′33″ asks the musicians not to play a note. The music is whatever sounds happen in the room.",
+      "title": "The piece in which nobody plays a note",
+      "text": "In August 1952, at a concert hall near Woodstock in New York, the pianist David Tudor sat down, closed the lid of the piano, and played nothing. He opened and closed it to mark three movements. After 4 minutes and 33 seconds he stood up. Some of the audience were furious.\n\nThe composer was John Cage, and he was serious. He had visited a room designed to be perfectly silent and was surprised to hear two sounds. He was told that they were his own nervous system and his blood circulating. Silence, he concluded, doesn't exist. The piece is really about everything you hear while you wait: that first night, wind in the trees, rain on the roof, and people muttering as they walked out.",
       "source": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3"
      },
      {
-      "text": "The even tuning used on modern pianos was worked out mathematically by a Ming dynasty prince, Zhu Zaiyu, in 1584.",
-      "source": "https://en.wikipedia.org/wiki/Zhu_Zaiyu"
+      "title": "The instrument inventor who bugged an ambassador",
+      "text": "The theremin, the eerie, wailing sound of old science fiction films, is played without being touched. The player's hands move through the air near two antennas, one for pitch and one for volume. Leon Theremin, a Russian physicist, invented it around 1920 while working on electronic sensors, and toured Europe and the United States with it.\n\nIn 1938 he returned to the Soviet Union and was soon sent to a prison laboratory, where he designed spying equipment. In 1945 Soviet schoolchildren gave the American ambassador a carved wooden Great Seal. He hung it in his study in Moscow. Inside was Theremin's masterpiece, a listening device with no battery or wires that only worked when a radio beam was aimed at it. It wasn't discovered until 1952.",
+      "source": "https://en.wikipedia.org/wiki/Leon_Theremin"
      },
      {
-      "text": "The oldest complete piece of music that survives with its notation is carved on an ancient Greek tombstone. Its words say: while you live, shine.",
-      "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph"
-     },
-     {
-      "text": "Stravinsky's The Rite of Spring caused an uproar in the audience at its Paris premiere in 1913. It is now one of the most influential works of the century.",
+      "title": "The ballet that caused an uproar",
+      "text": "On 29 May 1913, Paris society dressed up for a new ballet. The Rite of Spring opened with a solo bassoon playing so high that some people couldn't tell what instrument it was. Then came pounding, uneven rhythms, and dancers stamping with their toes turned in, telling the story of a girl who dances herself to death as a sacrifice.\n\nPeople laughed, then shouted. The noise grew so loud that the dancers couldn't hear the orchestra, and the choreographer, Vaslav Nijinsky, stood on a chair in the wings calling out the counts. How close it came to a riot is still argued about, and the dancing may have annoyed people more than Stravinsky's music. Within a year the score was cheered in concert. By 1940 Disney had set it to dinosaurs in Fantasia.",
       "source": "https://en.wikipedia.org/wiki/The_Rite_of_Spring"
-     },
-     {
-      "text": "In blind tests, expert violinists have not reliably preferred priceless Stradivarius violins to good modern ones.",
-      "source": "https://en.wikipedia.org/wiki/Stradivarius"
-     },
-     {
-      "text": "The theremin is played without being touched. The player's hands move near two antennas, one for pitch and one for volume.",
-      "source": "https://en.wikipedia.org/wiki/Theremin"
-     },
-     {
-      "text": "Allegri's Miserere was long guarded by the Vatican. According to a famous story, the 14-year-old Mozart heard it there and wrote it down from memory.",
-      "source": "https://en.wikipedia.org/wiki/Miserere_(Allegri)"
-     },
-     {
-      "text": "Hildegard of Bingen, a 12th-century German abbess, is one of the best-known composers of the Middle Ages. She also wrote on medicine and natural history.",
-      "source": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen"
      }
     ]
    },
@@ -648,40 +435,19 @@
     "name": "Literature",
     "facts": [
      {
-      "text": "The Tale of Genji, often called the world's first novel, was written in the early 11th century by Murasaki Shikibu, a lady-in-waiting at the Japanese court.",
-      "source": "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
-     },
-     {
-      "text": "Mary Shelley began Frankenstein at 18, during a rainy summer in which Lord Byron challenged his guests to write ghost stories.",
-      "source": "https://en.wikipedia.org/wiki/Frankenstein"
-     },
-     {
-      "text": "An unknown writer published a fake sequel to Don Quixote. Cervantes answered with his own second part in 1615, in which the characters mock the fake.",
-      "source": "https://en.wikipedia.org/wiki/Don_Quixote"
-     },
-     {
-      "text": "Aladdin was not in the original Arabic One Thousand and One Nights. A French translator added it after hearing it from a Syrian storyteller, Hanna Diyab.",
-      "source": "https://en.wikipedia.org/wiki/Aladdin"
-     },
-     {
-      "text": "Franz Kafka asked his friend Max Brod to burn his unpublished work. Brod published it instead, including The Trial and The Castle.",
+      "title": "Kafka asked for his books to be burned",
+      "text": "When Franz Kafka died of tuberculosis in 1924, aged 40, hardly anyone had heard of him. He had worked at an insurance office in Prague, written at night, and published only a few short works. He left a note asking his closest friend, Max Brod, to burn everything else unread.\n\nBrod refused. He said that he had told Kafka to his face that he would never do it, so if Kafka had really meant it, he would have asked someone else. Brod published The Trial, The Castle and Amerika in the years that followed. In 1939 he fled Prague ahead of the Nazis with a suitcase of Kafka's papers. Without that broken promise, we wouldn't have those novels, or much use for the word Kafkaesque.",
       "source": "https://en.wikipedia.org/wiki/Franz_Kafka"
      },
      {
-      "text": "The Epic of Gilgamesh, from ancient Mesopotamia, tells of a man who survives a great flood by building a boat. It was written down long before the Bible.",
-      "source": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
+      "title": "Don Quixote reads his own fake sequel",
+      "text": "Don Quixote was a bestseller in 1605, and Miguel de Cervantes was slow to write the promised second part. In 1614 someone else did it for him. A writer using the name Avellaneda, whose identity is still unknown, brought out a sequel that insulted Cervantes for being old and having a damaged hand.\n\nCervantes took his revenge in fiction. In his own second part, published in 1615, people recognise Don Quixote because they have read the first book. He comes across the fake sequel, complains about its mistakes, and changes his travel plans simply to prove it wrong. Characters who know that they are in a book sound like a very modern joke. Cervantes was making it more than 400 years ago, and then he killed off his hero so that nobody could do it again.",
+      "source": "https://en.wikipedia.org/wiki/Don_Quixote"
      },
      {
-      "text": "Beowulf survives in only one medieval manuscript, and that was scorched in a library fire in 1731.",
-      "source": "https://en.wikipedia.org/wiki/Beowulf"
-     },
-     {
-      "text": "Agatha Christie disappeared for 11 days in 1926, prompting a huge search. She was found at a hotel, registered under another name, and never explained it in her autobiography.",
+      "title": "The eleven days Agatha Christie went missing",
+      "text": "On a December night in 1926, Agatha Christie's car was found abandoned near a chalk quarry in Surrey, with her clothes inside. Her mother had died that year, and her husband had just asked for a divorce because he was in love with another woman, Nancy Neele.\n\nThe search involved more than a thousand police officers and thousands of volunteers. Arthur Conan Doyle, the creator of Sherlock Holmes, gave one of her gloves to a spirit medium. After eleven days she was found at a spa hotel in Harrogate, registered under the surname of her husband's lover. Doctors said she had lost her memory. Others suspected revenge or a publicity stunt. She lived for another fifty years and left the episode out of her autobiography. It is the one mystery she never solved for us.",
       "source": "https://en.wikipedia.org/wiki/Agatha_Christie"
-     },
-     {
-      "text": "The first author known by name is Enheduanna, a high priestess in the Sumerian city of Ur more than 4,000 years ago.",
-      "source": "https://en.wikipedia.org/wiki/Enheduanna"
      }
     ]
    },
@@ -690,36 +456,19 @@
     "name": "Architecture",
     "facts": [
      {
-      "text": "Construction of Barcelona's Sagrada Família began in 1882. Gaudí, who took it over a year later, saw less than a quarter of it finished.",
-      "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
-     },
-     {
-      "text": "The dome of the Pantheon in Rome is still the largest unreinforced concrete dome in the world, nearly 2,000 years after it was built.",
-      "source": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
-     },
-     {
-      "text": "The Leaning Tower of Pisa began to tilt while it was still being built. Construction stretched over 199 years because of wars and unstable ground.",
-      "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
-     },
-     {
-      "text": "The Eiffel Tower was meant to stand for only 20 years. It was kept partly because it was so useful for radio.",
-      "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
-     },
-     {
-      "text": "The Great Wall of China can't be seen from the Moon with the naked eye. The wall is long, but far too narrow.",
-      "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
-     },
-     {
-      "text": "Hagia Sophia in Istanbul was completed in 537 as a cathedral. It has since been a mosque, a museum and a mosque again.",
-      "source": "https://en.wikipedia.org/wiki/Hagia_Sophia"
-     },
-     {
-      "text": "Brunelleschi's dome in Florence is still the largest brick dome ever built. He raised it without the usual wooden framework to hold it up from below.",
+      "title": "The dome nobody knew how to build",
+      "text": "For more than a century, Florence had a cathedral with a huge hole in the roof. The planned dome was so wide that there wasn't enough timber in Tuscany to build the usual wooden frame to support it. The city had simply assumed that someone would work it out.\n\nIn 1420 the job went to Filippo Brunelleschi, a goldsmith who had never built anything like it and wouldn't fully explain his plan. He built two domes, one inside the other, and laid the bricks in a herringbone pattern so that each ring held itself up as it rose. He even invented the hoists. It was finished in 1436. Made of more than four million bricks, it is still the largest brick dome in the world.",
       "source": "https://en.wikipedia.org/wiki/Florence_Cathedral"
      },
      {
-      "text": "The Sydney Opera House opened in 1973, ten years late and at about 14 times its original budget. Its architect, Jørn Utzon, had resigned and never saw it finished.",
-      "source": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+      "title": "The 1,900-year-old concrete roof",
+      "text": "Walk into the Pantheon in Rome and look up. The dome is about 43 metres across, and exactly as high from the floor, so a perfect ball would fit inside. It was completed around the year 126, and it is still the largest dome of unreinforced concrete in the world. Modern engineers would hesitate to build it without steel.\n\nThe Romans made it lighter as it went up. The walls at the base are about 6 metres thick, and the shell at the top is just over 1 metre. They mixed heavy stone into the lower concrete and light volcanic pumice into the top. At the centre is an open hole, the oculus, which is the main source of light. When it rains, it rains inside, and the floor slopes gently to hidden drains.",
+      "source": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+     },
+     {
+      "title": "The tower that was saved by its own mistake",
+      "text": "The Tower of Pisa began to lean in the 1170s, when the builders had only reached the second floor. The ground was too soft on one side. Then war broke out and work stopped for almost a century. That was lucky. The pause gave the soil time to settle, and without it the tower would almost certainly have fallen over.\n\nWhen work began again, the builders made the upper floors taller on one side to compensate, so the tower is actually slightly curved. By 1990 it was leaning by 5.5 degrees and was closed for fear of collapse. Engineers carefully removed soil from under the high side and straightened it by about 45 centimetres. They could have done more, but nobody wanted a straight Tower of Pisa.",
+      "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
      }
     ]
    },
@@ -728,32 +477,19 @@
     "name": "Film",
     "facts": [
      {
-      "text": "A popular story says that early cinema audiences fled in panic from an 1896 film of an arriving train. Historians doubt that it ever happened.",
-      "source": "https://en.wikipedia.org/wiki/L'Arriv%C3%A9e_d'un_train_en_gare_de_La_Ciotat"
+      "title": "The face that didn't change",
+      "text": "Around 1920 the Soviet film-maker Lev Kuleshov cut together a shot of an actor's face with three others: a bowl of soup, a girl in a coffin, and a woman on a couch. Audiences are said to have praised the performance. How hungry he looked, how sad, how full of desire.\n\nIt was the same shot of the same neutral face every time. The viewers had supplied the emotion themselves. The Kuleshov effect became a foundation of film editing: meaning comes from putting two images side by side. Alfred Hitchcock liked to explain it by saying that a smiling man looks kind if he is watching a mother and baby, and quite different if he is watching a woman in a bikini. News editors know the trick too.",
+      "source": "https://en.wikipedia.org/wiki/Kuleshov_effect"
      },
      {
-      "text": "The mechanical sharks built for Jaws kept breaking down, so Steven Spielberg mostly suggested the animal instead. Many think the film is scarier for it.",
-      "source": "https://en.wikipedia.org/wiki/Jaws_(film)"
-     },
-     {
-      "text": "Georges Méliès made A Trip to the Moon in 1902. Its picture of a rocket stuck in the Moon's eye is one of the most famous images in cinema.",
-      "source": "https://en.wikipedia.org/wiki/A_Trip_to_the_Moon"
-     },
-     {
-      "text": "Alice Guy-Blaché began directing in 1896 and was among the first people to tell a story on film. She later ran her own studio in the United States.",
+      "title": "The film pioneer who was written out of history",
+      "text": "In 1895 Alice Guy was a 21-year-old secretary at a camera company in Paris when she saw one of the first demonstrations of moving pictures. The films showed things like workers leaving a factory. She thought they could tell stories instead, and asked her boss, Léon Gaumont, if she could try. He agreed, as long as it didn't interfere with her office work.\n\nThe result, in 1896, is often described as one of the first films to tell a story. She went on to make hundreds, experimented with sound and colour, and later ran her own studio, Solax, in the United States. For years historians credited her work to men or left it out. She spent her last decades trying to find her own films, and most are still lost.",
       "source": "https://en.wikipedia.org/wiki/Alice_Guy-Blach%C3%A9"
      },
      {
-      "text": "Akira Kurosawa's Seven Samurai, from 1954, was remade in Hollywood as the western The Magnificent Seven.",
-      "source": "https://en.wikipedia.org/wiki/Seven_Samurai"
-     },
-     {
-      "text": "Toy Story, released in 1995, was the first feature film made entirely with computer animation.",
-      "source": "https://en.wikipedia.org/wiki/Toy_Story"
-     },
-     {
-      "text": "In a famous experiment, viewers praised an actor's changing expression as he looked at soup, a coffin and a woman. His face was the same shot each time. The editing did the acting.",
-      "source": "https://en.wikipedia.org/wiki/Kuleshov_effect"
+      "title": "Jaws is scary because the shark was broken",
+      "text": "Steven Spielberg was 26 when he was hired to direct Jaws, and he insisted on filming in the real ocean. The three mechanical sharks, nicknamed Bruce after his lawyer, had never been tested in salt water. They sank, corroded and jammed. The planned 55 days of filming stretched to 159, and the budget more than doubled.\n\nWith no shark to show, Spielberg had to suggest it: the camera low in the water, a fin, a floating barrel, and John Williams's two repeating notes. The shark isn't fully seen until well over an hour in. He later said that the failure had turned it from a monster film into something closer to Hitchcock. It became the highest-grossing film of its time and helped to invent the summer blockbuster.",
+      "source": "https://en.wikipedia.org/wiki/Jaws_(film)"
      }
     ]
    },
@@ -762,36 +498,19 @@
     "name": "Mythology",
     "facts": [
      {
-      "text": "Thursday is named after Thor, the Norse god of thunder. In several Romance languages the same day belongs to Jupiter, his Roman counterpart.",
-      "source": "https://en.wikipedia.org/wiki/Thursday"
+      "title": "The gods hiding in your calendar",
+      "text": "You name gods every day. The Romans called the days after the Sun, the Moon and the five planets they could see, and those planets were named after gods. When Germanic peoples adopted the week, they swapped in their own gods with similar jobs.\n\nSo the day of Mars, the god of war, became the day of Tiw: Tuesday. Mercury's day went to Woden, Jupiter's to Thor, and Venus's to Frigg. That gives us Wednesday, Thursday and Friday. No obvious match was found for Saturn, so Saturday stayed Roman. You can still see the original versions in French, where Tuesday is mardi, Wednesday is mercredi and Friday is vendredi. Even Japanese and Korean name their days after the same planets, because the idea travelled east as well.",
+      "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week"
      },
      {
-      "text": "In Greek myth, Prometheus stole fire for humanity. Zeus had him chained to a rock, where an eagle ate his liver each day and it grew back each night.",
-      "source": "https://en.wikipedia.org/wiki/Prometheus"
-     },
-     {
-      "text": "Anansi, the trickster spider of Akan folklore in West Africa, crossed the Atlantic in the stories of enslaved people and lives on in the Caribbean.",
+      "title": "The spider who owns every story",
+      "text": "In the folklore of the Akan people of Ghana, there were once no stories on Earth, because the sky god Nyame kept them all. Anansi, a spider, asked to buy them. The price was meant to be impossible: capture a python, a leopard, a swarm of hornets and a fairy nobody could see.\n\nAnansi tricked each one. He told the python that he wanted to check whether it was longer than a branch, and tied it down as it stretched out to prove it. Since then, all stories have been his. Enslaved people carried the tales to the Caribbean and the Americas, where a small creature who outwits the powerful took on a new meaning. Echoes of him are often heard in the tales of Brer Rabbit.",
       "source": "https://en.wikipedia.org/wiki/Anansi"
      },
      {
-      "text": "In Japanese myth, the sun goddess Amaterasu once hid in a cave and left the world dark. The other gods lured her out with laughter and a mirror.",
+      "title": "The day the sun hid in a cave",
+      "text": "In Japanese mythology the sun is a goddess, Amaterasu. After her wild brother Susanoo wrecked her fields and threw a flayed horse into her weaving hall, she shut herself in a cave, and the world went dark.\n\nThe other gods tried everything. At last they hung a mirror on a tree outside, and one goddess danced so outrageously that the whole crowd roared with laughter. Curious about how anyone could be having fun without her, Amaterasu looked out, saw a brilliant light, which was her own reflection, and was pulled out. The world has had daylight ever since. Japan's emperors traditionally traced their family back to her, and a mirror said to be that one is kept at the Ise shrine, where almost nobody is allowed to see it.",
       "source": "https://en.wikipedia.org/wiki/Amaterasu"
-     },
-     {
-      "text": "Ancient Egyptians believed the heart of the dead was weighed against a feather. If it was heavy with wrongdoing, the monster Ammit devoured it.",
-      "source": "https://en.wikipedia.org/wiki/Ammit"
-     },
-     {
-      "text": "Sisyphus cheated death twice in Greek myth. His punishment was to push a boulder up a hill for ever, only for it to roll back down each time.",
-      "source": "https://en.wikipedia.org/wiki/Sisyphus"
-     },
-     {
-      "text": "Chang'e is the Chinese goddess of the Moon, celebrated at the Mid-Autumn Festival. China named its lunar spacecraft after her.",
-      "source": "https://en.wikipedia.org/wiki/Chang'e"
-     },
-     {
-      "text": "Quetzalcoatl, the feathered serpent, was an Aztec god of wind and learning. Similar feathered serpents appear in art from much older Mesoamerican cultures.",
-      "source": "https://en.wikipedia.org/wiki/Quetzalcoatl"
      }
     ]
    },
@@ -800,36 +519,50 @@
     "name": "Food",
     "facts": [
      {
-      "text": "Ketchup began as a fermented fish sauce in Asia. The tomato version came much later.",
+      "title": "Ketchup used to be fish sauce",
+      "text": "Ketchup didn't start with tomatoes. The word probably comes from Hokkien, a language of southern China, where something like kê-tsiap meant the brine of pickled fish. British traders met the sauce in Southeast Asia in the 17th century, liked it, and tried to copy it at home.\n\nThey used what they had. For over a century, English ketchup was a thin, dark sauce made from mushrooms, walnuts, oysters or anchovies. Jane Austen's household had a recipe for the mushroom kind. Tomatoes only came in around the early 1800s, in the United States, and sugar later turned it into the thick, sweet version we know. So the most American of sauces is a distant cousin of the fish sauce on the table in a Vietnamese restaurant.",
       "source": "https://en.wikipedia.org/wiki/Ketchup"
      },
      {
-      "text": "There were no tomatoes in Italian cooking until after the 1500s. The plant comes from the Americas.",
-      "source": "https://en.wikipedia.org/wiki/Tomato"
-     },
-     {
-      "text": "Vanilla could be farmed around the world thanks to Edmond Albius. In 1841, aged 12 and enslaved, he found a quick way to pollinate the orchid by hand.",
-      "source": "https://en.wikipedia.org/wiki/Edmond_Albius"
-     },
-     {
-      "text": "Cocoa beans were used as money in Mesoamerica before the Spanish arrived.",
-      "source": "https://en.wikipedia.org/wiki/Cocoa_bean"
-     },
-     {
-      "text": "Birds can't feel the burn of chilli peppers. They eat the fruit and spread the seeds, while mammals are put off by the heat.",
-      "source": "https://en.wikipedia.org/wiki/Capsaicin"
-     },
-     {
-      "text": "Green, white, oolong and black tea all come from the same plant. The difference is in how the leaves are processed.",
-      "source": "https://en.wikipedia.org/wiki/Camellia_sinensis"
-     },
-     {
-      "text": "The croissant descends from the kipferl, a crescent-shaped pastry from Austria.",
-      "source": "https://en.wikipedia.org/wiki/Croissant"
-     },
-     {
-      "text": "The taste umami was identified in 1908 by the chemist Kikunae Ikeda, who traced the savoury flavour of seaweed broth to glutamate.",
+      "title": "The fifth taste was found in a bowl of soup",
+      "text": "In 1908 a Japanese chemist, Kikunae Ikeda, was eating a bowl of broth and wondered why it tasted so good. It wasn't sweet, sour, salty or bitter. The broth was made with kombu, a type of seaweed, so he took kilos of it to his laboratory and isolated the substance responsible: glutamate. He named the taste umami, roughly deliciousness, and turned his discovery into a seasoning, MSG.\n\nWestern scientists took most of a century to accept it, until receptors for it were found on the tongue. You already know the taste from Parmesan, ripe tomatoes, mushrooms, soy sauce and cured ham. It also explains some classic pairings: glutamate combined with compounds found in meat or fish tastes far stronger than either alone, which is why a cheeseburger works.",
       "source": "https://en.wikipedia.org/wiki/Umami"
+     },
+     {
+      "title": "The 12-year-old who gave the world vanilla",
+      "text": "Vanilla comes from an orchid that is native to Mexico. For three centuries Europeans grew the plant elsewhere, but it hardly ever produced a pod, because its natural pollinators weren't there. The best botanists couldn't find a practical answer.\n\nIn 1841 one was found on the French island of Réunion by Edmond Albius, a 12-year-old boy who was enslaved. Using a thin stick and his thumb, he lifted the small flap inside the flower and pressed the parts together. It takes seconds. His method made the island a leading producer, and nearly all vanilla is still pollinated by hand in this way, which is why real vanilla is so expensive. Albius was freed when slavery was abolished in 1848, but he never profited from his discovery and died in poverty.",
+      "source": "https://en.wikipedia.org/wiki/Edmond_Albius"
+     }
+    ]
+   },
+   {
+    "id": "wine-and-drinks",
+    "name": "Wine and drinks",
+    "facts": [
+     {
+      "title": "Dom Pérignon tried to get rid of the bubbles",
+      "text": "The story goes that the monk Dom Pérignon tasted the first champagne and called out that he was drinking stars. It is a later invention, probably from an advertisement. In his day, around 1700, bubbles were a fault. In cold cellars fermentation stopped in winter and started again in spring, inside the bottle, and bottles burst. One explosion could set off a whole row. Pérignon worked to prevent it.\n\nThe English helped to make it fashionable. They liked their wine fizzy and had stronger glass, made in coal-fired furnaces. In 1662 Christopher Merret told the Royal Society in London how adding sugar makes a wine sparkle, decades before the method was used in Champagne. It's a fact best shared carefully in France.",
+      "source": "https://en.wikipedia.org/wiki/Champagne"
+     },
+     {
+      "title": "The blind tasting that humbled France",
+      "text": "In 1976 Steven Spurrier, a British wine merchant in Paris, arranged a blind tasting of top French wines against some little-known ones from California. The nine French judges were leading experts, and everybody assumed that France would win. Only one journalist, George Taber from Time magazine, bothered to come.\n\nAs he watched, judges praised wines as unmistakably French that were from California. When the scores were added up, California had come first in both groups: a Chardonnay from Chateau Montelena and a Cabernet from Stag's Leap. One judge demanded her score sheet back. Taber's short article made news around the world. The result showed that great wine didn't have to come from old, famous places, and it encouraged winemakers from Chile to New Zealand.",
+      "source": "https://en.wikipedia.org/wiki/Judgment_of_Paris_(wine)"
+     },
+     {
+      "title": "Almost all wine grows on American roots",
+      "text": "In the 1860s French vines began to die, and nobody knew why. The cause was a tiny insect, phylloxera, that had arrived on plants from North America and fed on the roots. It destroyed a large share of the country's vineyards. Growers tried flooding, chemicals, and even burying a live toad under each vine to draw out the poison.\n\nThe cure came from the same place as the pest. American vines had evolved alongside the insect and could resist it, so growers grafted French vines onto American roots. Many hated the idea, but it worked, and it is still how most of the world's wine is grown. A few places, including much of Chile, never had the insect, so some of their vines still stand on their own original roots.",
+      "source": "https://en.wikipedia.org/wiki/Great_French_Wine_Blight"
+     },
+     {
+      "title": "Why red wine is red",
+      "text": "Squeeze a black grape and the juice is almost clear. The colour is in the skin. To make red wine, the juice is fermented together with the skins, which give it colour and also tannin, the drying feeling you get on your gums. For white wine, the skins are taken out first.\n\nThat means you can make white wine from black grapes. Much Champagne is made that way: two of its three main grapes are black. Leave the skins in for just a few hours and you get rosé. Do the opposite, and leave white grapes on their skins for weeks, and you get orange wine, a style made in Georgia for thousands of years. So the main difference between the colours isn't the grape. It's how long the juice and skins spend together.",
+      "source": "https://en.wikipedia.org/wiki/Red_wine"
+     },
+     {
+      "title": "The coffee shops that built modern London",
+      "text": "Coffee drinking spread from Yemen in the 15th century, where Sufi worshippers used it to stay awake for night prayers. When it reached London in the 1650s, it changed the city. Until then many people had drunk weak beer through the day. Now they had something that woke them up.\n\nFor a penny you could buy a cup and sit all day among newspapers, gossip and strangers of every rank, so the shops were called penny universities. Each one attracted its own crowd. Sailors and merchants met at Edward Lloyd's, which grew into the insurance market Lloyd's of London. Traders at Jonathan's laid the foundations of the London Stock Exchange. King Charles II tried to ban coffeehouses in 1675 as nests of rebellion. The outcry was so great that he backed down within days.",
+      "source": "https://en.wikipedia.org/wiki/Coffeehouse"
      }
     ]
    }
@@ -839,44 +572,49 @@
   "name": "History and places",
   "topics": [
    {
+    "id": "origins",
+    "name": "Origins",
+    "facts": [
+     {
+      "title": "The croissant isn't really French",
+      "text": "The croissant comes from Austria. Its ancestor is the kipferl, a crescent-shaped roll that was eaten in Vienna for centuries. Around 1839 an Austrian, August Zang, opened a Viennese bakery in Paris. It was so fashionable that French bakers copied it, and they named their version after its crescent shape. That is why the French still call this kind of pastry viennoiserie.\n\nYou may hear that it was invented to celebrate the defeat of the Ottoman siege of Vienna in 1683, with the shape mocking the crescent on their flag. It is a great story with no good evidence behind it, and the shape is older than the siege. The buttery, flaky layers were the French contribution, and they only became standard in the early 20th century.",
+      "source": "https://en.wikipedia.org/wiki/Croissant"
+     },
+     {
+      "title": "Jeans began with a complaint about pockets",
+      "text": "In the early 1870s a customer asked Jacob Davis, a tailor in Reno, Nevada, for work trousers that wouldn't fall apart. Davis tried strengthening the corners of the pockets with copper rivets, the kind used on horse blankets. They were so popular that he feared someone would steal the idea, but he couldn't afford a patent.\n\nSo he wrote to the merchant who sold him his cloth, a man named Levi Strauss. They patented it together on 20 May 1873, which is often called the birthday of blue jeans. The words are older and European. Jean comes from Genoa in Italy, and denim from serge de Nîmes, a fabric from the French city. The trousers of American cowboys carry the names of two Mediterranean towns.",
+      "source": "https://en.wikipedia.org/wiki/Jeans"
+     },
+     {
+      "title": "How a president became a teddy bear",
+      "text": "In 1902 President Theodore Roosevelt went bear hunting in Mississippi and found nothing. To help, his guides cornered an old black bear and tied it to a tree for him to shoot. He refused, saying it would be unsporting. He did have the injured animal put down, a detail that usually gets left out.\n\nA cartoon by Clifford Berryman made the scene famous, and drew the bear smaller and cuter each time. In Brooklyn, Morris Michtom, who ran a sweet shop, put a stuffed toy bear in his window with the label Teddy's bear. By coincidence, the Steiff company in Germany was designing a jointed bear at the same moment. Within a few years the toys were everywhere. Roosevelt, incidentally, disliked being called Teddy.",
+      "source": "https://en.wikipedia.org/wiki/Teddy_bear"
+     },
+     {
+      "title": "The chess queen used to be a weak old man",
+      "text": "Chess began in India around the 6th century and travelled through Persia and the Arab world to Europe. The word checkmate comes from the Persian shah mat, roughly meaning the king is helpless. For most of that time there was no queen. The piece beside the king was his adviser, the vizier, and it was one of the weakest on the board, moving just one square diagonally.\n\nIn Europe the adviser became a queen, and late in the 15th century she suddenly gained the powers she has now, the strongest of any piece. The change appeared in Spain around the reign of Isabella I, and some historians think that she inspired it, though that is disputed. Players at the time called the new version mad queen's chess.",
+      "source": "https://en.wikipedia.org/wiki/Queen_(chess)"
+     }
+    ]
+   },
+   {
     "id": "ancient-history",
     "name": "Ancient history",
     "facts": [
      {
-      "text": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid, which was already about 2,500 years old when she was born.",
-      "source": "https://en.wikipedia.org/wiki/Cleopatra"
-     },
-     {
-      "text": "The Rosetta Stone, the key to reading Egyptian hieroglyphs, carries a fairly dry priestly decree about King Ptolemy V. It mattered because the same text appears in three scripts.",
-      "source": "https://en.wikipedia.org/wiki/Rosetta_Stone"
-     },
-     {
-      "text": "The Terracotta Army was discovered in 1974 by farmers digging a well. It had guarded the tomb of China's first emperor for more than 2,000 years.",
-      "source": "https://en.wikipedia.org/wiki/Terracotta_Army"
-     },
-     {
-      "text": "A shipwreck found off a Greek island in 1901 held a bronze device with dozens of gears. The ancient Greeks used it to predict eclipses and the positions of the Sun and Moon.",
-      "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
-     },
-     {
-      "text": "One of the oldest known customer complaints is a clay tablet from about 1750 BC. A man named Nanni was furious about being sold poor-quality copper.",
+      "title": "The world's oldest bad review",
+      "text": "Around 1750 BC, in the city of Ur in what is now Iraq, a man named Nanni was so angry about a delivery that he had his complaint pressed into clay. He had paid a merchant called Ea-nasir for good copper. What he was offered was poor, and his messenger was told to take it or leave it.\n\nWhat do you take me for, he wrote, that you treat somebody like me with such contempt? He demanded his money back and said that from now on he would inspect every ingot himself. Other letters found in what seems to have been Ea-nasir's house suggest that Nanni wasn't his only unhappy customer. The tablet is now in the British Museum, and almost 4,000 years later the merchant's reputation still hasn't recovered.",
       "source": "https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-n%C4%81%E1%B9%A3ir"
      },
      {
-      "text": "The carved stone pillars of Göbekli Tepe in Turkey were raised about 11,000 years ago, thousands of years before Stonehenge or the invention of writing.",
+      "title": "The computer from the bottom of the sea",
+      "text": "In 1901, sponge divers were recovering statues from an ancient shipwreck off the Greek island of Antikythera when they brought up a lump of corroded bronze. Months later someone noticed a gear wheel inside. It was about 2,000 years old, and nothing like it was supposed to exist.\n\nX-rays eventually revealed at least 30 interlocking gears. By turning a handle, a user could see the positions of the Sun and Moon, predict eclipses years ahead, and even check when the next Olympic Games were due. One pair of gears reproduces the way the Moon speeds up and slows down in its orbit. Machines this complex didn't appear again for more than a thousand years. Nobody knows who made it, or how many others were melted down for their bronze.",
+      "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+     },
+     {
+      "title": "The monument older than farming",
+      "text": "On a hilltop in southern Turkey stand rings of carved stone pillars, some more than 5 metres tall, decorated with foxes, scorpions and vultures. They were raised about 11,500 years ago. That is around 6,000 years before Stonehenge, and before pottery, writing or the wheel.\n\nWhen Klaus Schmidt began digging at Göbekli Tepe in the 1990s, it challenged a basic idea about history. We used to think that farming came first, then villages, and that people only built monuments once they had food to spare. Yet the builders here seem to have lived on wild animals and plants. Perhaps the wish to gather and celebrate together came first, and the need to feed the crowds helped to push people towards farming. The debate continues, and most of the site hasn't been dug up yet.",
       "source": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
-     },
-     {
-      "text": "The Roman emperor Diocletian gave up power voluntarily and retired to his palace to tend his vegetable garden. Asked to return, he is said to have pointed to his cabbages.",
-      "source": "https://en.wikipedia.org/wiki/Diocletian"
-     },
-     {
-      "text": "Around 2500 BC the city of Mohenjo-daro, in today's Pakistan, had a planned street grid, brick houses and covered drains.",
-      "source": "https://en.wikipedia.org/wiki/Mohenjo-daro"
-     },
-     {
-      "text": "The ancient Olympic Games, traditionally dated from 776 BC, were held for more than a thousand years. A truce was meant to let athletes and spectators travel safely.",
-      "source": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
      }
     ]
    },
@@ -885,36 +623,19 @@
     "name": "Medieval to 1800",
     "facts": [
      {
-      "text": "Teaching was under way at Oxford by 1096, more than two centuries before the Aztecs founded their capital, Tenochtitlan, in 1325.",
-      "source": "https://en.wikipedia.org/wiki/University_of_Oxford"
-     },
-     {
-      "text": "When Mansa Musa of Mali passed through Cairo in 1324 on his way to Mecca, he gave away so much gold that its value there reportedly fell for years.",
+      "title": "The richest traveller who broke an economy",
+      "text": "In 1324 Mansa Musa, the ruler of Mali in West Africa, set out for Mecca. Accounts describe a caravan of thousands of people, with camels loaded with gold. When he stopped in Cairo, he spent and gave away so much that the price of gold fell. One writer who visited about twelve years later reported that it still hadn't recovered.\n\nHe is often called the richest person in history, though nobody can really calculate that. What is certain is that he put Mali on the map, literally: a famous European atlas of 1375 shows him seated on a throne, holding a gold nugget. He also brought scholars and architects home with him, and Timbuktu grew into one of the great centres of learning in the Islamic world.",
       "source": "https://en.wikipedia.org/wiki/Mansa_Musa"
      },
      {
-      "text": "The Chinese admiral Zheng He led enormous fleets as far as East Africa in the early 1400s, decades before Columbus crossed the Atlantic.",
+      "title": "China's giant fleet, and the giraffe it brought home",
+      "text": "Between 1405 and 1433, decades before Columbus, the Chinese admiral Zheng He led seven voyages across the Indian Ocean. His first fleet is recorded as having more than 200 ships and nearly 28,000 people. He was a Muslim from Yunnan who had been captured as a boy, castrated, and sent to serve a prince. That prince became the Yongle Emperor.\n\nThe fleets visited Southeast Asia, India, Arabia and East Africa, trading and showing off Chinese power. Among the gifts that came back was a giraffe, which delighted the court and was identified with the qilin, a lucky mythical beast. Then it ended. New rulers thought the voyages were wasteful, and official records were lost or destroyed. China turned away from the ocean just before Europeans arrived on it.",
       "source": "https://en.wikipedia.org/wiki/Zheng_He"
      },
      {
-      "text": "The words algebra and algorithm both go back to one 9th-century scholar in Baghdad. Algebra comes from the title of his book, and algorithm from his name, al-Khwarizmi.",
-      "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi"
-     },
-     {
-      "text": "King John agreed to Magna Carta in 1215, and the Pope annulled it within months. Later kings reissued it, and its reputation grew over the centuries.",
-      "source": "https://en.wikipedia.org/wiki/Magna_Carta"
-     },
-     {
-      "text": "In the summer of 1518, people in Strasbourg began to dance and could not seem to stop. The outbreak lasted for weeks, and its cause is still debated.",
+      "title": "The summer people couldn't stop dancing",
+      "text": "In July 1518 a woman known as Frau Troffea stepped into a street in Strasbourg and began to dance. She went on for days. Within a week dozens had joined her, and in the end perhaps 400 people were dancing, apparently against their will. Some reports say that people died of exhaustion, though how many isn't clear.\n\nThe authorities decided that the cure was more dancing. They cleared halls and hired musicians, which seems to have made it worse. What caused it is still debated. One theory is ergot, a mould on rye with effects like LSD, but it is hard to dance for days while poisoned. Many historians prefer mass hysteria: the region had suffered famine and disease, and people truly believed that a saint could curse them with dancing.",
       "source": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
-     },
-     {
-      "text": "The massive stone walls of Great Zimbabwe were built without mortar by ancestors of the Shona people. Colonial authorities long refused to admit that Africans had made them.",
-      "source": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
-     },
-     {
-      "text": "The Black Death swept through Europe in the mid-1300s and may have killed as much as half of the continent's people.",
-      "source": "https://en.wikipedia.org/wiki/Black_Death"
      }
     ]
    },
@@ -923,36 +644,19 @@
     "name": "Modern history",
     "facts": [
      {
-      "text": "The shortest war on record, between Britain and Zanzibar in 1896, was over in less than 45 minutes.",
-      "source": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
-     },
-     {
-      "text": "In 1932 Australia sent soldiers with machine guns to cull emus that were damaging crops. The birds scattered so well that the operation was withdrawn.",
-      "source": "https://en.wikipedia.org/wiki/Emu_War"
-     },
-     {
-      "text": "Zheng Yi Sao, who is said to have worked in a floating brothel, came to lead one of history's largest pirate confederations. In 1810 she negotiated her surrender and lived on to about 68.",
-      "source": "https://en.wikipedia.org/wiki/Zheng_Yi_Sao"
-     },
-     {
-      "text": "The Berlin Wall fell on the night of a mistake. In 1989 the official Günter Schabowski, unsure of his notes, told reporters that new travel rules applied immediately.",
+      "title": "The Berlin Wall fell because of bad notes",
+      "text": "On 9 November 1989 Günter Schabowski, an East German official, went to a dull press conference. Someone had handed him a note about new travel rules, and he hadn't had time to read it properly. The rules were meant to start the next day, in an orderly way, with visas.\n\nNear the end he read it out: East Germans would be allowed to cross the border. When does that take effect, a journalist asked. Schabowski shuffled his papers. As far as I know, he said, immediately, without delay. It was soon on television. Thousands of people walked to the wall and told the guards to open it. The guards had no orders and couldn't reach anyone who would decide. Shortly before midnight they gave up and raised the barriers.",
       "source": "https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
      },
      {
-      "text": "The Haitian Revolution is one of the only known uprisings by enslaved people to have led to the founding of a state free of slavery. Haiti declared independence in 1804.",
-      "source": "https://en.wikipedia.org/wiki/Haitian_Revolution"
-     },
-     {
-      "text": "In 1893 New Zealand became the first self-governing country in which women could vote in parliamentary elections.",
-      "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand"
-     },
-     {
-      "text": "In 1983 a Soviet warning system reported incoming American missiles. The officer on duty, Stanislav Petrov, judged it a false alarm, and he was right.",
+      "title": "The man who didn't start a nuclear war",
+      "text": "Just after midnight on 26 September 1983, Stanislav Petrov was on duty at a Soviet early-warning centre when the screens reported an American missile launch. Then a second, and soon five. Relations were at their worst in years, and weeks earlier the Soviets had shot down a Korean airliner. His job was to report an attack.\n\nPetrov hesitated. A real first strike, he reasoned, would involve hundreds of missiles, not five, and the system was new. He reported a malfunction, without knowing whether he was right. Then he waited. Nothing came. The satellites had been fooled by sunlight reflecting off high clouds. He wasn't rewarded, and was reprimanded for not filling in the logbook. The world only heard about it in the 1990s.",
       "source": "https://en.wikipedia.org/wiki/Stanislav_Petrov"
      },
      {
-      "text": "At Christmas in 1914, soldiers on both sides of the Western Front climbed out of their trenches to exchange gifts and sing. Some even kicked a football about.",
-      "source": "https://en.wikipedia.org/wiki/Christmas_truce"
+      "title": "Australia went to war with birds, and lost",
+      "text": "In 1932 some 20,000 emus marched into the wheat fields of Western Australia. The farmers, many of them veterans of the First World War, asked the government for machine guns. The army sent Major G. P. W. Meredith with two soldiers, two Lewis guns and 10,000 rounds of ammunition.\n\nThe emus turned out to be good at tactics. They split into small groups, ran at up to 50 kilometres an hour, and seemed to post lookouts. One gun jammed. Another was mounted on a truck that was too slow and bumpy to aim from. Meredith finally claimed 986 kills, at about ten bullets each. He compared the birds with tanks. The farmers asked for help again in later years. The government gave them a bounty scheme instead.",
+      "source": "https://en.wikipedia.org/wiki/Emu_War"
      }
     ]
    },
@@ -961,36 +665,19 @@
     "name": "Geography",
     "facts": [
      {
-      "text": "France uses more time zones than any other country, 12 of them, thanks to its overseas territories.",
-      "source": "https://en.wikipedia.org/wiki/Time_in_France"
-     },
-     {
-      "text": "On many world maps Greenland looks about the size of Africa. Africa is actually around 14 times larger.",
-      "source": "https://en.wikipedia.org/wiki/Mercator_projection"
-     },
-     {
-      "text": "Measured from its base on the ocean floor, Mauna Kea in Hawaii is taller than Mount Everest.",
-      "source": "https://en.wikipedia.org/wiki/Mauna_Kea"
-     },
-     {
-      "text": "Lake Baikal in Siberia is the world's deepest lake and holds more than a fifth of the fresh water on Earth's surface that isn't frozen.",
-      "source": "https://en.wikipedia.org/wiki/Lake_Baikal"
-     },
-     {
-      "text": "The largest desert in the world is Antarctica. A desert is defined by how little rain or snow it gets, not by heat.",
-      "source": "https://en.wikipedia.org/wiki/Desert"
-     },
-     {
-      "text": "Point Nemo in the South Pacific is the spot in the ocean farthest from any land. The nearest people are sometimes astronauts passing overhead.",
+      "title": "The loneliest place on Earth",
+      "text": "In the South Pacific there is a spot farther from land than any other. It is called Point Nemo, after the captain in Jules Verne's novel, whose name means nobody. The nearest land in any direction is about 2,688 kilometres away. When the International Space Station passes overhead, at about 400 kilometres up, its astronauts are the closest people.\n\nThere isn't much below either. Currents keep nutrients away, so little lives there. That makes it a convenient graveyard: space agencies steer old satellites and stations to crash into the area, and hundreds lie on the sea floor. Oddly, H. P. Lovecraft placed the sunken city of his monster Cthulhu quite near here, in a story from the 1920s, decades before the point was calculated in 1992.",
       "source": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
      },
      {
-      "text": "Lesotho is completely surrounded by South Africa, and it is the only independent country that lies entirely above 1,000 metres.",
-      "source": "https://en.wikipedia.org/wiki/Lesotho"
+      "title": "The lake that holds a fifth of the world's fresh water",
+      "text": "Lake Baikal in Siberia isn't the largest lake on a map, but it is by far the deepest, at 1,642 metres. It holds more water than all the Great Lakes of North America put together: more than a fifth of all the fresh water on Earth's surface that isn't ice.\n\nIt is also ancient. Most lakes fill with mud and disappear within tens of thousands of years. Baikal is about 25 million years old, because it lies in a crack where the continent is slowly pulling apart. That has given life time to go its own way, and most of its animals are found nowhere else. One is the nerpa, a seal that lives only in fresh water, hundreds of kilometres from any sea. Nobody is sure how its ancestors got there.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Baikal"
      },
      {
-      "text": "The shores of the Dead Sea are the lowest land on Earth, more than 430 metres below sea level.",
-      "source": "https://en.wikipedia.org/wiki/Dead_Sea"
+      "title": "The map on your wall is misleading you",
+      "text": "On many world maps Greenland looks about as big as Africa. In reality you could fit Greenland into Africa about 14 times. Blame Gerardus Mercator, a Flemish mapmaker, who published his famous map in 1569. You can't flatten a globe without distorting something, and he chose to stretch everything more and more towards the poles.\n\nHe had a good reason. On his map, a straight line is a constant compass direction, which was exactly what sailors needed. It was a navigation tool that ended up on classroom walls, where it makes Europe and North America look larger than they are, compared with countries near the equator. Online maps still use a version of it, because it keeps the shapes of streets and buildings right when you zoom in.",
+      "source": "https://en.wikipedia.org/wiki/Mercator_projection"
      }
     ]
    }

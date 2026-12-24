@@ -28,13 +28,14 @@
   </aside>
 
   <main id="page-home" hidden>
-    <section id="fact" aria-labelledby="fact-topic" hidden>
-      <h2 id="fact-topic"></h2>
-      <p id="fact-text"></p>
+    <section id="fact" aria-label="Something to know" hidden>
+      <p id="fact-topic"></p>
+      <h2 id="fact-title"></h2>
+      <p id="fact-text" class="text"></p>
       <div class="row">
-        <button type="button" id="next-fact" class="primary">Another fact</button>
+        <button type="button" id="next-fact" class="primary">Another one</button>
         <button type="button" id="keep-fact">Keep as flash card</button>
-        <a id="fact-source" target="_blank" rel="noopener noreferrer">Read more</a>
+        <a id="fact-source" target="_blank" rel="noopener noreferrer">Source</a>
       </div>
     </section>
 
@@ -93,7 +94,7 @@
 
   <main id="page-knowledge" hidden>
     <h2 class="page-heading">Knowledge</h2>
-    <p class="note">Ticked topics appear on your home page. These facts were written by AI and come with a Wikipedia link, so you can check anything that surprises you.</p>
+    <p class="note">Stories you can read in about a minute and retell. Ticked topics appear on your home page. They were written by AI, and each links to a source, so check before you bet on one.</p>
     <div id="topic-groups"></div>
   </main>
 

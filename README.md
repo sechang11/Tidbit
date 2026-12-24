@@ -4,7 +4,7 @@ A personal home page for things worth remembering: quotes, studies, ideas, anyth
 Save an entry with its source, tick "On home", and it comes back as a random flash
 card next to a fact of the moment.
 
-Facts come from built-in knowledge topics (`static/facts.json`). Choose which topics
+One-minute stories and quotes come from built-in topics (`static/facts.json`). Choose which topics
 reach the home page under "Knowledge".
 
 Python standard library only. Nothing to install, no build step.
