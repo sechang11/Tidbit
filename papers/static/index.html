@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Papers</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <h1>Papers</h1>
+    <nav aria-label="Main">
+      <a href="#picks">Picks</a>
+      <a href="#liked">Liked</a>
+      <a href="#fields">Fields</a>
+      <div id="nav-fields" role="group" aria-label="Fields"></div>
+    </nav>
+    <div class="account">
+      <a href="#about" class="quiet">How it works</a>
+      <a href="#settings" class="quiet">Settings</a>
+      <button type="button" id="logout" class="quiet" hidden>Log out</button>
+    </div>
+  </aside>
+
+  <main id="page-picks" hidden>
+    <h2 class="page-heading" id="picks-heading">Picks</h2>
+    <p class="note" id="picks-note"></p>
+    <ul id="picks" class="papers"></ul>
+    <button type="button" id="more-picks" hidden>More picks</button>
+  </main>
+
+  <main id="page-liked" hidden>
+    <h2 class="page-heading">Liked</h2>
+    <p class="note" id="liked-note"></p>
+    <ul id="liked" class="papers"></ul>
+    <details id="disliked-section" hidden>
+      <summary>Not for me <span class="count" id="disliked-count"></span></summary>
+      <ul id="disliked" class="papers"></ul>
+    </details>
+  </main>
+
+  <main id="page-fields" hidden>
+    <div class="toolbar">
+      <h2 class="page-heading">Fields</h2>
+      <label>Sort by
+        <select id="sort">
+          <option value="now">Most papers</option>
+          <option value="growth">Growing fastest</option>
+          <option value="free">Most free to read</option>
+          <option value="name">Name</option>
+        </select>
+      </label>
+    </div>
+    <p class="note" id="fields-note"></p>
+    <div id="field-table" class="counts" role="table" aria-label="Papers a week in each field"></div>
+    <p class="note" id="fields-small-print"></p>
+  </main>
+
+  <main id="page-scope" hidden>
+    <p id="scope-parents" class="parents"></p>
+    <div class="toolbar">
+      <h2 class="page-heading" id="scope-heading"></h2>
+      <button type="button" id="follow" hidden></button>
+    </div>
+    <p class="note" id="scope-about"></p>
+    <p class="figures" id="scope-figures"></p>
+    <div class="columns">
+      <aside id="scope-side" aria-label="What is being studied"></aside>
+      <section aria-labelledby="newest-heading">
+        <div class="toolbar">
+          <h3 id="newest-heading">Newest papers</h3>
+          <div class="row">
+            <label class="check"><input type="radio" name="kind" value="" checked> Journals</label>
+            <label class="check"><input type="radio" name="kind" value="1"> Preprints</label>
+            <label class="check" id="free-only-label"><input type="checkbox" id="free-only"> Free to read only</label>
+          </div>
+        </div>
+        <ul id="newest" class="papers"></ul>
+        <p class="note" id="newest-note" role="status" hidden></p>
+        <button type="button" id="more-newest" hidden>Show more</button>
+      </section>
+    </div>
+  </main>
+
+  <main id="page-about" hidden>
+    <h2 class="page-heading">How it works</h2>
+    <h3>Are science journals all behind a paywall?</h3>
+    <p id="free-share">No. A large share of new papers is free to read, legally.</p>
+    <p>This reader looks for a free copy of every paper and links to it when there is one. It only uses copies that publishers, universities and the authors themselves have put online.</p>
+
+    <h3>What the labels mean</h3>
+    <dl id="labels"></dl>
+
+    <h3>How picks are chosen</h3>
+    <p>Each new paper earns points, and the reasons that counted most are shown under it:</p>
+    <ul class="plain">
+      <li><b>Your subjects:</b> it belongs to a subject you follow, or to one where you liked papers.</li>
+      <li><b>Your words:</b> it mentions words you listed in Settings, or shares telling words with papers you liked.</li>
+      <li><b>Easy to follow:</b> short words in the title, few abbreviations, and everyday things such as music, sleep or animals.</li>
+      <li><b>Handy:</b> it is free to read, new, or in a journal with a broad readership.</li>
+    </ul>
+    <p>The words under a title are two or three sentences taken from the authors’ own summary, with “…” where some were left out. The eight starter papers have a simpler summary written by AI instead, and say so.</p>
+    <p>“Not for me” takes points away from similar papers. The list is then spread out, so one subject can’t fill it. No one pays for a place, and nothing leaves this reader about what you like.</p>
+
+    <h3>How fields are counted</h3>
+    <p id="counting"></p>
+
+    <h3>Where the papers come from</h3>
+    <p><a href="https://openalex.org" target="_blank" rel="noopener noreferrer">OpenAlex</a>, an open catalogue of research, supplies journals, preprint servers, fields and free copies. <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv</a> is also asked directly for its newest preprints. Thank you to arXiv for use of its open access interoperability. Papers are filed into fields by OpenAlex’s software, which sometimes gets it wrong.</p>
+  </main>
+
+  <main id="page-settings" hidden>
+    <h2 class="page-heading">Settings</h2>
+
+    <section>
+      <h3>Subjects you follow</h3>
+      <p class="note">Picks lean towards these. The list starts with a guess, so change it freely. To add one, open a field, choose a subject and press Follow.</p>
+      <ul id="follows" class="chips"></ul>
+    </section>
+
+    <section>
+      <h3>Words to look for</h3>
+      <form id="words-form">
+        <label for="words">Words or short phrases, separated by commas</label>
+        <textarea id="words" rows="2" placeholder="friendship, sleep, Roman"></textarea>
+        <p id="words-error" role="alert" hidden></p>
+        <button type="submit">Save words</button>
+      </form>
+    </section>
+
+    <section>
+      <h3>Tidbit</h3>
+      <form id="tidbit-form">
+        <label for="tidbit">Tidbit’s address, for the “Save to Tidbit” links. Leave empty to hide them.</label>
+        <input id="tidbit" type="text" inputmode="url" autocomplete="off" placeholder="https://…">
+        <p id="tidbit-error" role="alert" hidden></p>
+        <button type="submit">Save address</button>
+      </form>
+      <h4>Showing your picks on Tidbit</h4>
+      <p id="token-note" class="note"></p>
+      <div id="new-token" hidden>
+        <label for="token">Your new token. Copy it now: it won’t be shown again.</label>
+        <div class="row"><input id="token" readonly><button type="button" id="copy-token">Copy</button></div>
+      </div>
+      <div class="row">
+        <button type="button" id="make-token"></button>
+        <button type="button" id="drop-token" class="quiet" hidden>Remove token</button>
+      </div>
+    </section>
+
+    <section>
+      <h3>Looking for new papers</h3>
+      <p id="check-note"></p>
+      <p id="key-note" class="note"></p>
+    </section>
+  </main>
+
+  <div id="tip" role="tooltip" hidden></div>
+  <div id="toast" role="status" hidden>
+    <span id="toast-text"></span>
+    <button type="button" id="undo">Undo</button>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
