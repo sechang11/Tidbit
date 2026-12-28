@@ -1,0 +1,5 @@
+.git
+.claude
+*.db*
+__pycache__
+test_*.py

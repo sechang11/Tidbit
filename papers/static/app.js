@@ -4,6 +4,7 @@ let settings = null; // follows, words, Tidbit's address
 let fieldMap = null; // counts for every field and subfield
 let picksWanted = 12;
 let picksDrawn = ""; // what the list shows, so it isn't redrawn under someone reading
+let picksDay = "";
 let scope = null; // the field, subfield or topic on show: { kind, id }
 let newestPage = 1;
 let visits = 0; // so a slow answer for a page you left is dropped
@@ -115,7 +116,7 @@ function renderPaper(paper, onRate = () => {}) {
   if (paper.pdf_url) meta.append(link(paper.pdf_url, "PDF"));
   if (paper.journal_url) meta.append(link(paper.journal_url, "Journal page"));
   if (settings?.tidbit) {
-    const target = `${settings.tidbit}/#add?source=${encodeURIComponent(paper.url)}&title=${encodeURIComponent(paper.title)}`;
+    const target = `${settings.tidbit}/#add?source=${encodeURIComponent(paper.url)}&title=${encodeURIComponent(paper.title)}&category=Studies`;
     meta.append(link(target, "Save to Tidbit"));
   }
   const like = el("button", { type: "button", onclick: () => rate(paper, paper.verdict > 0 ? 0 : 1, changed) });
@@ -152,7 +153,7 @@ async function rate(paper, verdict, onRate) {
 
 // Picks
 
-async function showPicks() {
+async function showPicks(asked = false) {
   const visit = ++visits;
   clearTimeout(pollTimer);
   if (!picksDrawn) $("picks-note").textContent = "Loading…";
@@ -164,27 +165,30 @@ async function showPicks() {
     return;
   }
   if (visit !== visits) return;
+  const lookAgain = () => (pollTimer = setTimeout(() => currentPage() === "picks" && showPicks(), 5000));
+  // Don't swap yesterday's list for today's while someone is reading further down.
+  if (picksDrawn && found.day !== picksDay && scrollY > 300 && !asked) return lookAgain();
+  picksDay = found.day;
   $("picks-heading").textContent = `Picks for ${day(found.day, { weekday: "long", day: "numeric", month: "long" })}`;
   const first = !found.checked_at;
-  let note = first
-    ? "Eight papers from eight fields, to learn what you like. New ones are being fetched now, which takes about a minute the first time."
-    : `Chosen from ${number(found.pool)} recent papers. Rate a few, and the next ones follow your taste.`;
-  if (first && !found.checking) note = "Eight papers from eight fields, to learn what you like.";
-  if (found.problems.length) note += ` ${found.problems.join(" ")}`;
-  $("picks-note").textContent = note;
+  const note = first
+    ? ["Eight papers from eight fields, to learn what you like."]
+    : [`Chosen from ${number(found.pool)} recent papers. Rate a few, and the next ones follow your taste.`];
+  if (found.waiting) note.push(first ? "New ones are being fetched now, which takes about a minute the first time." : "Looking for newer papers now.");
+  $("picks-note").textContent = [...note, ...found.problems].join(" ");
   $("more-picks").hidden = first || !found.more;
   const drawn = JSON.stringify([found.picks, settings?.tidbit]);
   if (drawn !== picksDrawn) {
     picksDrawn = drawn;
     $("picks").replaceChildren(...found.picks.map((p) => renderPaper(p, (li) => (li.hidden = p.verdict < 0))));
   }
-  if (first) pollTimer = setTimeout(() => currentPage() === "picks" && showPicks(), 5000);
+  if (found.waiting) lookAgain();
 }
 
 $("more-picks").onclick = async () => {
   picksWanted += 12;
   $("more-picks").disabled = true;
-  await showPicks();
+  await showPicks(true);
   $("more-picks").disabled = false;
 };
 
@@ -488,6 +492,9 @@ async function showSettings() {
     : settings.hosted
       ? "No OpenAlex key is set. Without one, this server shares a small daily allowance with others at the same address, and it can run out. A free key fixes that: see the README."
       : "No OpenAlex key is set. That is fine on your own computer.";
+  $("retold-note").textContent = settings.retold_by
+    ? `On. Each day’s first twelve picks are retold in plain words by Claude (${settings.retold_by}), from the authors’ summary. Only the title and that summary are sent.`
+    : "Off: you see sentences from the authors’ own summary. Claude can retell each day’s picks in plain words instead. That needs an Anthropic API key, which costs money: see the README.";
 }
 
 function renderFollows() {

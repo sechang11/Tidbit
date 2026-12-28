@@ -211,7 +211,7 @@ button:disabled { opacity: .6; cursor: default; }
 }
 #toast button { padding: 4px 10px; border-color: currentColor; }
 
-#login { width: min(340px, calc(100vw - 32px)); margin: 18vh auto 0; }
+#login { width: min(340px, calc(100vw - 32px)); margin: 0 auto; padding-top: 18vh; }
 
 @media (max-width: 1100px) {
   .columns { display: block; }

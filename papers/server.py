@@ -27,6 +27,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qsl, urlsplit
 
+import explain
 import picks
 import sources
 from sources import DAY, HOUR, SourceError
@@ -183,10 +184,21 @@ class Reader:
         init_db(db_path)
         self.door = Door(db_path, password) if password else None
 
+    def waiting(self, db):
+        """Whether today's look for new papers is still to come, or going on."""
+        check = setting(db, "check")
+        return not check or check["day"] < str(date.today())
+
+    def day(self, db):
+        """The day whose list to show. Until today's check is done, that is the last one there is:
+        a list made now would miss the newest papers, and then stay all day."""
+        last = db.execute("SELECT max(day) FROM picks").fetchone()[0]
+        return date.fromisoformat(last) if last and self.waiting(db) else date.today()
+
     def picks(self, count, today=None):
-        """Today's picks, topped up to count. A paper on the list keeps its place all day."""
-        today = today or date.today()
+        """The day's picks, topped up to count. A paper on the list keeps its place all day."""
         with self.picking, closing(connect(self.db_path)) as db, db:
+            today = today or self.day(db)
             if not db.execute("SELECT 1 FROM picks").fetchone():
                 self.start_with_starters(db, today)
             chosen = self.chosen_on(db, today)
@@ -257,7 +269,6 @@ class Reader:
             try:
                 if self.is_due():
                     self.check()
-                self.picks(PICKS_A_DAY)  # so today's list is ready before anyone asks for it
             except Exception:  # a surprise today must not stop tomorrow's check
                 traceback.print_exc()
             time.sleep(15 * 60)
@@ -269,10 +280,10 @@ class Reader:
             last = setting(db, "check")
         if not last or last["problems"] and now - last["at"] > HOUR:
             return True
-        return date.fromtimestamp(last["at"]) < date.fromtimestamp(now)
+        return last["day"] < str(date.fromtimestamp(now))
 
     def check(self, today=None):
-        """Fetch the newest papers, and recount the fields when a new week is ready."""
+        """Fetch the newest papers and prepare the day's picks. Recount the fields when a new week is ready."""
         today = today or date.today()
         problems = set()
 
@@ -303,9 +314,10 @@ class Reader:
                 questions.append(lambda: sources.by_doi(self.fetcher, bare))
             for ask in questions:
                 attempt(lambda: self.keep(ask()))
+            attempt(lambda: self.prepare(today))
 
             with closing(connect(self.db_path)) as db, db:
-                set_setting(db, "check", {"at": time.time(), "problems": sorted(problems)})
+                set_setting(db, "check", {"day": str(today), "at": time.time(), "problems": sorted(problems)})
                 if deep and not problems:
                     set_setting(db, "deep_check", time.time())
                 old = str(today - timedelta(days=KEEP_DAYS))
@@ -319,6 +331,14 @@ class Reader:
     def keep(self, found):
         with closing(connect(self.db_path)) as db, db:
             save_papers(db, found)
+
+    def prepare(self, today):
+        """Have the day's list ready before anyone asks for it, and retold if Claude may help."""
+        for paper in self.picks(PICKS_A_DAY, today):
+            if explain.key() and paper["digest"] is None:
+                digest = explain.retell(paper["title"], paper["abstract"])
+                with closing(connect(self.db_path)) as db, db:  # "" means asked, but no summary
+                    db.execute("UPDATE papers SET digest = ? WHERE id = ?", (digest, paper["id"]))
 
     def look_up(self, subfield_id):
         """Fetch a newly followed subject now rather than tomorrow."""
@@ -365,16 +385,17 @@ def for_page(paper):
 
 def show_today(reader, db, data):
     count = whole_number(data, "count", PICKS_A_DAY, MAX_PICKS_A_DAY)
-    chosen = reader.picks(count)
+    day = reader.day(db)
+    chosen = reader.picks(count, day)
     check = setting(db, "check")
     return {
-        "day": str(date.today()),
+        "day": str(day),
         "picks": [for_page(p) for p in chosen],
         "more": len(chosen) == count and count < MAX_PICKS_A_DAY,
         "pool": db.execute(f"SELECT count(*) FROM papers WHERE {ELIGIBLE}", pool_dates(date.today())).fetchone()[0],
         "checked_at": check and check["at"],
         "problems": check["problems"] if check else [],
-        "checking": reader.checking.locked(),
+        "waiting": reader.waiting(db),
     }
 
 
@@ -451,6 +472,7 @@ def show_settings(reader, db, data):
         "tidbit": setting(db, "tidbit", "" if reader.door else "http://localhost:5178"),
         "has_token": setting(db, "token") is not None,
         "has_openalex_key": bool(os.environ.get("OPENALEX_API_KEY", "").strip()),
+        "retold_by": explain.model() if explain.key() else None,
         "hosted": reader.door is not None,
         "checked_at": check and check["at"],
         "problems": check["problems"] if check else [],

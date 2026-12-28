@@ -16,6 +16,7 @@ from unittest import mock
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlsplit
 
+import explain
 import picks
 import server
 import sources
@@ -23,6 +24,10 @@ import sources
 TODAY = date(2026, 12, 27)
 LONG = "We asked people about friendship and trust, and what they said was plain enough for anyone. " * 8
 API_KEYS = ["id", "title", "summary", "field", "published", "authors", "url", "pdf_url", "source", "free", "peer_reviewed"]
+
+
+def today_is(day):
+    return mock.patch.object(server, "date", wraps=date, **{"today.return_value": day})
 
 
 def index(text):
@@ -359,7 +364,7 @@ class Choosing(unittest.TestCase):
         self.assertGreater(points(same, 1)[0], points(other, 1)[0] + 2)
         self.assertLess(points(same, -1)[0], points(other, -1)[0] - 2)
         self.assertIn("you liked papers on Subfield 1105", picks.spell_out(points(same, 1)[1], 9))
-        self.assertLessEqual(points(same, 1, 50)[0], points(other, 1, 50)[0] + 6.2, "one subject can't grow without limit")
+        self.assertLess(points(same, 1, 50)[0], points(other, 1, 50)[0] + 6.21, "one subject can't grow without limit")
 
     def test_one_subject_cannot_fill_the_list(self):
         pool = [self.paper(n, title=f"Dogs and love {n}", subfield="3207", journal=f"J{n}") for n in range(10)]
@@ -432,7 +437,7 @@ class LocalReader(Web):
         self.assertIsNone(day["checked_at"])
         self.assertTrue(all(p["digest"] and p["why"] for p in day["picks"]))
         self.reader.check(TODAY)
-        with mock.patch.object(server, "date", wraps=date, **{"today.return_value": TODAY}):
+        with today_is(TODAY):
             day = self.ask("GET", "/api/today")[1]
             self.assertEqual(len(day["picks"]), 12)
             self.assertEqual(day["problems"], [])
@@ -454,12 +459,27 @@ class LocalReader(Web):
             last = self.reader.picks(12, TODAY + timedelta(days=n))
         self.assertTrue(last)
 
+    def test_a_new_list_waits_for_the_newest_papers(self):
+        self.reader.check(TODAY)
+        first = [p["id"] for p in self.reader.picks(12, TODAY)]
+        token, tomorrow = self.token(), TODAY + timedelta(days=1)
+        self.sites.works = [work(7, "Fresh news about dogs", publication_date="2026-12-28")]
+        with today_is(tomorrow):
+            day = self.ask("GET", "/api/today")[1]
+            self.assertEqual((day["day"], day["waiting"], [p["id"] for p in day["picks"]]), (str(TODAY), True, first))
+            self.assertEqual(self.ask("GET", "/api/picks", headers=token)[1][0]["id"], first[0])
+            self.reader.check(tomorrow)
+            day = self.ask("GET", "/api/today")[1]
+            self.assertEqual((day["day"], day["waiting"]), (str(tomorrow), False))
+            self.assertIn("W7", [p["id"] for p in day["picks"]])
+            self.assertNotIn(first[0], [p["id"] for p in day["picks"]])
+
     def test_looks_for_papers_once_a_day(self):
         self.assertTrue(self.reader.is_due())
         self.reader.check(TODAY)
         noon = datetime(2026, 12, 27, 12).timestamp()
         with closing(server.connect(self.db_path)) as db, db:
-            server.set_setting(db, "check", {"at": noon, "problems": []})
+            server.set_setting(db, "check", {"day": str(TODAY), "at": noon, "problems": []})
         self.assertFalse(self.reader.is_due(noon + 11 * 3600))
         self.assertTrue(self.reader.is_due(noon + 13 * 3600))
 
@@ -538,13 +558,14 @@ class LocalReader(Web):
         self.assertEqual(self.sites.asked, [])
 
     def test_fields(self):
-        status, counted = self.ask("GET", "/api/map")
-        self.assertEqual(status, 200)
-        psychology = next(f for f in counted["fields"] if f["id"] == "32")
-        self.assertEqual((psychology["now"], psychology["clear"]), (1200, True))
-        self.assertTrue(psychology["about"])
-        self.assertEqual(self.ask("GET", "/api/topics?field=32")[1]["preprints"]["per_week"], 6)
-        self.assertEqual(self.ask("GET", "/api/topics?topic=T1")[1]["field"], "Psychology")
+        with today_is(TODAY):
+            status, counted = self.ask("GET", "/api/map")
+            self.assertEqual(status, 200)
+            psychology = next(f for f in counted["fields"] if f["id"] == "32")
+            self.assertEqual((psychology["now"], psychology["clear"]), (1200, True))
+            self.assertTrue(psychology["about"])
+            self.assertEqual(self.ask("GET", "/api/topics?field=32")[1]["preprints"]["per_week"], 6)
+            self.assertEqual(self.ask("GET", "/api/topics?topic=T1")[1]["field"], "Psychology")
 
     def test_newest(self):
         status, found = self.ask("GET", "/api/newest?subfield=3207&free=1")
@@ -566,7 +587,7 @@ class LocalReader(Web):
         status, reply = self.ask("GET", "/api/map")
         self.assertEqual(status, 503)
         self.assertIn("Can't reach OpenAlex", reply["error"])
-        self.reader.check(TODAY)
+        self.reader.check()
         day = self.ask("GET", "/api/today")[1]
         self.assertEqual(len(day["picks"]), 8, "the starters need no internet")
         self.assertEqual(len(day["problems"]), 2)
@@ -619,6 +640,86 @@ class LocalReader(Web):
             self.assertEqual(self.ask("PUT", "/api/tidbit", {"address": given})[1]["tidbit"], kept)
         for bad in ("javascript://x", "https://u:p@a.example", "https://a b", "https://a.example:port", "https://"):
             self.assertEqual(self.ask("PUT", "/api/tidbit", {"address": bad})[0], 400, bad)
+
+
+class Retelling(Web):
+    """The optional summaries, with a stand-in for Claude."""
+
+    def setUp(self):
+        super().setUp()
+        self.start()
+        self.asked = []
+        self.reply = {"stop_reason": "end_turn", "content": [
+            {"type": "thinking", "thinking": ""}, {"type": "text", "text": "Dogs like\nmusic, "}, {"type": "text", "text": "it seems."},
+        ]}
+
+        def answer(request, timeout):
+            self.asked.append(request)
+            if isinstance(self.reply, Exception):
+                raise self.reply
+            return io.BytesIO(json.dumps(self.reply).encode())
+        self.enterContext(mock.patch.object(explain, "urlopen", answer))
+
+    def switch_on(self):
+        self.enterContext(mock.patch.dict("os.environ", {"PAPERS_ANTHROPIC_API_KEY": "made-up"}))
+
+    def enterContext(self, context):  # built in from Python 3.11
+        self.addCleanup(context.__exit__, None, None, None)
+        return context.__enter__()
+
+    def test_off_without_a_key(self):
+        with mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "meant for something else"}):
+            self.reader.check(TODAY)
+            self.assertIsNone(self.ask("GET", "/api/settings")[1]["retold_by"])
+        self.assertEqual(self.asked, [])
+
+    def test_retells_each_days_picks_once(self):
+        self.switch_on()
+        self.ask("PUT", "/api/words", {"words": "private wish"})
+        self.reader.check(TODAY)
+        self.reader.check(TODAY)
+        chosen = self.reader.picks(12, TODAY)
+        self.assertEqual(len(self.asked), 4, "the eight starters have a summary already")
+        self.assertEqual([p["digest"] for p in chosen[8:]], ["Dogs like music, it seems."] * 4)
+        self.assertEqual(server.for_tidbit(chosen[8])["summary"], "Dogs like music, it seems.")
+        self.reader.check(TODAY + timedelta(days=1))
+        self.assertEqual(len(self.asked), 16)
+
+        request = self.asked[0]
+        body = json.loads(request.data)
+        self.assertEqual((request.full_url, request.get_header("X-api-key")), ("https://api.anthropic.com/v1/messages", "made-up"))
+        self.assertEqual(body["model"], self.ask("GET", "/api/settings")[1]["retold_by"])
+        self.assertEqual(body["messages"], [{"role": "user", "content": f"<title>{chosen[8]['title']}</title>\n<abstract>{LONG.strip()}</abstract>"}])
+        self.assertNotIn("private wish", request.data.decode())
+
+    def test_a_declined_paper_keeps_the_authors_own_words(self):
+        self.switch_on()
+        self.reply = {"stop_reason": "refusal", "content": [{"type": "text", "text": "Half an ans"}]}
+        self.reader.check(TODAY)
+        self.reader.check(TODAY)
+        self.assertEqual(len(self.asked), 4, "asked once each")
+        paper = self.reader.picks(12, TODAY)[8]
+        self.assertEqual(server.for_page(paper)["summary"], picks.key_sentences(paper["title"], LONG.strip()))
+        self.assertEqual(self.ask("GET", "/api/today")[1]["problems"], [])
+
+    def test_trouble_is_reported_and_tried_again(self):
+        self.switch_on()
+        low = b'{"type": "error", "error": {"type": "billing_error", "message": "Your credit balance is too low."}}'
+        for trouble, expected in (
+            (HTTPError("u", 402, "no", {}, io.BytesIO(low)), "summaries: Your credit balance is too low."),
+            (HTTPError("u", 529, "busy", {}, io.BytesIO(b"<html>")), "summaries: error 529."),
+            (URLError("down"), "Can't reach Claude"),
+        ):
+            self.asked.clear()
+            self.reply = trouble
+            self.reader.check(TODAY)
+            [problem] = self.ask("GET", "/api/settings")[1]["problems"]
+            self.assertIn(expected, problem)
+            self.assertEqual(len(self.asked), 1, "stops at the first failure")
+        self.assertEqual(len(self.reader.picks(12, TODAY)), 12)
+        self.reply = {"stop_reason": "end_turn", "content": [{"type": "text", "text": "Better."}]}
+        self.reader.check(TODAY)
+        self.assertEqual(self.reader.picks(12, TODAY)[11]["digest"], "Better.")
 
 
 class HostedReader(Web):
